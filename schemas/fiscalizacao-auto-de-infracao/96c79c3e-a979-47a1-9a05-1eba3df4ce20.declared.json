@@ -1,0 +1,65 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Chave primária que identifica o auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número impresso no formulário que, juntamente com a série, identifica o auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da série do auto de infração que, juntamente com o número, compõe sua identificação.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SQ_ENQUADRAMENTO",
+   "type": "integer",
+   "description": "Identificador sequencial do enquadramento legal ao qual o dispositivo complementar está vinculado.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NU_LEI_COMP",
+   "type": "string",
+   "description": "Número ou identificação da norma legal citada no enquadramento complementar.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NU_ARTIGO_COMP",
+   "type": "string",
+   "description": "Artigo da norma legal citado no enquadramento complementar.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NU_PAR_INC_AL",
+   "type": "string",
+   "description": "Parágrafo, inciso ou alínea do artigo citado no enquadramento legal complementar.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601 (YYYY-MM-DD hh:mm:ss).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "2f4562c4-371d-4645-92ab-e1ccb8b9bc5d",
+   "dictionary_name": "Metadados - Enquadramento Complementar",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/2f4562c4-371d-4645-92ab-e1ccb8b9bc5d/download/fiscalizacao-auto-de-infracao-enquadramento-complementar_.csv",
+   "sha256": "ae5c85b3a6b8c9c42a65fa32b2485ce13235ff7c0f951286ec5ef0de475cccf6",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

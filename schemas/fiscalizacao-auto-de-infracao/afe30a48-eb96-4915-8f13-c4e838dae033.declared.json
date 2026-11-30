@@ -1,0 +1,47 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Chave primária que identifica o auto de infração no sistema de fiscalização do Ibama.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número impresso no formulário que identifica o auto de infração, em conjunto com a série.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE__AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da série do auto de infração, utilizado em conjunto com o número para sua identificação.",
+   "declaredType": "String"
+  },
+  {
+   "name": "BIOMA",
+   "type": "string",
+   "description": "Nome do bioma associado à área ou ao local da infração ambiental.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601 (YYYY-MM-DD hh:mm:ss).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "549c4c1a-0278-44fb-912f-817483073f6a",
+   "dictionary_name": "Metadados - Biomas",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/549c4c1a-0278-44fb-912f-817483073f6a/download/autos-de-infracao-biomas_.csv",
+   "sha256": "c761d1ea39945b6355fee48a2594b278031b2d221ddbdd3935ed7325c59157c0",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

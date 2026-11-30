@@ -2,59 +2,58 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o termo cadastrado no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "NUM_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Número impresso no formulário que compõe a identificação do termo juntamente com a série, ou código alfanumérico.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ADMINISTRATIVO",
-   "type": "any",
+   "type": "string",
    "description": "Indica se o dispositivo legal é de ordem administrativa ou específico da infração relacionada: S (Sim); N (Não).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "NU_LEI_COMP",
-   "type": "any",
+   "type": "string",
    "description": "Norma legal do enquadramento complementar.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NU_ARTIGO_COMP",
-   "type": "any",
+   "type": "string",
    "description": "Artigo da norma citada no enquadramento complementar.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NU_PAR_INC_AL",
-   "type": "any",
+   "type": "string",
    "description": "Parágrafo, inciso ou alínea do artigo citado para o enquadramento complementar.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "21347475-cd71-41de-a677-f0fbaa8c02b2"
+   "kind": "dictionary",
+   "dictionary_id": "c1c94c7c-48f7-41d9-afe4-5cb2f0343688",
+   "dictionary_name": "Metadados - Enquadramento complementar ",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/c1c94c7c-48f7-41d9-afe4-5cb2f0343688/download/metadados_termo-de-embargo-enquadramento-complementar.csv",
+   "sha256": "63b15c97120c52b4766118fd7057ab0714fe23e44033128ffaa5a84dc2eb4135",
+   "reader": "csv",
+   "part": "",
+   "link_method": "name"
   }
  }
 }

@@ -1,0 +1,95 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Identificador sequencial do auto de infração ao qual o enquadramento legal está vinculado (chave estrangeira).",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SEQ_ENQUADRAMENTO",
+   "type": "integer",
+   "description": "Identificador sequencial do enquadramento legal associado ao auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SER_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Série que, juntamente com o número, identifica o auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ARTIGO",
+   "type": "string",
+   "description": "Artigo da norma legal utilizado no enquadramento da infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "PARAGRAFO",
+   "type": "string",
+   "description": "Parágrafo do artigo da norma legal utilizado no enquadramento da infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "COM_ARTIGO",
+   "type": "string",
+   "description": "Informação complementar referente ao artigo da norma legal citado no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "COM_PARAGRAFO",
+   "type": "string",
+   "description": "Informação complementar referente ao parágrafo da norma legal citado no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TP_NORMA",
+   "type": "string",
+   "description": "Tipo de norma legal utilizada no enquadramento da infração, como lei ou decreto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NU_NORMA",
+   "type": "string",
+   "description": "Número de identificação da norma legal utilizada no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DT_AUTO_INFRACAO",
+   "type": "date",
+   "description": "Data de lavratura do auto de infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "ANO",
+   "type": "integer",
+   "description": "Ano de referência do auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601 (YYYY-MM-DD hh:mm:ss).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8",
+   "dictionary_name": "Metadados - Enquadramento legal",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8/download/fiscalizacao-autos-de-infracao-enquadramento-legal_.csv",
+   "sha256": "70f0e446e7b6cd794eeef4a326e05f07b89c43fa1fdc0fc3cac3bbc93ec589c9",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

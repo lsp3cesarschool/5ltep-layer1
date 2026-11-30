@@ -2,360 +2,322 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o termo cadastrado no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "DES_STATUS_FORMULARIO",
-   "type": "any",
+   "type": "integer",
    "description": "Situação do termo de embargo no Sicafi: Lavrado; Cancelado; Substituído por outro; Excluído.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "DES_STATUS_FORMULARIO_AIE",
-   "type": "any",
+   "type": "integer",
    "description": "Situação do termo de embargo no Sistema do Auto de Infração Eletrônico (AIe): Em execução; Excluído; Impresso.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "SIT_CANCELADO",
-   "type": "any",
+   "type": "string",
    "description": "Situação de cancelamento do termo de embargo: Cancelado (S); Não cancelado (N).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "NUM_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Número impresso no formulário que compõe a identificação do Termo de Embargo. Obs: Os Termos de Embargo emitidos até 07.10.2019, pelo Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi), utilizam um padrão composto de números, acompanhado da respectiva Série. Os Termos de Embargo emitidos a partir de 08.10.2019, pelo Sistema do Auto de Infração Eletrônico (AIe), utilizam um padrão alfanumérico.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "SER_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Caractere impresso no formulário que contém a respectiva série e compõe a identificação do documento em conexão com o número do termo de embargo no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi). Obs: nos Termos de Embargo alfanuméricos, emitidos a partir de 08.10.2019 pelo Sistema do Auto de Infração Eletrônico (AIe), esse campo de dado não é preenchido.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "COD_SUBSTITUICAO",
-   "type": "any",
-   "description": "Código original do termo impresso, cadastro manualmente na página da web do Sistema do Auto de Infração Eletrônico (AIe).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Código original do termo impresso, cadastrado manualmente na página da web do Sistema do Auto de Infração Eletrônico (AIe).",
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DAT_EMBARGO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data em que o termo de embargo foi lavrado (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "DAT_IMPRESSAO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data em que o termo de embargo de Série \"E\" foi impresso. Obs: Nos Termos de Embargo alfanuméricos, emitidos a partir de 08.10.2019 pelo Sistema do Auto de Infração Eletrônico (AIe), esse campo de dado não é preenchido (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "FORMA_ENTREGA",
-   "type": "any",
+   "type": "integer",
    "description": "Meio empregado para dar ciência do embargo à pessoa embargada: pessoalmente; representante; correios; edital; o autuado recusou-se a assinar.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "NUM_PESSOA_EMBARGO",
-   "type": "any",
-   "description": "Número de registro da pessoa no banco de dados do Ibama;",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "integer",
+   "description": "Número de registro da pessoa no banco de dados do Ibama.",
+   "declaredType": "INTEGER"
   },
   {
    "name": "NOME_EMBARGADO",
-   "type": "any",
+   "type": "string",
    "description": "Pessoa identificada como responsável pelo local ou área embargada.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "CPF_CNPJ_EMBARGADO",
-   "type": "any",
+   "type": "string",
    "description": "Número de Cadastro Nacional de Pessoa Jurídica (CNPJ) ou Cadastro de Pessoa Física (CPF) do embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NUM_PROCESSO",
-   "type": "any",
+   "type": "string",
    "description": "Número do processo administrativo do Ibama em que será processado o embargo aplicado pelo agente ambiental.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DES_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Circunstâncias do embargo, justificativa e normas que fundamentam a aplicação da medida.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TEXT"
   },
   {
    "name": "COD_MUNICIPIO",
-   "type": "any",
+   "type": "integer",
    "description": "Código do município (IBGE) do local embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "MUNICIPIO",
-   "type": "any",
+   "type": "string",
    "description": "Nome do município do local embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "UF",
-   "type": "any",
+   "type": "string",
    "description": "Sigla da Unidade da Federação do local embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "DES_LOCALIZACAO",
-   "type": "any",
+   "type": "string",
    "description": "Local embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TEXT"
   },
   {
    "name": "NUM_LONGITUDE_TAD",
-   "type": "any",
+   "type": "number",
    "description": "Longitude do local embargado (coordenada geográfica de referência).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "NUM_LATITUDE_TAD",
-   "type": "any",
+   "type": "number",
    "description": "Latitude do local embargado (coordenada geográfica de referência).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "DETER_PRODES",
-   "type": "any",
+   "type": "string",
    "description": "Origem do alvo de desmatamento que motivou o embargo. Prodes (Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite) ou Deter (Sistema de Detecção de Desmatamentos em Tempo Real).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ID_POLIGONO",
-   "type": "any",
+   "type": "integer",
    "description": "Número que identifica o alvo de desmatamento que motivou o embargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "EMBARGA_POLIGONO",
-   "type": "any",
+   "type": "boolean",
    "description": "Campo lógico que identifica se o polígono do alvo indicado foi embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "BOOLEAN"
   },
   {
    "name": "QTD_AREA_EMBARGADA",
-   "type": "any",
+   "type": "number",
    "description": "Área total em hectares objeto do embargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "NOME_IMOVEL",
-   "type": "any",
+   "type": "string",
    "description": "Denominação do imóvel objeto do embargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "TIPO_AREA",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de área embargada: desmatamento; queimadas; outros; não se aplica (classificação restrita a termos eletrônicos série “E” lavrados no período de 2013 a 2019).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "GEOM_AREA_EMBARGADA",
-   "type": "any",
-   "description": "Descrição da geometria que define os limites de embargo (polígonos) em formato Well-known text - WKT).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Descrição da geometria que define os limites de embargo (polígonos) em formato Well-known text (WKT).",
+   "declaredType": "TEXT"
   },
   {
    "name": "DAT_ULT_ALTER_GEOM",
-   "type": "any",
+   "type": "datetime",
    "description": "Data de execução da última atualização automática das geometrias no sistema de fiscalização (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "UNID_APRESENTACAO",
-   "type": "any",
+   "type": "string",
    "description": "Unidade responsável pelo recebimento e instauração do processo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "UNID_CONTROLE",
-   "type": "any",
+   "type": "string",
    "description": "Unidade responsável pelo gerenciamento do termo no sistema de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "SIT_DESEMBARGO",
-   "type": "any",
+   "type": "string",
    "description": "Identifica existência de registro de desembargo administrativo ou judicial: “S” – Desembargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "TIPO_DESEMBARGO",
-   "type": "any",
+   "type": "string",
    "description": "Classifica o registro de desembargo: Administrativo; Judicial; Cadastro de PRA.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DAT_DESEMBARGO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data de registro da decisão de desembargo no sistema Sicafi.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "DES_DESEMBARGO",
-   "type": "any",
+   "type": "string",
    "description": "Justificativa da decisão de desembargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TEXT"
   },
   {
    "name": "SEQ_AUTO_INFRACAO",
-   "type": "any",
-   "description": "Chave que identifica de forma única o auto de infração registrado no sistema Sicafi, vinculado ao termo de embargo;",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "integer",
+   "description": "Chave que identifica de forma única o auto de infração registrado no sistema Sicafi, vinculado ao termo de embargo.",
+   "declaredType": "INTEGER"
   },
   {
    "name": "NUM_AUTO_INFRACAO",
-   "type": "any",
+   "type": "string",
    "description": "Número ou código alfanumérico do auto de infração vinculado ao termo de embargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "SEQ_NOTIFICACAO",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica a notificação lavrada pela fiscalização, vinculada ao termo de embargo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "SEQ_ACAO_FISCALIZATORIA",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica, de forma única no sistema Sicafi, a ação fiscalizatória referente ao termo lavrado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "CD_ACAO_FISCALIZATORIA",
-   "type": "any",
-   "description": "Código alfanumérico que identifica a ação fiscalização registrada no sistema AIe.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Código alfanumérico que identifica a ação fiscalizatória registrada no sistema AIe.",
+   "declaredType": "VARCHAR"
   },
   {
    "name": "OPERACAO",
-   "type": "any",
+   "type": "string",
    "description": "Nome da operação de fiscalização vinculada ao termo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "SEQ_ORDEM_FISCALIZACAO",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única a ordem de fiscalização que motivou a ação fiscalizatória.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "ORDEM_FISCALIZACAO",
-   "type": "any",
+   "type": "string",
    "description": "Identificação da ordem de fiscalização que motivou a ação fiscalizatória, com número de série e estado de origem da unidade que emitiu a ordem.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "UNID_ORDENADORA",
-   "type": "any",
+   "type": "string",
    "description": "Unidade administrativa do Ibama responsável pela emissão da ordem de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "SEQ_SOLICITACAO_RECURSO",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica a solicitação de recurso vinculada à ordem de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "SOLICITACAO_RECURSO",
-   "type": "any",
+   "type": "string",
    "description": "Número da solicitação de recurso vinculada à ordem de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "OPERACAO_SOL_RECURSO",
-   "type": "any",
+   "type": "string",
    "description": "Nome da operação de fiscalização descrita na solicitação de recursos.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DAT_ULT_ALTERACAO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data da última alteração do termo de embargo no sistema Sicafi (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "TIPO_ALTERACAO",
-   "type": "any",
+   "type": "integer",
    "description": "Tipo da última alteração registrada no termo: Redistribuído; Preenchido; Alterado; Cancelado; Cancelamento estornado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
+  },
+  {
+   "name": "JUSTIFICATIVA_ALTERACAO",
+   "type": "string",
+   "description": "Motivo da alteração realizada no termo.",
+   "declaredType": "TEXT"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa"
+   "kind": "dictionary",
+   "dictionary_id": "e1c3e36b-80f4-45e2-842c-d43fdde23265",
+   "dictionary_name": "Metadados - Termo de embargo",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/e1c3e36b-80f4-45e2-842c-d43fdde23265/download/metadados_termo-de-embargo.csv",
+   "sha256": "07137b0d5db73b4d126ff8957f3dffeced36725a43cd30416c1acddae58cc716",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
   }
  }
 }

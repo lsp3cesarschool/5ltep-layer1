@@ -1,0 +1,77 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Identificador sequencial do auto de infração ao qual o anexo está vinculado (chave estrangeira).",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "CD_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código de identificação do auto de infração ao qual o anexo está vinculado.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE__AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da série do auto de infração ao qual o anexo está vinculado.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SEQ_ANEXO_AUTO",
+   "type": "integer",
+   "description": "Identificador sequencial do anexo associado ao auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_ANEXO_AUTO",
+   "type": "string",
+   "description": "Número de identificação do anexo associado ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ARQUIVO_EVIDENCIA",
+   "type": "string",
+   "description": "Arquivo ou referência ao arquivo de evidência associado ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DT_AUTO_INFRACAO",
+   "type": "date",
+   "description": "Data de lavratura do auto de infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "TP_ANEXO_AUTO",
+   "type": "string",
+   "description": "Tipo de anexo associado ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DES_ANEXO_AUTO",
+   "type": "string",
+   "description": "Descrição do anexo associado ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos (ISO 8601).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "d69f519e-2896-4e83-9dc4-30642c7fba1f",
+   "dictionary_name": "Metadados - Anexos",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/d69f519e-2896-4e83-9dc4-30642c7fba1f/download/autos-de-infracao-anexos_.csv",
+   "sha256": "a8f6e8f7256865f0ada54b2770f14607b1b3ab566518c35318a432cce0e606da",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

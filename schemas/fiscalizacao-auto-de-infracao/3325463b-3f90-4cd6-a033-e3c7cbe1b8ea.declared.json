@@ -1,0 +1,89 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Chave de identificação do auto de infração no sistema.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número do auto de infração impresso no formulário.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE__AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da série do auto de infração que, juntamente com o número, identifica o documento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SQ_ENQUADRAMENTO",
+   "type": "integer",
+   "description": "Identificador sequencial do enquadramento legal vinculado ao auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "ADMINISTRATIVO",
+   "type": "boolean",
+   "description": "Indica se o enquadramento legal é de natureza administrativa: S (Sim) ou N (Não).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "TP_NORMA",
+   "type": "string",
+   "description": "Tipo da norma legal utilizada no enquadramento, como lei ou decreto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NU_NORMA",
+   "type": "string",
+   "description": "Número de identificação da norma legal aplicada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NUMERO_ARTIGO_NORMA",
+   "type": "string",
+   "description": "Número ou identificação do artigo da norma legal citado no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "PARAGRAFO_ARTIGO_NORM",
+   "type": "string",
+   "description": "Parágrafo do artigo da norma legal citado no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "INCISO_ARTIGO_NORMA",
+   "type": "string",
+   "description": "Inciso do artigo da norma legal citado no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ALINEA_ARTIGO_NORMA",
+   "type": "string",
+   "description": "Alínea do artigo da norma legal citada no enquadramento.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601.",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "25deeea9-497d-4636-94c7-109683408527",
+   "dictionary_name": "Metadados - Enquadramento Sabiá AIe Mob",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/25deeea9-497d-4636-94c7-109683408527/download/fiscalizacao-autos-de-infracao_enquadramento-sabiaaie-mob_.csv",
+   "sha256": "e39be552b0580682a80f65ae00adcc2cdcd75d519daa45fd0b4252249f3d6b14",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

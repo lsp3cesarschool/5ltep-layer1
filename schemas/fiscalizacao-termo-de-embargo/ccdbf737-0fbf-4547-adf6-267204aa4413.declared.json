@@ -2,80 +2,76 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica o termo de embargo registrado no sistema Sifisc.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "NUM_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Número impresso no formulário que compõe a identificação do termo juntamente com a série, ou código alfanumérico.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ADMINISTRATIVO",
-   "type": "any",
+   "type": "string",
    "description": "Indica se o dispositivo legal é de ordem administrativa ou específico da infração relacionada: S (Sim); N (Não).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "NORMA_TIPO",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de norma legal: Decreto; Lei.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NORMA_NUMERO",
-   "type": "any",
+   "type": "string",
    "description": "Número da norma legal citada.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ARTIGO",
-   "type": "any",
+   "type": "string",
    "description": "Número do artigo da norma legal.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NU_PARAGRAFO",
-   "type": "any",
+   "type": "string",
    "description": "Número do parágrafo do artigo citado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NU_INCISO",
-   "type": "any",
+   "type": "string",
    "description": "Número do inciso do artigo citado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "CD_ALINEA",
-   "type": "any",
+   "type": "string",
    "description": "Alínea do artigo citado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "ccdbf737-0fbf-4547-adf6-267204aa4413"
+   "kind": "dictionary",
+   "dictionary_id": "44c716b9-f59f-4faf-b54e-80031ef27cf4",
+   "dictionary_name": "Metadados - Enquadramento",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/44c716b9-f59f-4faf-b54e-80031ef27cf4/download/metadados_termo-de-embargo-enquadramento.csv",
+   "sha256": "270d079e19bfe51dd68359bb7712cc0298197391e5b72de85735b0d5dfb25e4d",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
   }
  }
 }

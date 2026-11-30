@@ -1,0 +1,521 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Identificador sequencial do auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "DES_STATUS_FORMULARIO",
+   "type": "string",
+   "description": "Situação do formulário do auto de infração no sistema.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_SIT_AUTO_AIE",
+   "type": "string",
+   "description": "Descrição da situação do auto de infração no sistema AIe.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SIT_CANCELADO",
+   "type": "boolean",
+   "description": "Indica se o auto de infração está cancelado (S/N).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SER_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Série de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_ORIGINAL_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código original de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TIPO_AUTO",
+   "type": "string",
+   "description": "Tipo de auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TIPO_MULTA",
+   "type": "string",
+   "description": "Tipo de multa aplicada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "VAL_AUTO_INFRACAO",
+   "type": "number",
+   "description": "Valor monetário do auto de infração.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "FUNDAMENTACAO_MULTA",
+   "type": "string",
+   "description": "Fundamentação utilizada para definição da multa.",
+   "declaredType": "String"
+  },
+  {
+   "name": "PATRIMONIO_APURACAO",
+   "type": "string",
+   "description": "Informação sobre o patrimônio considerada na apuração da multa.",
+   "declaredType": "String"
+  },
+  {
+   "name": "GRAVIDADE_INFRACAO",
+   "type": "string",
+   "description": "Classificação da gravidade da infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_NIVEL_GRAVIDADE",
+   "type": "string",
+   "description": "Código do nível de gravidade da infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "MOTIVACAO_CONDUTA",
+   "type": "string",
+   "description": "Descrição da motivação da conduta infracional.",
+   "declaredType": "String"
+  },
+  {
+   "name": "EFEITO_MEIO_AMBIENTE",
+   "type": "string",
+   "description": "Descrição dos efeitos da infração sobre o meio ambiente.",
+   "declaredType": "String"
+  },
+  {
+   "name": "EFEITO_SAUDE_PUBLICA",
+   "type": "string",
+   "description": "Descrição dos efeitos da infração sobre a saúde pública.",
+   "declaredType": "String"
+  },
+  {
+   "name": "PASSIVEL_RECUPERACAO",
+   "type": "boolean",
+   "description": "Indica se o dano ambiental é passível de recuperação (S/N).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "UNID_ARRECADACAO",
+   "type": "string",
+   "description": "Unidade responsável pela arrecadação.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DES_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Descrição do auto de infração e dos fatos constatados.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DAT_HORA_AUTO_INFRACAO",
+   "type": "datetime",
+   "description": "Data e hora da lavratura do auto de infração (ISO 8601).",
+   "declaredType": "DateTime"
+  },
+  {
+   "name": "FORMA_ENTREGA",
+   "type": "string",
+   "description": "Forma de entrega ou ciência do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DAT_CIENCIA_AUTUACAO",
+   "type": "date",
+   "description": "Data em que o autuado tomou ciência da autuação (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "DT_FATO_INFRACIONAL",
+   "type": "date",
+   "description": "Data do fato infracional (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "DT_INICIO_ATO_INEQUIVOCO",
+   "type": "date",
+   "description": "Data de início do ato inequívoco relacionado à infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "DT_FIM_ATO_INEQUIVOCO",
+   "type": "date",
+   "description": "Data de término do ato inequívoco relacionado à infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "DS_UNID_CONCILIACAO",
+   "type": "string",
+   "description": "Unidade responsável pela conciliação ambiental.",
+   "declaredType": "String"
+  },
+  {
+   "name": "COD_MUNICIPIO",
+   "type": "string",
+   "description": "Código IBGE do município relacionado à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "MUNICIPIO",
+   "type": "string",
+   "description": "Nome do município relacionado à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UF",
+   "type": "string",
+   "description": "Sigla da Unidade da Federação relacionada à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NUM_PROCESSO",
+   "type": "string",
+   "description": "Número do processo administrativo associado ao auto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NU_PROCESSO_FORMATADO",
+   "type": "string",
+   "description": "Número formatado do processo administrativo.",
+   "declaredType": "String"
+  },
+  {
+   "name": "COD_INFRACAO",
+   "type": "string",
+   "description": "Código de identificação da infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DES_INFRACAO",
+   "type": "string",
+   "description": "Descrição da infração ambiental constatada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TIPO_INFRACAO",
+   "type": "string",
+   "description": "Tipo ou categoria da infração ambiental.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_RECEITA_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da receita associada ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DES_RECEITA",
+   "type": "string",
+   "description": "Descrição da receita associada ao auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TP_PESSOA_INFRATOR",
+   "type": "string",
+   "description": "Tipo de pessoa infratora (física ou jurídica).",
+   "declaredType": "String"
+  },
+  {
+   "name": "NUM_PESSOA_INFRATOR",
+   "type": "integer",
+   "description": "Identificador da pessoa infratora no cadastro do Ibama.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NOME_INFRATOR",
+   "type": "string",
+   "description": "Nome ou razão social da pessoa infratora.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CPF_CNPJ_INFRATOR",
+   "type": "string",
+   "description": "Número do CPF ou CNPJ da pessoa infratora.",
+   "declaredType": "String"
+  },
+  {
+   "name": "QT_AREA",
+   "type": "number",
+   "description": "Quantidade de área relacionada à infração, conforme unidade adotada no sistema.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "INFRACAO_AREA",
+   "type": "boolean",
+   "description": "Indica se a infração está relacionada a uma área (S/N).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "DES_OUTROS_TIPO_AREA",
+   "type": "string",
+   "description": "Descrição de outros tipos de área relacionados à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CLASSIFICACAO_AREA",
+   "type": "string",
+   "description": "Classificação da área relacionada à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_FATOR_AJUSTE",
+   "type": "string",
+   "description": "Descrição do fator de ajuste aplicado.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NUM_LONGITUDE_AUTO",
+   "type": "number",
+   "description": "Longitude do local da infração, em graus decimais.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "NUM_LATITUDE_AUTO",
+   "type": "number",
+   "description": "Latitude do local da infração, em graus decimais.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "DS_WKT",
+   "type": "string",
+   "description": "Representação geoespacial em formato Well-Known Text (WKT).",
+   "declaredType": "String"
+  },
+  {
+   "name": "DES_LOCAL_INFRACAO",
+   "type": "string",
+   "description": "Descrição do local onde ocorreu a infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_REFERENCIA_ACAO_FISCALIZATORIA",
+   "type": "string",
+   "description": "Referência da ação fiscalizatória relacionada ao auto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UNIDADE_CONSERVACAO",
+   "type": "string",
+   "description": "Identificação da unidade de conservação relacionada à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ID_SICAFI_BIOMAS_ATINGIDOS_INFRACAO",
+   "type": "integer",
+   "description": "Identificador do registro de biomas atingidos no SICAFI.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "DS_BIOMAS_ATINGIDOS",
+   "type": "string",
+   "description": "Descrição dos biomas atingidos pela infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SEQ_NOTIFICACAO",
+   "type": "integer",
+   "description": "Identificador sequencial da notificação vinculada ao auto.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SEQ_ACAO_FISCALIZATORIA",
+   "type": "integer",
+   "description": "Identificador sequencial da ação fiscalizatória vinculada ao auto.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "CD_ACAO_FISCALIZATORIA",
+   "type": "string",
+   "description": "Código de identificação da ação fiscalizatória.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UNID_CONTROLE",
+   "type": "string",
+   "description": "Unidade responsável pelo controle do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TIPO_ACAO",
+   "type": "string",
+   "description": "Tipo de ação fiscalizatória.",
+   "declaredType": "String"
+  },
+  {
+   "name": "OPERACAO",
+   "type": "string",
+   "description": "Nome ou identificação da operação de fiscalização.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DENUNCIA_SISLIV",
+   "type": "boolean",
+   "description": "Indica vínculo com denúncia registrada no SisLiv (S/N).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "SEQ_ORDEM_FISCALIZACAO",
+   "type": "integer",
+   "description": "Identificador sequencial da ordem de fiscalização.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "ORDEM_FISCALIZACAO",
+   "type": "string",
+   "description": "Identificação da ordem de fiscalização.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UNID_ORDENADORA",
+   "type": "string",
+   "description": "Unidade responsável pela expedição da ordem de fiscalização.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SEQ_SOLICITACAO_RECURSO",
+   "type": "integer",
+   "description": "Identificador sequencial da solicitação de recurso.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SOLICITACAO_RECURSO",
+   "type": "string",
+   "description": "Número ou identificação da solicitação de recurso.",
+   "declaredType": "String"
+  },
+  {
+   "name": "OPERACAO_SOL_RECURSO",
+   "type": "string",
+   "description": "Operação de fiscalização vinculada à solicitação de recurso.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DT_LANCAMENTO",
+   "type": "date",
+   "description": "Data de lançamento do registro no sistema (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "TP_ULT_ALTERACAO",
+   "type": "string",
+   "description": "Tipo da última alteração realizada no registro.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DT_ULT_ALTERACAO",
+   "type": "date",
+   "description": "Data da última alteração do registro (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "JUSTIFICATIVA_ALTERACAO",
+   "type": "string",
+   "description": "Justificativa registrada para a alteração do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "WKT_GE_AREA_AUTUADA",
+   "type": "string",
+   "description": "Geometria da área autuada em formato Well-Known Text (WKT).",
+   "declaredType": "String"
+  },
+  {
+   "name": "DT_ULT_ALTER_GEOM",
+   "type": "date",
+   "description": "Data da última alteração da geometria da área autuada (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "TP_ORIGEM_GE_AREA_AUTUADA",
+   "type": "string",
+   "description": "Tipo de origem da geometria da área autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_ERRO_GE_AREA_AUTUADA",
+   "type": "string",
+   "description": "Descrição de erro identificado na geometria da área autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_WKT_GE_AREA_AUTUADA_COM_ERRO",
+   "type": "string",
+   "description": "Geometria da área autuada com erro em formato WKT.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ST_AUTO_MIGRADO_AIE",
+   "type": "boolean",
+   "description": "Indica se o auto foi migrado para o AIe (S/N).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "DS_ENQUADRAMENTO_ADMINISTRATIVO",
+   "type": "string",
+   "description": "Descrição do enquadramento legal administrativo.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_ENQUADRAMENTO_NAO_ADMINISTRATIVO",
+   "type": "string",
+   "description": "Descrição do enquadramento legal não administrativo.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DS_ENQUADRAMENTO_COMPLEMENTAR",
+   "type": "string",
+   "description": "Descrição do enquadramento legal complementar.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_TERMOS_APREENSAO",
+   "type": "string",
+   "description": "Códigos dos termos de apreensão vinculados ao auto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_TERMOS_EMBARGOS",
+   "type": "string",
+   "description": "Códigos dos termos de embargo vinculados ao auto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "TP_ORIGEM_REGISTRO_AUTO",
+   "type": "string",
+   "description": "Tipo de origem do registro do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos (ISO 8601).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "f61e6342-654e-42c8-8d6c-3aaca1043ae7",
+   "dictionary_name": "Metadados - Auto de infração",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/f61e6342-654e-42c8-8d6c-3aaca1043ae7/download/fiscalizacao-auto-de-infracao_.csv",
+   "sha256": "9805e322f2d8bea6bc96070f2d5e41cbd0d65a9fcb6ffd2024d0fb3b67469855",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

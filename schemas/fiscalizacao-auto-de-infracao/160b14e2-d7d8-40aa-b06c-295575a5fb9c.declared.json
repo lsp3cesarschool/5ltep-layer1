@@ -1,0 +1,137 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Chave de identificação do auto de infração ao qual o espécime está vinculado.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Série de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SEQ_TAXONOMIA",
+   "type": "integer",
+   "description": "Identificador do registro taxonômico associado ao espécime.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SEQ_ESPECIME",
+   "type": "integer",
+   "description": "Identificador sequencial do espécime vinculado ao auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "CD_ESPECIME",
+   "type": "string",
+   "description": "Código de identificação do espécime.",
+   "declaredType": "String"
+  },
+  {
+   "name": "QUANTIDADE",
+   "type": "number",
+   "description": "Quantidade de espécimes registrada no auto de infração.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "UNIDADE_MEDIDA",
+   "type": "string",
+   "description": "Unidade de medida utilizada para expressar a quantidade de espécimes.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DESCRICAO",
+   "type": "string",
+   "description": "Descrição do espécime ou produto relacionado à infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CARACTERISTICA",
+   "type": "string",
+   "description": "Características ou condições do espécime registrado.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ST_PERECIVEL",
+   "type": "boolean",
+   "description": "Indica se o espécime ou produto é perecível: S (Sim) ou N (Não).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "TIPO",
+   "type": "string",
+   "description": "Tipo de espécime ou produto registrado.",
+   "declaredType": "String"
+  },
+  {
+   "name": "GRUPO",
+   "type": "string",
+   "description": "Grupo de classificação do espécime ou produto.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NOME_CIENTIFICO",
+   "type": "string",
+   "description": "Nome científico da espécie registrada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "NOME_POPULAR",
+   "type": "string",
+   "description": "Nome popular da espécie registrada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CITES",
+   "type": "boolean",
+   "description": "Indica se a espécie consta nos apêndices da CITES: S (Sim) ou N (Não).",
+   "declaredType": "Boolean"
+  },
+  {
+   "name": "SITUACAO",
+   "type": "string",
+   "description": "Situação do espécime ou do registro no sistema.",
+   "declaredType": "String"
+  },
+  {
+   "name": "DAT_ALTERACAO",
+   "type": "date",
+   "description": "Data da última alteração do registro do espécime (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "NU_VALOR",
+   "type": "number",
+   "description": "Valor monetário associado ao espécime, quando informado.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos (ISO 8601).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "a961396c-feb9-4158-aea4-e59e0159cafa",
+   "dictionary_name": "Metadados - Espécimes",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/a961396c-feb9-4158-aea4-e59e0159cafa/download/fiscalizacao-autos-de-infracao_especimes.csv",
+   "sha256": "1a1dfb40481599824508608dd368e82870ce2ae381d105590ab3153e388db386",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

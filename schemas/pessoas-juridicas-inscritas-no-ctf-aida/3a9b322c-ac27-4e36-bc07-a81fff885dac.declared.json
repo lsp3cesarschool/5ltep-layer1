@@ -1,0 +1,107 @@
+{
+ "fields": [
+  {
+   "name": "CNPJ",
+   "type": "string",
+   "description": "Número do Cadastro Nacional da Pessoa Jurídica (CNPJ) da pessoa jurídica inscrita no CTF/AIDA.",
+   "declaredType": "String"
+  },
+  {
+   "name": "razao_social",
+   "type": "string",
+   "description": "Razão social da pessoa jurídica inscrita no CTF/AIDA.",
+   "declaredType": "String"
+  },
+  {
+   "name": "codigo_da_categoria",
+   "type": "string",
+   "description": "Código de identificação da categoria da atividade cadastrada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "descricao_da_categoria",
+   "type": "string",
+   "description": "Descrição da categoria da atividade cadastrada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "codigo_da_atividade",
+   "type": "string",
+   "description": "Código de identificação da atividade cadastrada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "descricao_da_atividade",
+   "type": "string",
+   "description": "Descrição da atividade cadastrada no CTF/AIDA.",
+   "declaredType": "String"
+  },
+  {
+   "name": "data_de_inicio_da_atividade",
+   "type": "date",
+   "description": "Data de início da atividade informada no cadastro (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "data_de_termino_da_atividade",
+   "type": "date",
+   "description": "Data de término da atividade informada no cadastro (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "municipio",
+   "type": "string",
+   "description": "Nome do município associado ao cadastro da pessoa jurídica.",
+   "declaredType": "String"
+  },
+  {
+   "name": "estado",
+   "type": "string",
+   "description": "Nome do estado associado ao cadastro da pessoa jurídica.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UF",
+   "type": "string",
+   "description": "Sigla da Unidade da Federação (UF) associada ao cadastro da pessoa jurídica.",
+   "declaredType": "String"
+  },
+  {
+   "name": "latitude",
+   "type": "number",
+   "description": "Latitude da localização geográfica associada ao cadastro.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "longitude",
+   "type": "number",
+   "description": "Longitude da localização geográfica associada ao cadastro.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "situacao_cadastral",
+   "type": "string",
+   "description": "Situação cadastral da pessoa jurídica no CTF/AIDA.",
+   "declaredType": "String"
+  },
+  {
+   "name": "ultima_atualizacao_relatorio",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos (ISO 8601).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "cbec0986-fe5e-4acd-97b1-2befea59864f",
+   "dictionary_name": "Metadados - Pessoas jurídicas inscritas no CTF/AIDA",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/520bbf04-e66f-430b-813b-2efd4bc0d56e/resource/cbec0986-fe5e-4acd-97b1-2befea59864f/download/pessoas-juridicas-inscritas-no-ctfaida.csv",
+   "sha256": "b926aa241680880f06b4c00837de68c8aa0c10de0e241e4c83292ee4c7ba81c7",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

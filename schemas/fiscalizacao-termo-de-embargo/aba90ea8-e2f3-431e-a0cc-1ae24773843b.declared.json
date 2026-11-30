@@ -2,94 +2,88 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o termo cadastrado no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "NATUREZA",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de atividade que motivou o embargo: desmatamento; florestal; exploração; empreendimentos; poluição/degradação; etc.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ITEM",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de objeto embargado: fazenda; amazônia legal; floresta nativa; construção civil; mata nativa de preservação permanente; etc.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "NUM_LONGITUDE_TAD",
-   "type": "any",
+   "type": "number",
    "description": "Longitude de referência do item embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "NUM_LATITUDE_TAD",
-   "type": "any",
+   "type": "number",
    "description": "Latitude de referência do item embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "DETER_PRODES",
-   "type": "any",
+   "type": "string",
    "description": "Origem do alvo de desmatamento relacionado ao item embargado: Prodes ou Deter.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "WKT",
-   "type": "any",
-   "description": "par de coordenadas de referência do item embargo em formato Well-known text – WKT.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Par de coordenadas de referência do item embargado em formato Well-known text (WKT).",
+   "declaredType": "TEXT"
   },
   {
    "name": "ID_POLIGONO",
-   "type": "any",
+   "type": "integer",
    "description": "Número que identifica o alvo de desmatamento relacionado ao item embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "EMBARGA_POLIGONO",
-   "type": "any",
+   "type": "boolean",
    "description": "Campo lógico que identifica se o polígono do alvo indicado no item foi embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "BOOLEAN"
   },
   {
    "name": "QTD_AREA_EMBARGADA",
-   "type": "any",
+   "type": "number",
    "description": "Área em hectares do item embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "DECIMAL"
   },
   {
    "name": "NOME_IMOVEL",
-   "type": "any",
+   "type": "string",
    "description": "Denominação do imóvel objeto do item embargado.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "aba90ea8-e2f3-431e-a0cc-1ae24773843b"
+   "kind": "dictionary",
+   "dictionary_id": "4973c6b8-ed27-4b16-9122-f5d83b6bd170",
+   "dictionary_name": "Metadados - Itens ",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/4973c6b8-ed27-4b16-9122-f5d83b6bd170/download/metadados_termo-de-embargo-itens.csv",
+   "sha256": "73effedec6ca6bdf847951f82c57c856c319be1e52fd308e78d48d36b2da1a96",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
   }
  }
 }

@@ -1,0 +1,95 @@
+{
+ "fields": [
+  {
+   "name": "Nº AI",
+   "type": "string",
+   "description": "Número de identificação do Auto de Infração (AI) lavrado pelo Ibama.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Data Auto",
+   "type": "date",
+   "description": "Data de lavratura do Auto de Infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "Nome ou Razão Social",
+   "type": "string",
+   "description": "Nome completo ou razão social da pessoa física ou jurídica autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CPF/CNPJ",
+   "type": "string",
+   "description": "Número do CPF ou CNPJ da pessoa autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UF",
+   "type": "string",
+   "description": "Sigla da Unidade da Federação relacionada ao Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Município",
+   "type": "string",
+   "description": "Nome do município relacionado ao Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Tipo Auto",
+   "type": "string",
+   "description": "Tipo de Auto de Infração registrado no sistema.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Tipo Infração",
+   "type": "string",
+   "description": "Classificação da infração ambiental registrada no Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Enquadramento Legal",
+   "type": "string",
+   "description": "Dispositivo legal que fundamenta a infração ambiental.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Valor do Auto",
+   "type": "number",
+   "description": "Valor monetário registrado no Auto de Infração.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "Moeda",
+   "type": "string",
+   "description": "Moeda utilizada para representar o valor financeiro do Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Situação Débito",
+   "type": "string",
+   "description": "Situação atual do débito decorrente do Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Última Atualização Relatório",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601 (YYYY-MM-DD hh:mm:ss).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "8b9ef62c-d349-4d0d-a317-d098c7c3565d",
+   "dictionary_name": "Metadados - Multas ambientais distribuídas por bens tutelados",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/004c4ee8-5580-430e-8cec-b52ac7ea9461/resource/8b9ef62c-d349-4d0d-a317-d098c7c3565d/download/multas-ambientais-distribuidas-por-bens-tutelados_preenchido.csv",
+   "sha256": "01bbb9763aaef3c60e6ff35573b96aaea6df2f70dbb373ac665a18c131c91748",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

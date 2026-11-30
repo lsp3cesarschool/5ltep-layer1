@@ -4,7 +4,7 @@
   "name": "IBAMA",
   "title": "IBAMA open data portal (Dados Abertos IBAMA)"
  },
- "generated_at": "2026-11-23T13:22:07+00:00",
+ "generated_at": "2026-11-30T14:06:42+00:00",
  "datasets": [
   {
    "name": "antropizacao-dos-biomas-extra-amazonicos",
@@ -201,68 +201,106 @@
    "title": "Arrecadação de Multas Ambientais Bens tutelados",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/arrecadacao-de-multas-ambientais-bens-tutelados",
-   "metadata_modified": "2026-08-26T15:05:57.278039",
+   "metadata_modified": "2026-11-25T14:40:02.581985",
    "resources_total": 4,
-   "dictionaries": [],
+   "dictionaries": [
+    {
+     "id": "2101f665-fd24-40a6-ba9b-f8d04f6a7963",
+     "name": "Metadados - Arrecadação de Multas Ambientais por Bens",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/ef55602f-73f2-4976-a35d-23d6bfebc1df/resource/2101f665-fd24-40a6-ba9b-f8d04f6a7963/download/arrecadacao-de-multas-ambientais-por-bens.csv",
+     "kind": "machine",
+     "sha256": "d064cd1a561063517381c422564ec74df684738cddbe16d262a9a33a89864995",
+     "bytes": 2636,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 18
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "String": 10,
+      "Date": 2,
+      "Decimal": 3,
+      "Integer": 2,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 3,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "2d4550a2-6d6b-4e10-8822-7544fdb12099",
+      "9d371390-73e7-4010-af9f-d8f672697094",
+      "cd55e477-2f11-43e5-b994-7be34e275561"
+     ]
+    }
+   ],
    "tables": [
     {
-     "id": "9f200e1a-dd01-4328-9e44-127b7e7ee966",
-     "name": "Arrecadação de Multas Ambientais Distribuídas ...",
-     "format": "HTML",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ARRECADACAO_DE_MULTAS_AMBIENTAIS_POR_BENS_TUTELADOS/arrecadacao_de_multas_ambientais_por_bens_tutelados_html.zip",
-     "candidate": "zip",
-     "last_modified": "2026-08-26T15:04:28.919689",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 0,
-     "link": null,
-     "level": 0
-    },
-    {
      "id": "cd55e477-2f11-43e5-b994-7be34e275561",
-     "name": "Arrecadação de Multas por Bens Tutelados",
+     "name": "Arrecadação de multas ambientais por bens",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ARRECADACAO_DE_MULTAS_AMBIENTAIS_POR_BENS_TUTELADOS/arrecadacao_de_multas_ambientais_por_bens_tutelados_csv.zip",
      "candidate": "zip",
-     "last_modified": "2026-08-26T15:04:02.026297",
+     "last_modified": "2026-11-25T14:37:04.067944",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "2101f665-fd24-40a6-ba9b-f8d04f6a7963",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "9d371390-73e7-4010-af9f-d8f672697094",
-     "name": "Arrecadação de Multas por Bens Tutelados",
+     "name": "Arrecadação de multas ambientais por bens",
      "format": "JSON",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ARRECADACAO_DE_MULTAS_AMBIENTAIS_POR_BENS_TUTELADOS/arrecadacao_de_multas_ambientais_por_bens_tutelados_json.zip",
      "candidate": "zip",
-     "last_modified": "2026-08-26T15:05:34.446932",
+     "last_modified": "2026-11-25T14:37:19.836543",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "2101f665-fd24-40a6-ba9b-f8d04f6a7963",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "2d4550a2-6d6b-4e10-8822-7544fdb12099",
-     "name": "Arrecadação de Multas por Bens Tutelados",
+     "name": "Arrecadação de multas ambientais por bens ",
      "format": "XML",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ARRECADACAO_DE_MULTAS_AMBIENTAIS_POR_BENS_TUTELADOS/arrecadacao_de_multas_ambientais_por_bens_tutelados_xml.zip",
      "candidate": "zip",
-     "last_modified": "2026-08-26T15:05:57.282120",
+     "last_modified": "2026-11-25T14:38:09.032792",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "2101f665-fd24-40a6-ba9b-f8d04f6a7963",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     }
    ],
-   "level": 0
+   "level": 2
   },
   {
    "name": "ato-declaratorio-ambiental-ada",
@@ -1040,12 +1078,285 @@
   },
   {
    "name": "fiscalizacao-auto-de-infracao",
-   "title": "Fiscalização - auto de infração",
+   "title": "Fiscalização - Auto de infração",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao",
-   "metadata_modified": "2026-05-27T19:17:38.049734",
-   "resources_total": 24,
-   "dictionaries": [],
+   "metadata_modified": "2026-11-25T17:42:15.789945",
+   "resources_total": 32,
+   "dictionaries": [
+    {
+     "id": "f61e6342-654e-42c8-8d6c-3aaca1043ae7",
+     "name": "Metadados - Auto de infração",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/f61e6342-654e-42c8-8d6c-3aaca1043ae7/download/fiscalizacao-auto-de-infracao_.csv",
+     "kind": "machine",
+     "sha256": "9805e322f2d8bea6bc96070f2d5e41cbd0d65a9fcb6ffd2024d0fb3b67469855",
+     "bytes": 10713,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 84
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 7,
+      "String": 59,
+      "Boolean": 5,
+      "Decimal": 4,
+      "DateTime": 2,
+      "Date": 7
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 9,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "761dbd28-235b-4199-8613-92245416421e",
+      "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
+      "c3aea257-5c96-44ee-9e49-c1d3a439b61d"
+     ]
+    },
+    {
+     "id": "4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8",
+     "name": "Metadados - Enquadramento legal",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8/download/fiscalizacao-autos-de-infracao-enquadramento-legal_.csv",
+     "kind": "machine",
+     "sha256": "70f0e446e7b6cd794eeef4a326e05f07b89c43fa1fdc0fc3cac3bbc93ec589c9",
+     "bytes": 2244,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 13
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 3,
+      "String": 8,
+      "Date": 1,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 2,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9",
+      "6f8b8b68-ee86-4ce0-9799-13698ad91062",
+      "903120d7-9a73-46d2-8e22-93576f4f855b"
+     ]
+    },
+    {
+     "id": "25deeea9-497d-4636-94c7-109683408527",
+     "name": "Metadados - Enquadramento Sabiá AIe Mob",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/25deeea9-497d-4636-94c7-109683408527/download/fiscalizacao-autos-de-infracao_enquadramento-sabiaaie-mob_.csv",
+     "kind": "machine",
+     "sha256": "e39be552b0580682a80f65ae00adcc2cdcd75d519daa45fd0b4252249f3d6b14",
+     "bytes": 2150,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 12
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 2,
+      "String": 8,
+      "Boolean": 1,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea"
+     ]
+    },
+    {
+     "id": "2f4562c4-371d-4645-92ab-e1ccb8b9bc5d",
+     "name": "Metadados - Enquadramento Complementar",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/2f4562c4-371d-4645-92ab-e1ccb8b9bc5d/download/fiscalizacao-auto-de-infracao-enquadramento-complementar_.csv",
+     "kind": "machine",
+     "sha256": "ae5c85b3a6b8c9c42a65fa32b2485ce13235ff7c0f951286ec5ef0de475cccf6",
+     "bytes": 1584,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 8
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 2,
+      "String": 5,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "96c79c3e-a979-47a1-9a05-1eba3df4ce20"
+     ]
+    },
+    {
+     "id": "a961396c-feb9-4158-aea4-e59e0159cafa",
+     "name": "Metadados - Espécimes",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/a961396c-feb9-4158-aea4-e59e0159cafa/download/fiscalizacao-autos-de-infracao_especimes.csv",
+     "kind": "machine",
+     "sha256": "1a1dfb40481599824508608dd368e82870ce2ae381d105590ab3153e388db386",
+     "bytes": 2868,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 20
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 3,
+      "String": 11,
+      "Decimal": 2,
+      "Boolean": 2,
+      "Date": 1,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 2,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "160b14e2-d7d8-40aa-b06c-295575a5fb9c"
+     ]
+    },
+    {
+     "id": "381383b3-eb63-4114-bc22-8dcb3a7b6646",
+     "name": "Metadados - Coordenadas geográficas",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/381383b3-eb63-4114-bc22-8dcb3a7b6646/download/autos-de-infracao-coordenadas-geograficas_.csv",
+     "kind": "machine",
+     "sha256": "271a4df67af6315366901384e7cfe095fc11d34461304db1d3bda44d3dff2f17",
+     "bytes": 2060,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 14
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 6,
+      "String": 4,
+      "Decimal": 3,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5"
+     ]
+    },
+    {
+     "id": "549c4c1a-0278-44fb-912f-817483073f6a",
+     "name": "Metadados - Biomas",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/549c4c1a-0278-44fb-912f-817483073f6a/download/autos-de-infracao-biomas_.csv",
+     "kind": "machine",
+     "sha256": "c761d1ea39945b6355fee48a2594b278031b2d221ddbdd3935ed7325c59157c0",
+     "bytes": 877,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 5
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 1,
+      "String": 3,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "afe30a48-eb96-4915-8f13-c4e838dae033"
+     ]
+    },
+    {
+     "id": "d69f519e-2896-4e83-9dc4-30642c7fba1f",
+     "name": "Metadados - Anexos",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/d69f519e-2896-4e83-9dc4-30642c7fba1f/download/autos-de-infracao-anexos_.csv",
+     "kind": "machine",
+     "sha256": "a8f6e8f7256865f0ada54b2770f14607b1b3ab566518c35318a432cce0e606da",
+     "bytes": 1427,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 10
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "Integer": 2,
+      "String": 6,
+      "Date": 1,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 2,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "2783a310-045b-4255-869a-c46a5647f8fc",
+      "4244aee7-93c3-4b5f-89aa-fa6a09f1344f",
+      "67fa25c0-8869-4cd9-8938-36d4c7061e07"
+     ]
+    }
+   ],
    "tables": [
     {
      "id": "b2aba344-95df-43c0-b2ba-f4353cfd9a00",
@@ -1053,13 +1364,18 @@
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_csv.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T18:01:46.734752",
+     "last_modified": "2026-11-25T17:34:16.079509",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "f61e6342-654e-42c8-8d6c-3aaca1043ae7",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "761dbd28-235b-4199-8613-92245416421e",
@@ -1067,13 +1383,18 @@
      "format": "XML",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_xml.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:01:14.550468",
+     "last_modified": "2026-11-25T17:34:26.013492",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "f61e6342-654e-42c8-8d6c-3aaca1043ae7",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "c3aea257-5c96-44ee-9e49-c1d3a439b61d",
@@ -1081,63 +1402,83 @@
      "format": "JSON",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/auto_infracao/auto_infracao_json.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:12:38.248783",
+     "last_modified": "2026-11-25T17:34:34.726989",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "f61e6342-654e-42c8-8d6c-3aaca1043ae7",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "903120d7-9a73-46d2-8e22-93576f4f855b",
-     "name": "Autos de infração - enquadramento legal",
+     "name": "Enquadramento legal",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/enquadramento/enquadramento_csv.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T18:02:06.168436",
+     "last_modified": "2026-11-25T17:35:14.232119",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "22dae6f2-41b0-4781-9d4c-a45fb6eee0e9",
-     "name": "Autos de infração - enquadramento legal",
+     "name": "Enquadramento legal",
      "format": "XML",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/enquadramento/enquadramento_xml.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:01:42.100534",
+     "last_modified": "2026-11-25T17:35:53.934491",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "6f8b8b68-ee86-4ce0-9799-13698ad91062",
-     "name": "Autos de infração - enquadramento legal",
+     "name": "Enquadramento legal",
      "format": "JSON",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/enquadramento/enquadramento_json.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:14:11.894228",
+     "last_modified": "2026-11-25T17:36:04.226728",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "3325463b-3f90-4cd6-a033-e3c7cbe1b8ea",
-     "name": "Autos de Infração - enquadramento Sabiá/AIe Mob",
+     "name": "Enquadramento Sabiá/AIe Mob",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramento.csv",
      "candidate": "csv",
-     "last_modified": "2026-05-27T18:02:27.697181",
+     "last_modified": "2026-11-25T17:36:37.979211",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1145,27 +1486,32 @@
      "distributions": [
       {
        "id": "abd4c9d0-2810-43c1-8670-bbb0b8d529ab",
-       "name": "Autos de Infração - enquadramento Sabiá/AIe Mob",
+       "name": "Enquadramento Sabiá/AIe Mob",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramento.json"
       },
       {
        "id": "0c6a43b8-b6cc-4dee-a458-5bf3de66ad79",
-       "name": "Autos de Infração - enquadramento Sabiá/AIe Mob",
+       "name": "Enquadramento Sabiá/AIe Mob",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramento.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "25deeea9-497d-4636-94c7-109683408527",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "96c79c3e-a979-47a1-9a05-1eba3df4ce20",
-     "name": "Auto de infração – Enquadramento Complementar",
+     "name": "Enquadramento Complementar",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramentocomp.csv",
      "candidate": "csv",
-     "last_modified": "2026-05-27T18:02:56.366276",
+     "last_modified": "2026-11-25T17:37:38.688718",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1173,27 +1519,32 @@
      "distributions": [
       {
        "id": "9a777a37-e224-4e2c-82f7-0cde33707e07",
-       "name": "Auto de infração – Enquadramento Complementar",
+       "name": "Enquadramento Complementar",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramentocomp.json"
       },
       {
        "id": "704778bf-8b7f-4b9e-8937-a74568b8a259",
-       "name": "Auto de infração – Enquadramento Complementar",
+       "name": "Enquadramento Complementar",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AIE_MOB/auto_infracao/aie_enquadramentocomp.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "2f4562c4-371d-4645-92ab-e1ccb8b9bc5d",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "160b14e2-d7d8-40aa-b06c-295575a5fb9c",
-     "name": "Autos de infração - espécimes",
+     "name": "Espécimes",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/especime/especime.csv",
      "candidate": "csv",
-     "last_modified": "2026-05-27T18:03:22.235198",
+     "last_modified": "2026-11-25T17:38:55.225971",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1201,27 +1552,32 @@
      "distributions": [
       {
        "id": "7463c3f1-f332-4d3d-8c64-911f0995b8ec",
-       "name": "Autos de infração - espécimes",
+       "name": "Espécimes",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/especime/especime.json"
       },
       {
        "id": "fed26c9f-6b80-4dba-a965-f4b1888a40ca",
-       "name": "Autos de infração - espécimes",
+       "name": "Espécimes",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/especime/especime.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "a961396c-feb9-4158-aea4-e59e0159cafa",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "8fd0af49-f045-4fc5-a1cc-d5def2efd3b5",
-     "name": "Autos de infração - coordenadas geográficas",
+     "name": "Coordenadas geográficas",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/coordenada/coordenada.csv",
      "candidate": "csv",
-     "last_modified": "2026-05-27T18:03:44.842382",
+     "last_modified": "2026-11-25T17:40:10.048435",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1229,27 +1585,32 @@
      "distributions": [
       {
        "id": "166aeb26-cec8-49c0-8a79-eb267c3ba55e",
-       "name": "Autos de infração - coordenadas geográficas",
+       "name": "Coordenadas geográficas",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/coordenada/coordenada.json"
       },
       {
        "id": "3d37cee2-fab0-4f22-b748-2c39bd5cc5dd",
-       "name": "Autos de infração - coordenadas geográficas",
+       "name": "Coordenadas geográficas",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/coordenada/coordenada.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "381383b3-eb63-4114-bc22-8dcb3a7b6646",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "afe30a48-eb96-4915-8f13-c4e838dae033",
-     "name": "Autos de infração - biomas",
+     "name": "Biomas",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/bioma/bioma.csv",
      "candidate": "csv",
-     "last_modified": "2026-05-27T18:04:02.767720",
+     "last_modified": "2026-11-25T17:40:57.729979",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1257,64 +1618,84 @@
      "distributions": [
       {
        "id": "23393b4c-cd45-47f6-9bbf-04e328548aa2",
-       "name": "Autos de infração - biomas",
+       "name": "Biomas",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/bioma/bioma.json"
       },
       {
        "id": "39ef9677-fd0e-494b-aeee-c9ad1e8dbe35",
-       "name": "Autos de infração - biomas",
+       "name": "Biomas",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/bioma/bioma.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "549c4c1a-0278-44fb-912f-817483073f6a",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "2783a310-045b-4255-869a-c46a5647f8fc",
-     "name": "Autos de infração - anexos",
+     "name": "Anexos",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/anexo/anexo_csv.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T18:04:23.765998",
+     "last_modified": "2026-11-25T17:41:50.472283",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "d69f519e-2896-4e83-9dc4-30642c7fba1f",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "4244aee7-93c3-4b5f-89aa-fa6a09f1344f",
-     "name": "Autos de infração - anexos",
+     "name": "Anexos",
      "format": "XML",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/anexo/anexo_xml.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:12:16.942749",
+     "last_modified": "2026-11-25T17:42:03.169071",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "d69f519e-2896-4e83-9dc4-30642c7fba1f",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "67fa25c0-8869-4cd9-8938-36d4c7061e07",
-     "name": "Autos de infração - anexos",
+     "name": "Anexos",
      "format": "JSON",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SIFISC/auto_infracao/anexo/anexo_json.zip",
      "candidate": "zip",
-     "last_modified": "2026-05-27T19:17:38.056257",
+     "last_modified": "2026-11-25T17:42:15.797009",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "d69f519e-2896-4e83-9dc4-30642c7fba1f",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     }
    ],
-   "level": 0
+   "level": 2
   },
   {
    "name": "fiscalizacao-notificacao",
@@ -1402,7 +1783,7 @@
    "title": "Fiscalização - termo de apreensão",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao",
-   "metadata_modified": "2026-11-18T14:00:04.780221",
+   "metadata_modified": "2026-11-25T18:55:34.834350",
    "resources_total": 18,
    "dictionaries": [],
    "tables": [
@@ -1480,14 +1861,28 @@
      "id": "081627a0-d158-44a8-88b0-600929e93526",
      "name": "Termo de apreensão – espécime apreendido",
      "format": "CSV",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/especime/especime_csv.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T14:04:25.430083",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ESPECIME/termo_de_apreensao_especime.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-25T18:07:14.474124",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 23,
      "described_from": "081627a0-d158-44a8-88b0-600929e93526",
+     "distributions": [
+      {
+       "id": "27706b6b-e099-4cd7-bb87-2a45a47f9446",
+       "name": "Termo de apreensão - espécime apreendido",
+       "format": "json",
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ESPECIME/termo_de_apreensao_especime.json"
+      },
+      {
+       "id": "122931cd-78da-4064-87b6-3f2a89406c61",
+       "name": "Termo de apreensão - espécime apreendido",
+       "format": "xml",
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ESPECIME/termo_de_apreensao_especime.xml"
+      }
+     ],
      "link": {
       "dictionary": null,
       "part": null,
@@ -1498,54 +1893,12 @@
      "level": 1
     },
     {
-     "id": "122931cd-78da-4064-87b6-3f2a89406c61",
-     "name": "Termo de apreensão - espécime apreendido",
-     "format": "XML",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/especime/especime_xml.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T17:45:06.884656",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 23,
-     "described_from": "122931cd-78da-4064-87b6-3f2a89406c61",
-     "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "122931cd-78da-4064-87b6-3f2a89406c61",
-      "method": "description"
-     },
-     "level": 1
-    },
-    {
-     "id": "27706b6b-e099-4cd7-bb87-2a45a47f9446",
-     "name": "Termo de apreensão - espécime apreendido",
-     "format": "JSON",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/especime/especime_json.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T18:58:14.993515",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 23,
-     "described_from": "27706b6b-e099-4cd7-bb87-2a45a47f9446",
-     "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "27706b6b-e099-4cd7-bb87-2a45a47f9446",
-      "method": "description"
-     },
-     "level": 1
-    },
-    {
      "id": "10869c00-3e91-4da2-99a9-e73c976a9af6",
      "name": "Termo de apreensão – anexos",
      "format": "CSV",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/anexo/anexo_csv.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T14:11:35.134801",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ANEXOS/termo_de_apreensao_anexos.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-25T18:05:49.827488",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1564,61 +1917,33 @@
      "id": "4d0993b3-3fc3-4708-b617-7e86485dbb99",
      "name": "Termo de apreensão - enquadramento",
      "format": "CSV",
-     "url": "https://dadosabertos.ibama.gov.br/dados/AIE_MOB/termo_apreensao/enquadramento/enquadramento_csv.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T14:41:22.511678",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO/termo_de_apreensao_enquadramento.csv",
+     "candidate": "csv",
+     "last_modified": "2026-11-25T18:55:06.429414",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 12,
      "described_from": "4d0993b3-3fc3-4708-b617-7e86485dbb99",
+     "distributions": [
+      {
+       "id": "c49419ca-efed-4090-a32e-565c2ec68084",
+       "name": "Termo de apreensão - enquadramento",
+       "format": "json",
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/EFLUENTES_LIQUIDOS/efluentes_liquidos.json"
+      },
+      {
+       "id": "f7195f5e-26ac-444a-ad98-d1bd69081d58",
+       "name": "Termo de apreensão - enquadramento",
+       "format": "xml",
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO/termo_de_apreensao_enquadramento.xml"
+      }
+     ],
      "link": {
       "dictionary": null,
       "part": null,
       "score": 1.0,
       "resource_id": "4d0993b3-3fc3-4708-b617-7e86485dbb99",
-      "method": "description"
-     },
-     "level": 1
-    },
-    {
-     "id": "f7195f5e-26ac-444a-ad98-d1bd69081d58",
-     "name": "Termo de apreensão - enquadramento",
-     "format": "XML",
-     "url": "https://dadosabertos.ibama.gov.br/dados/AIE_MOB/termo_apreensao/enquadramento/enquadramento_xml.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T18:06:51.145404",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 12,
-     "described_from": "f7195f5e-26ac-444a-ad98-d1bd69081d58",
-     "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "f7195f5e-26ac-444a-ad98-d1bd69081d58",
-      "method": "description"
-     },
-     "level": 1
-    },
-    {
-     "id": "c49419ca-efed-4090-a32e-565c2ec68084",
-     "name": "Termo de apreensão - enquadramento",
-     "format": "JSON",
-     "url": "https://dadosabertos.ibama.gov.br/dados/AIE_MOB/termo_apreensao/enquadramento/enquadramento_json.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T19:12:19.575137",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 12,
-     "described_from": "c49419ca-efed-4090-a32e-565c2ec68084",
-     "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "c49419ca-efed-4090-a32e-565c2ec68084",
       "method": "description"
      },
      "level": 1
@@ -1659,38 +1984,25 @@
      "level": 1
     },
     {
-     "id": "3b99c21e-30b2-410b-8823-356bb73012e0",
-     "name": "Termo de apreensão - anexo",
-     "format": "XML",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/anexo/anexo_xml.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T17:55:02.307879",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 9,
-     "described_from": "3b99c21e-30b2-410b-8823-356bb73012e0",
-     "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "3b99c21e-30b2-410b-8823-356bb73012e0",
-      "method": "description"
-     },
-     "level": 1
-    },
-    {
      "id": "e8f66578-2df7-424e-bd85-bcbf260243a9",
      "name": "Termo de apreensão - anexo",
      "format": "JSON",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_apreensao/anexo/anexo_json.zip",
-     "candidate": "zip",
-     "last_modified": "2025-05-14T19:06:20.535529",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ANEXOS/termo_de_apreensao_anexos.json",
+     "candidate": "json",
+     "last_modified": "2026-11-25T18:06:18.705902",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 9,
      "described_from": "e8f66578-2df7-424e-bd85-bcbf260243a9",
+     "distributions": [
+      {
+       "id": "3b99c21e-30b2-410b-8823-356bb73012e0",
+       "name": "Termo de apreensão - anexo",
+       "format": "xml",
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ANEXOS/termo_de_apreensao_anexos.xml"
+      }
+     ],
      "link": {
       "dictionary": null,
       "part": null,
@@ -2263,7 +2575,7 @@
    "title": "Fiscalização – termo de destruição ou inutilização (série A e B)",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
-   "metadata_modified": "2026-11-18T14:05:24.819132",
+   "metadata_modified": "2026-11-25T18:11:25.897743",
    "resources_total": 12,
    "dictionaries": [],
    "tables": [
@@ -2306,9 +2618,9 @@
      "id": "92f92021-28df-42b7-bbbb-a4f77b3a078e",
      "name": "Bem destruído",
      "format": "CSV",
-     "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_destruicao_a_b/bem.csv",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DE_DESTRUICAO_SERIES_A_B_BEM_DESTRUIDO/fiscalizacao_termo_de_destruicao_series_A_B_bem_destruido.csv",
      "candidate": "csv",
-     "last_modified": "2021-09-15T13:08:41.995299",
+     "last_modified": "2026-11-25T18:10:49.867036",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -2319,13 +2631,13 @@
        "id": "8608dd20-f8b3-46dd-923f-d05a83d62de0",
        "name": "Bem destruído",
        "format": "json",
-       "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_destruicao_a_b/bem.json"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DE_DESTRUICAO_SERIES_A_B_BEM_DESTRUIDO/fiscalizacao_termo_de_destruicao_series_A_B_bem_destruido.json"
       },
       {
        "id": "8e160bcb-60bc-4ab6-a844-89a76297ed01",
        "name": "Bem destruído",
        "format": "xml",
-       "url": "https://dadosabertos.ibama.gov.br/dados/SIFISC/termo_destruicao_a_b/bem.xml"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DE_DESTRUICAO_SERIES_A_B_BEM_DESTRUIDO/fiscalizacao_termo_de_destruicao_series_A_B_bem_destruido.xml"
       }
      ],
      "link": {
@@ -2735,9 +3047,284 @@
    "title": "Fiscalização - termo de embargo",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo",
-   "metadata_modified": "2026-10-07T19:32:21.034682",
-   "resources_total": 24,
-   "dictionaries": [],
+   "metadata_modified": "2026-11-25T14:23:11.932367",
+   "resources_total": 32,
+   "dictionaries": [
+    {
+     "id": "e1c3e36b-80f4-45e2-842c-d43fdde23265",
+     "name": "Metadados - Termo de embargo",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/e1c3e36b-80f4-45e2-842c-d43fdde23265/download/metadados_termo-de-embargo.csv",
+     "kind": "machine",
+     "sha256": "07137b0d5db73b4d126ff8957f3dffeced36725a43cd30416c1acddae58cc716",
+     "bytes": 7843,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 51
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 13,
+      "CHAR": 4,
+      "VARCHAR": 19,
+      "TIMESTAMP": 6,
+      "TEXT": 5,
+      "DECIMAL": 3,
+      "BOOLEAN": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 6,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "8f88b43e-287a-470b-a730-db440f9e37fa"
+     ]
+    },
+    {
+     "id": "4973c6b8-ed27-4b16-9122-f5d83b6bd170",
+     "name": "Metadados - Itens ",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/4973c6b8-ed27-4b16-9122-f5d83b6bd170/download/metadados_termo-de-embargo-itens.csv",
+     "kind": "machine",
+     "sha256": "73effedec6ca6bdf847951f82c57c856c319be1e52fd308e78d48d36b2da1a96",
+     "bytes": 1653,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 12
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 2,
+      "VARCHAR": 4,
+      "DECIMAL": 3,
+      "TEXT": 1,
+      "BOOLEAN": 1,
+      "TIMESTAMP": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "aba90ea8-e2f3-431e-a0cc-1ae24773843b"
+     ]
+    },
+    {
+     "id": "d19967d7-b42a-4446-920b-3a219510153e",
+     "name": "Metadados - Coordenadas Geográficas",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/d19967d7-b42a-4446-920b-3a219510153e/download/metadados_termo-de-embargo-coordenadas.csv",
+     "kind": "machine",
+     "sha256": "df862419ae048c0886d9f5c260eead71b1417c96e226de5b98dc7e4134861213",
+     "bytes": 2077,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 13
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 6,
+      "VARCHAR": 2,
+      "DECIMAL": 3,
+      "TEXT": 1,
+      "TIMESTAMP": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "90d17ce7-6a9b-4bfb-804c-6d52e43af264"
+     ]
+    },
+    {
+     "id": "1d5c31d8-a757-4ab1-b758-54a6dba886a8",
+     "name": "Metadados - Anexos",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/1d5c31d8-a757-4ab1-b758-54a6dba886a8/download/metadados_termo-de-embargo-anexos.csv",
+     "kind": "machine",
+     "sha256": "ce40af0ed1ccc01542e399e2d8c5fc7ce2e1afdc97a0e395622a4c94a76d3d98",
+     "bytes": 980,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 7
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 2,
+      "VARCHAR": 3,
+      "TEXT": 1,
+      "TIMESTAMP": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "3360882c-a038-4129-a1f0-7013af37926a"
+     ]
+    },
+    {
+     "id": "50c96fd8-8089-4b15-96d5-6ee09e03f878",
+     "name": "Metadados - Decisões judiciais",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/50c96fd8-8089-4b15-96d5-6ee09e03f878/download/metadados_termo-de-embargo-decisoes-judiciais.csv",
+     "kind": "machine",
+     "sha256": "0168e03770ba189a86f52908190dca61d0d89b6c3e1b6c66e5fabec5c34d8577",
+     "bytes": 1721,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 12
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 3,
+      "TIMESTAMP": 3,
+      "VARCHAR": 4,
+      "TEXT": 1,
+      "CHAR": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 3,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "0a4284aa-e142-4d6d-823f-9958f26c829e"
+     ]
+    },
+    {
+     "id": "44c716b9-f59f-4faf-b54e-80031ef27cf4",
+     "name": "Metadados - Enquadramento",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/44c716b9-f59f-4faf-b54e-80031ef27cf4/download/metadados_termo-de-embargo-enquadramento.csv",
+     "kind": "machine",
+     "sha256": "270d079e19bfe51dd68359bb7712cc0298197391e5b72de85735b0d5dfb25e4d",
+     "bytes": 1125,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 10
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 1,
+      "VARCHAR": 6,
+      "CHAR": 2,
+      "TIMESTAMP": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "ccdbf737-0fbf-4547-adf6-267204aa4413"
+     ]
+    },
+    {
+     "id": "c1c94c7c-48f7-41d9-afe4-5cb2f0343688",
+     "name": "Metadados - Enquadramento complementar ",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/c1c94c7c-48f7-41d9-afe4-5cb2f0343688/download/metadados_termo-de-embargo-enquadramento-complementar.csv",
+     "kind": "machine",
+     "sha256": "63b15c97120c52b4766118fd7057ab0714fe23e44033128ffaa5a84dc2eb4135",
+     "bytes": 1071,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 7
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 1,
+      "VARCHAR": 4,
+      "CHAR": 1,
+      "TIMESTAMP": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 1,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "21347475-cd71-41de-a677-f0fbaa8c02b2"
+     ]
+    },
+    {
+     "id": "c13ba976-0e3e-47df-9e53-5445054570bd",
+     "name": "Metadados - Histórico",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/c13ba976-0e3e-47df-9e53-5445054570bd/download/metadados_termo-de-embargo-historico.csv",
+     "kind": "machine",
+     "sha256": "e2311d23192ed83d83e5d892c771992763166439ca62632c1ebbe1de5478a1fd",
+     "bytes": 6715,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 44
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "INTEGER": 12,
+      "TIMESTAMP": 6,
+      "CHAR": 4,
+      "VARCHAR": 13,
+      "TEXT": 5,
+      "DECIMAL": 3,
+      "BOOLEAN": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 6,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "04f7998d-58e1-4717-85f5-401dc9994b19"
+     ]
+    }
+   ],
    "tables": [
     {
      "id": "8f88b43e-287a-470b-a730-db440f9e37fa",
@@ -2745,12 +3332,12 @@
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO/termo_de_embargo.csv",
      "candidate": "csv",
-     "last_modified": "2026-10-07T19:31:48.206513",
+     "last_modified": "2026-11-25T13:45:27.721348",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 50,
-     "described_from": "8f88b43e-287a-470b-a730-db440f9e37fa",
+     "described_from": "a01ac729-39f0-425e-9b81-df9bbd51c295",
      "distributions": [
       {
        "id": "4d867509-74b9-4a94-ae70-59fee95083f3",
@@ -2766,261 +3353,246 @@
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa",
-      "method": "description"
+      "dictionary": "e1c3e36b-80f4-45e2-842c-d43fdde23265",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "aba90ea8-e2f3-431e-a0cc-1ae24773843b",
-     "name": "Termos de embargo - itens",
+     "name": "Itens",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ITENS/termo_embargo_itens.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-16T13:13:26.935763",
+     "last_modified": "2026-11-25T13:54:00.994017",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 12,
-     "described_from": "aba90ea8-e2f3-431e-a0cc-1ae24773843b",
+     "described": 0,
      "distributions": [
       {
        "id": "71faa91d-e62c-4378-8dcf-8cf3a133ac9e",
-       "name": "Termos de embargo - itens",
+       "name": "Itens",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ITENS/termo_embargo_itens.json"
       },
       {
        "id": "a097f16d-d15d-46ad-a7dc-f8d7935d2abe",
-       "name": "Termos de embargo - itens",
+       "name": "Itens",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ITENS/termo_embargo_itens.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "aba90ea8-e2f3-431e-a0cc-1ae24773843b",
-      "method": "description"
+      "dictionary": "4973c6b8-ed27-4b16-9122-f5d83b6bd170",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "90d17ce7-6a9b-4bfb-804c-6d52e43af264",
-     "name": "Termos de embargo - coordenadas geográficas",
+     "name": "Coordenadas geográficas",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_COORDENADAS/termo_de_embargo_coordenadas.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-01T18:20:05.591844",
+     "last_modified": "2026-11-25T13:55:55.225861",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 14,
-     "described_from": "90d17ce7-6a9b-4bfb-804c-6d52e43af264",
+     "described": 0,
      "distributions": [
       {
        "id": "f16fa044-a48e-426c-818b-6e9a7c8da60f",
-       "name": "Termos de embargo - coordenadas geográficas",
+       "name": "Coordenadas geográficas",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_COORDENADAS/termo_de_embargo_coordenadas.json"
       },
       {
        "id": "0566fa5c-9732-4894-93a0-6157e5e7ec76",
-       "name": "Termos de embargo - coordenadas geográficas",
+       "name": "Coordenadas geográficas",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_COORDENADAS/termo_de_embargo_coordenadas.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "90d17ce7-6a9b-4bfb-804c-6d52e43af264",
-      "method": "description"
+      "dictionary": "d19967d7-b42a-4446-920b-3a219510153e",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "3360882c-a038-4129-a1f0-7013af37926a",
-     "name": "Termos de embargo - anexos",
+     "name": "Anexos",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ANEXO/termo_de_embargo_anexo.csv",
      "candidate": "csv",
-     "last_modified": "2026-08-20T14:23:21.553232",
+     "last_modified": "2026-11-25T13:58:48.093696",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 7,
-     "described_from": "3360882c-a038-4129-a1f0-7013af37926a",
+     "described": 0,
      "distributions": [
       {
        "id": "23641597-d18c-44c5-9281-d145890419a8",
-       "name": "Termos de embargo - anexos",
+       "name": "Anexos",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ANEXO/termo_de_embargo_anexo.json"
       },
       {
        "id": "c0d24815-7ec0-46c4-846f-0eb554d079d4",
-       "name": "Termos de embargo - anexos",
+       "name": "Anexos",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ANEXO/termo_de_embargo_anexo.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "3360882c-a038-4129-a1f0-7013af37926a",
-      "method": "description"
+      "dictionary": "1d5c31d8-a757-4ab1-b758-54a6dba886a8",
+      "part": 0,
+      "method": "header",
+      "score": 0.75
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "0a4284aa-e142-4d6d-823f-9958f26c829e",
-     "name": "Termos de embargo - decisões judiciais",
+     "name": "Decisões judiciais",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_DECISAO/termo_embargo_decisao.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-08T14:37:31.670442",
+     "last_modified": "2026-11-25T14:10:52.539395",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 12,
-     "described_from": "0a4284aa-e142-4d6d-823f-9958f26c829e",
+     "described": 0,
      "distributions": [
       {
        "id": "fe524197-4798-4c42-955c-eea73e093fbf",
-       "name": "Termos de embargo - decisões judiciais",
+       "name": "Decisões judiciais",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_DECISAO/termo_embargo_decisao.json"
       },
       {
        "id": "ba0fa83f-23f1-4faf-838c-ad8966fbd120",
-       "name": "Termos de embargo - decisões judiciais",
+       "name": "Decisões judiciais",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_DECISAO/termo_embargo_decisao.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "0a4284aa-e142-4d6d-823f-9958f26c829e",
-      "method": "description"
+      "dictionary": "50c96fd8-8089-4b15-96d5-6ee09e03f878",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "ccdbf737-0fbf-4547-adf6-267204aa4413",
-     "name": "Termos de embargo - enquadramento",
+     "name": "Enquadramento",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO/termo_de_embargo_enquadramento.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-10T20:59:10.253127",
+     "last_modified": "2026-11-25T14:16:43.916644",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 10,
-     "described_from": "ccdbf737-0fbf-4547-adf6-267204aa4413",
+     "described": 0,
      "distributions": [
       {
        "id": "71f32ee4-3904-4b89-8894-6bedf4c9ebb6",
-       "name": "Termos de embargo - enquadramento",
+       "name": "Enquadramento",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO/termo_de_embargo_enquadramento.json"
       },
       {
        "id": "bf0eba64-05e1-43d8-8e97-7685b3bd2826",
-       "name": "Termos de embargo - enquadramento",
+       "name": "Enquadramento",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO/termo_de_embargo_enquadramento.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "ccdbf737-0fbf-4547-adf6-267204aa4413",
-      "method": "description"
+      "dictionary": "44c716b9-f59f-4faf-b54e-80031ef27cf4",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "21347475-cd71-41de-a677-f0fbaa8c02b2",
-     "name": "Termos de embargo - enquadramento complementar",
+     "name": "Enquadramento complementar",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-22T14:01:48.958681",
+     "last_modified": "2026-11-25T14:20:03.519231",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 7,
-     "described_from": "21347475-cd71-41de-a677-f0fbaa8c02b2",
+     "described": 0,
      "distributions": [
       {
        "id": "31a27563-f288-4881-9f70-8d7f3c0f8164",
-       "name": "Termos de embargo - enquadramento complementar",
+       "name": "Enquadramento complementar",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.json"
       },
       {
        "id": "2da15ba8-2c12-4669-8cb3-acceb701873e",
-       "name": "Termos de embargo - enquadramento complementar",
+       "name": "Enquadramento complementar",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "21347475-cd71-41de-a677-f0fbaa8c02b2",
-      "method": "description"
+      "dictionary": "c1c94c7c-48f7-41d9-afe4-5cb2f0343688",
+      "part": 0,
+      "method": "name",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     },
     {
      "id": "04f7998d-58e1-4717-85f5-401dc9994b19",
-     "name": "Termos de embargo - histórico",
+     "name": "Histórico",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_HISTORICO/termo_embargo_historico.csv",
      "candidate": "csv",
-     "last_modified": "2026-09-09T17:35:34.235037",
+     "last_modified": "2026-11-25T14:22:10.856088",
      "size": null,
      "attached": false,
      "datastore": null,
-     "described": 43,
-     "described_from": "04f7998d-58e1-4717-85f5-401dc9994b19",
+     "described": 0,
      "distributions": [
       {
        "id": "f20ab38a-819d-4db9-9dd3-4dffe52ea576",
-       "name": "Termos de embargo - histórico",
+       "name": "Histórico",
        "format": "json",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_HISTORICO/termo_embargo_historico.json"
       },
       {
        "id": "2b9cc93b-9af1-4cc5-9b9b-b5e6b7a1eefb",
-       "name": "Termos de embargo - histórico",
+       "name": "Histórico",
        "format": "xml",
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_HISTORICO/termo_embargo_historico.xml"
       }
      ],
      "link": {
-      "dictionary": null,
-      "part": null,
-      "score": 1.0,
-      "resource_id": "04f7998d-58e1-4717-85f5-401dc9994b19",
-      "method": "description"
+      "dictionary": "c13ba976-0e3e-47df-9e53-5445054570bd",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
      },
-     "level": 1
+     "level": 2
     }
    ],
-   "level": 1
+   "level": 2
   },
   {
    "name": "fiscalizacao-termo-de-incineracao",
@@ -4051,71 +4623,108 @@
   },
   {
    "name": "multas-ambientais-distribuidas-por-bens-tutelados",
-   "title": "Multas Ambientais Distribuídas por Bens Tutelados",
+   "title": "Multas ambientais distribuídas por bens tutelados",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/multas-ambientais-distribuidas-por-bens-tutelados",
-   "metadata_modified": "2026-08-26T15:01:02.127359",
+   "metadata_modified": "2026-11-25T15:02:05.299816",
    "resources_total": 4,
-   "dictionaries": [],
+   "dictionaries": [
+    {
+     "id": "8b9ef62c-d349-4d0d-a317-d098c7c3565d",
+     "name": "Metadados - Multas ambientais distribuídas por bens tutelados",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/004c4ee8-5580-430e-8cec-b52ac7ea9461/resource/8b9ef62c-d349-4d0d-a317-d098c7c3565d/download/multas-ambientais-distribuidas-por-bens-tutelados_preenchido.csv",
+     "kind": "machine",
+     "sha256": "01bbb9763aaef3c60e6ff35573b96aaea6df2f70dbb373ac665a18c131c91748",
+     "bytes": 1984,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 13
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "String": 10,
+      "Date": 1,
+      "Decimal": 1,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 2,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "3d9c4d47-9d44-4971-922c-4a9143d071a6",
+      "4f9c7227-2bbd-4e88-8599-a3fbe787fb5b",
+      "f7db373a-09a3-48c7-a370-fe71da7dcf8b"
+     ]
+    }
+   ],
    "tables": [
     {
-     "id": "45afa8f4-25ec-414d-8ea6-34a70814fc36",
-     "name": "Quantidade de Multas Ambientais Distribuídas ...",
-     "format": "HTML",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/MULTAS_AMBIENTAIS_DISTRIBUIDAS_POR_BENS_TUTELADOS/multas_ambientais_distribuidas_por_bens_tutelados_html.zip",
-     "candidate": "zip",
-     "last_modified": "2026-08-26T15:00:22.427609",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 0,
-     "link": null,
-     "level": 0
-    },
-    {
      "id": "3d9c4d47-9d44-4971-922c-4a9143d071a6",
-     "name": "Quantidade de Multas Ambientais Distribuídas ...",
+     "name": "Multas ambientais distribuídas por bens tutelados",
      "format": "CSV",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/MULTAS_AMBIENTAIS_DISTRIBUIDAS_POR_BENS_TUTELADOS/multas_ambientais_distribuidas_por_bens_tutelados_csv.zip",
      "candidate": "zip",
-     "last_modified": "2026-08-26T15:00:00.676269",
+     "last_modified": "2026-11-25T14:57:52.413165",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
-    },
-    {
-     "id": "4f9c7227-2bbd-4e88-8599-a3fbe787fb5b",
-     "name": "Quantidade de Multas Ambientais Distribuídas ...",
-     "format": "JSON",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/MULTAS_AMBIENTAIS_DISTRIBUIDAS_POR_BENS_TUTELADOS/multas_ambientais_distribuidas_por_bens_tutelados_json.zip",
-     "candidate": "zip",
-     "last_modified": "2026-08-26T15:00:36.964125",
-     "size": null,
-     "attached": false,
-     "datastore": null,
-     "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "8b9ef62c-d349-4d0d-a317-d098c7c3565d",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     },
     {
      "id": "f7db373a-09a3-48c7-a370-fe71da7dcf8b",
-     "name": "Quantidade de Multas Ambientais Distribuídas ...",
+     "name": "Multas ambientais distribuídas por bens tutelados",
      "format": "XML",
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/MULTAS_AMBIENTAIS_DISTRIBUIDAS_POR_BENS_TUTELADOS/multas_ambientais_distribuidas_por_bens_tutelados_xml.zip",
      "candidate": "zip",
-     "last_modified": "2026-08-26T15:01:02.131591",
+     "last_modified": "2026-11-25T14:58:09.019918",
      "size": null,
      "attached": false,
      "datastore": null,
      "described": 0,
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "8b9ef62c-d349-4d0d-a317-d098c7c3565d",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
+    },
+    {
+     "id": "4f9c7227-2bbd-4e88-8599-a3fbe787fb5b",
+     "name": "Multas ambientais distribuídas por bens tutelados",
+     "format": "JSON",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/MULTAS_AMBIENTAIS_DISTRIBUIDAS_POR_BENS_TUTELADOS/multas_ambientais_distribuidas_por_bens_tutelados_json.zip",
+     "candidate": "zip",
+     "last_modified": "2026-11-25T14:58:34.860091",
+     "size": null,
+     "attached": false,
+     "datastore": null,
+     "described": 0,
+     "link": {
+      "dictionary": "8b9ef62c-d349-4d0d-a317-d098c7c3565d",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     }
    ],
-   "level": 0
+   "level": 2
   },
   {
    "name": "pescador-profissional",
@@ -4162,9 +4771,43 @@
    "title": "Pessoas jurídicas inscritas no CTF/AIDA",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-aida",
-   "metadata_modified": "2026-06-24T17:46:10.944597",
-   "resources_total": 3,
-   "dictionaries": [],
+   "metadata_modified": "2026-11-25T18:04:20.134848",
+   "resources_total": 4,
+   "dictionaries": [
+    {
+     "id": "cbec0986-fe5e-4acd-97b1-2befea59864f",
+     "name": "Metadados - Pessoas jurídicas inscritas no CTF/AIDA",
+     "format": "CSV",
+     "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/520bbf04-e66f-430b-813b-2efd4bc0d56e/resource/cbec0986-fe5e-4acd-97b1-2befea59864f/download/pessoas-juridicas-inscritas-no-ctfaida.csv",
+     "kind": "machine",
+     "sha256": "b926aa241680880f06b4c00837de68c8aa0c10de0e241e4c83292ee4c7ba81c7",
+     "bytes": 2135,
+     "readable": true,
+     "reader": "csv",
+     "error": null,
+     "error_kind": null,
+     "parts": [
+      {
+       "label": "",
+       "fields": 15
+      }
+     ],
+     "declared_resource_ids": [],
+     "type_spellings": {
+      "String": 10,
+      "Date": 2,
+      "Decimal": 2,
+      "DateTime": 1
+     },
+     "unmapped_types": [],
+     "fields_untyped": 0,
+     "date_fields": 3,
+     "date_fields_with_format": 0,
+     "linked_resources": [
+      "3a9b322c-ac27-4e36-bc07-a81fff885dac"
+     ]
+    }
+   ],
    "tables": [
     {
      "id": "3a9b322c-ac27-4e36-bc07-a81fff885dac",
@@ -4191,11 +4834,16 @@
        "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/CTF/AIDA/pessoasJuridicas.xml"
       }
      ],
-     "link": null,
-     "level": 0
+     "link": {
+      "dictionary": "cbec0986-fe5e-4acd-97b1-2befea59864f",
+      "part": 0,
+      "method": "header",
+      "score": 1.0
+     },
+     "level": 2
     }
    ],
-   "level": 0
+   "level": 2
   },
   {
    "name": "pessoas-juridicas-inscritas-no-ctf-app",
@@ -7341,7 +7989,7 @@
   }
  ],
  "delivery": {
-  "probed_at": "2026-11-23T13:22:07+00:00",
+  "probed_at": "2026-11-30T14:06:42+00:00",
   "by_host": {
    "dadosabertos.ibama.gov.br": [
     {
@@ -7433,7 +8081,7 @@
      "content_type": "application/octet-stream"
     },
     {
-     "id": "9f200e1a-dd01-4328-9e44-127b7e7ee966",
+     "id": "cd55e477-2f11-43e5-b994-7be34e275561",
      "candidate": "zip",
      "status": 206,
      "served_by": "stibamadadosabertosprd.blob.core.windows.net",

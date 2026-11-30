@@ -2,59 +2,58 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o termo cadastrado no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "SEQ_ANEXO_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Ordem de registro dos anexos ou chave que identifica a evidência registrada no sistema AIe.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "NUM_ANEXO_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Número de identificação do anexo ou localização no processo administrativo.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "TIPO_ANEXO",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de anexo: documento; mapa; foto; croqui; imagem.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DES_ANEXO_TAD",
-   "type": "any",
+   "type": "string",
    "description": "Descrição do anexo ou evidência.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TEXT"
   },
   {
    "name": "NO_ARQUIVIO_EVIDENCIA",
-   "type": "any",
+   "type": "string",
    "description": "Nome do arquivo da evidência gerado pelo aplicativo de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "3360882c-a038-4129-a1f0-7013af37926a"
+   "kind": "dictionary",
+   "dictionary_id": "1d5c31d8-a757-4ab1-b758-54a6dba886a8",
+   "dictionary_name": "Metadados - Anexos",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/1d5c31d8-a757-4ab1-b758-54a6dba886a8/download/metadados_termo-de-embargo-anexos.csv",
+   "sha256": "ce40af0ed1ccc01542e399e2d8c5fc7ce2e1afdc97a0e395622a4c94a76d3d98",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
   }
  }
 }

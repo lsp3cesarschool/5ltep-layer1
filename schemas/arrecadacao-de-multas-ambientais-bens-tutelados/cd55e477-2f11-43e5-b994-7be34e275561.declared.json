@@ -1,0 +1,125 @@
+{
+ "fields": [
+  {
+   "name": "Nº AI",
+   "type": "string",
+   "description": "Número de identificação do Auto de Infração (AI) lavrado pelo Ibama.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Nome ou Razão Social",
+   "type": "string",
+   "description": "Nome completo ou razão social da pessoa física ou jurídica autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CPF/CNPJ",
+   "type": "string",
+   "description": "Número do Cadastro de Pessoa Física (CPF) ou Cadastro Nacional da Pessoa Jurídica (CNPJ) da pessoa autuada.",
+   "declaredType": "String"
+  },
+  {
+   "name": "UF",
+   "type": "string",
+   "description": "Sigla da Unidade da Federação (UF) relacionada ao Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Município",
+   "type": "string",
+   "description": "Nome do município relacionado ao Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Status Débito",
+   "type": "string",
+   "description": "Situação atual do débito decorrente do Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Tipo Auto",
+   "type": "string",
+   "description": "Tipo de Auto de Infração registrado no sistema.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Tipo Infração",
+   "type": "string",
+   "description": "Classificação da infração ambiental relacionada ao Auto de Infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Enquadramento Legal",
+   "type": "string",
+   "description": "Dispositivo legal utilizado para fundamentar a infração ambiental.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Data Auto",
+   "type": "date",
+   "description": "Data de lavratura do Auto de Infração (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "Valor do Auto",
+   "type": "number",
+   "description": "Valor monetário originalmente registrado no Auto de Infração.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "Moeda",
+   "type": "string",
+   "description": "Moeda utilizada para representar os valores financeiros.",
+   "declaredType": "String"
+  },
+  {
+   "name": "Parcela",
+   "type": "integer",
+   "description": "Número sequencial da parcela referente ao débito.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "Quantidade de Parcelas",
+   "type": "integer",
+   "description": "Quantidade total de parcelas estabelecidas para pagamento do débito.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "Valor (Base) da Parcela",
+   "type": "number",
+   "description": "Valor-base da parcela referente ao débito.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "Valor Pago",
+   "type": "number",
+   "description": "Valor efetivamente pago referente à parcela ou ao débito.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "Data Pagamento",
+   "type": "date",
+   "description": "Data em que foi realizado o pagamento (ISO 8601).",
+   "declaredType": "Date"
+  },
+  {
+   "name": "Última Atualização Relatório",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos, em formato ISO 8601 (YYYY-MM-DD hh:mm:ss).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "2101f665-fd24-40a6-ba9b-f8d04f6a7963",
+   "dictionary_name": "Metadados - Arrecadação de Multas Ambientais por Bens",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/ef55602f-73f2-4976-a35d-23d6bfebc1df/resource/2101f665-fd24-40a6-ba9b-f8d04f6a7963/download/arrecadacao-de-multas-ambientais-por-bens.csv",
+   "sha256": "d064cd1a561063517381c422564ec74df684738cddbe16d262a9a33a89864995",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}

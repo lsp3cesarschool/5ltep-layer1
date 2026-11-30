@@ -652,5 +652,408 @@
     "DT_APREENSAO"
    ]
   }
+ },
+ {
+  "id": "b1e5fda0a00dc33c",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "3b99c21e-30b2-410b-8823-356bb73012e0",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "CD_TAD",
+    "CD_SERIE_TAD",
+    "ID_ANEXO_TAD",
+    "NU_ANEXO_TAD",
+    "TP_ANEXO",
+    "DS_ANEXO",
+    "DT_APREENSAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "9285672401fa7fb8",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "c49419ca-efed-4090-a32e-565c2ec68084",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "CD_TERMO_APREENSAO-",
+    "ID_ENQUADRAMENTO",
+    "ST_ENQUADRAMENTO_ADMINISTRATIVO",
+    "TP_NORMA",
+    "NU_NORMA",
+    "DS_NUMERO_ARTIGO_NORMA",
+    "NU_PARAGRAFO_ARTIGO_NORMA",
+    "NU_INCISO_ARTIGO_NORMA",
+    "CD_ALINEA_ARTIGO_NORMA",
+    "DH_IMPRESSAO_TERMO_APREENSAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "4000056984ed7427",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "122931cd-78da-4064-87b6-3f2a89406c61",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "CD_TAD",
+    "CD_SERIE_TAD",
+    "ID_ESPECIME",
+    "CD_ESPECIME",
+    "QT_ESPECIME",
+    "DS_UNIDADE_MEDIDA",
+    "DS_PRODUTO",
+    "ST_CARACTERISTICA",
+    "ST_PERECIVEL",
+    "TP_INFRACAO",
+    "DS_GRUPO",
+    "ID_TAXONOMIA",
+    "NO_CIENTIFICO",
+    "NO_POPULAR",
+    "ST_CITES",
+    "DS_OBSERVACAO",
+    "DT_ALTERACAO",
+    "VL_ESPECIME_APREENDIDO",
+    "CD_TERMO_DESTINO",
+    "DS_TIPO_TERMO_DESTINO",
+    "DT_APREENSAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "c1fa357c63fd362c",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "27706b6b-e099-4cd7-bb87-2a45a47f9446",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "CD_TAD",
+    "CD_SERIE_TAD",
+    "ID_ESPECIME",
+    "CD_ESPECIME",
+    "QT_ESPECIME",
+    "DS_UNIDADE_MEDIDA",
+    "DS_PRODUTO",
+    "ST_CARACTERISTICA",
+    "ST_PERECIVEL",
+    "TP_INFRACAO",
+    "DS_GRUPO",
+    "ID_TAXONOMIA",
+    "NO_CIENTIFICO",
+    "NO_POPULAR",
+    "ST_CITES",
+    "DS_OBSERVACAO",
+    "DT_ALTERACAO",
+    "VL_ESPECIME_APREENDIDO",
+    "CD_TERMO_DESTINO",
+    "DS_TIPO_TERMO_DESTINO",
+    "DT_APREENSAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "378790f7385cadd7",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "f7195f5e-26ac-444a-ad98-d1bd69081d58",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "CD_TERMO_APREENSAO-",
+    "ID_ENQUADRAMENTO",
+    "ST_ENQUADRAMENTO_ADMINISTRATIVO",
+    "TP_NORMA",
+    "NU_NORMA",
+    "DS_NUMERO_ARTIGO_NORMA",
+    "NU_PARAGRAFO_ARTIGO_NORMA",
+    "NU_INCISO_ARTIGO_NORMA",
+    "CD_ALINEA_ARTIGO_NORMA",
+    "DH_IMPRESSAO_TERMO_APREENSAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "3689c4f80823134e",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "04f7998d-58e1-4717-85f5-401dc9994b19",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "SEQ_HIST_TAD",
+    "DT_ALTERACAO",
+    "DES_STATUS_FORMULARIO",
+    "SIT_CANCELADO",
+    "NUM_TAD",
+    "SER_TAD",
+    "DAT_EMBARGO",
+    "DAT_IMPRESSAO",
+    "FORMA_ENTREGA",
+    "NUM_PROCESSO",
+    "DES_TAD",
+    "COD_MUNICIPIO",
+    "MUNICIPIO",
+    "UF",
+    "DES_LOCALIZACAO",
+    "NUM_LONGITUDE_TAD",
+    "NUM_LATITUDE_TAD",
+    "DETER_PRODES",
+    "ID_POLIGONO",
+    "EMBARGA_POLIGONO",
+    "QTD_AREA_EMBARGADA",
+    "NOME_IMOVEL",
+    "TIPO_AREA",
+    "GEOM_AREA_EMBARGADA",
+    "UNID_APRESENTACAO",
+    "UNID_CONTROLE",
+    "SIT_DESEMBARGO",
+    "DAT_DESEMBARGO",
+    "DES_DESEMBARGO",
+    "SEQ_AUTO_INFRACAO",
+    "SEQ_NOTIFICACAO",
+    "SEQ_ACAO_FISCALIZATORIA",
+    "OPERACAO",
+    "SEQ_ORDEM_FISCALIZACAO",
+    "ORDEM_FISCALIZACAO",
+    "UNID_ORDENADORA",
+    "SEQ_SOLICITACAO_RECURSO",
+    "SOLICITACAO_RECURSO",
+    "OPERACAO_SOL_RECURSO",
+    "DAT_ULT_ALTERACAO",
+    "TIPO_ALTERACAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "6beaa7a3ab7702d5",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "3360882c-a038-4129-a1f0-7013af37926a",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "SEQ_ANEXO_TAD",
+    "NUM_ANEXO_TAD",
+    "TIPO_ANEXO",
+    "DES_ANEXO_TAD",
+    "NO_ARQUIVIO_EVIDENCIA",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "2347919470324dfb",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "0a4284aa-e142-4d6d-823f-9958f26c829e",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "SEQ_DECISAO_JUDICIAL",
+    "DAT_DECISAO_EMBARGO",
+    "TIPO_DECISAO",
+    "DES_OBSERVACAO",
+    "NUM_PESSOA_INTERESSADO",
+    "INTERESSADO",
+    "CPF_CNPJ_INTERESSADO",
+    "TIPO_ACAO",
+    "DAT_INCLUSAO_ACAO",
+    "SIT_CANCELADO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "55316503ca5b0be3",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "ccdbf737-0fbf-4547-adf6-267204aa4413",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "NUM_TAD",
+    "ADMINISTRATIVO",
+    "NORMA_TIPO",
+    "NORMA_NUMERO",
+    "ARTIGO",
+    "NU_PARAGRAFO",
+    "NU_INCISO",
+    "CD_ALINEA",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "6e813fc865cf3769",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "aba90ea8-e2f3-431e-a0cc-1ae24773843b",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "NATUREZA",
+    "ITEM",
+    "NUM_LONGITUDE_TAD",
+    "NUM_LATITUDE_TAD",
+    "DETER_PRODES",
+    "WKT",
+    "ID_POLIGONO",
+    "EMBARGA_POLIGONO",
+    "QTD_AREA_EMBARGADA",
+    "NOME_IMOVEL",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "fa34d348e1ddeae6",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "8f88b43e-287a-470b-a730-db440f9e37fa",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "DES_STATUS_FORMULARIO",
+    "DES_STATUS_FORMULARIO_AIE",
+    "SIT_CANCELADO",
+    "NUM_TAD",
+    "SER_TAD",
+    "COD_SUBSTITUICAO",
+    "DAT_EMBARGO",
+    "DAT_IMPRESSAO",
+    "FORMA_ENTREGA",
+    "NUM_PESSOA_EMBARGO",
+    "NOME_EMBARGADO",
+    "CPF_CNPJ_EMBARGADO",
+    "NUM_PROCESSO",
+    "DES_TAD",
+    "COD_MUNICIPIO",
+    "MUNICIPIO",
+    "UF",
+    "DES_LOCALIZACAO",
+    "NUM_LONGITUDE_TAD",
+    "NUM_LATITUDE_TAD",
+    "DETER_PRODES",
+    "ID_POLIGONO",
+    "EMBARGA_POLIGONO",
+    "QTD_AREA_EMBARGADA",
+    "NOME_IMOVEL",
+    "TIPO_AREA",
+    "GEOM_AREA_EMBARGADA",
+    "DAT_ULT_ALTER_GEOM",
+    "UNID_APRESENTACAO",
+    "UNID_CONTROLE",
+    "SIT_DESEMBARGO",
+    "TIPO_DESEMBARGO",
+    "DAT_DESEMBARGO",
+    "DES_DESEMBARGO",
+    "SEQ_AUTO_INFRACAO",
+    "NUM_AUTO_INFRACAO",
+    "SEQ_NOTIFICACAO",
+    "SEQ_ACAO_FISCALIZATORIA",
+    "CD_ACAO_FISCALIZATORIA",
+    "OPERACAO",
+    "SEQ_ORDEM_FISCALIZACAO",
+    "ORDEM_FISCALIZACAO",
+    "UNID_ORDENADORA",
+    "SEQ_SOLICITACAO_RECURSO",
+    "SOLICITACAO_RECURSO",
+    "OPERACAO_SOL_RECURSO",
+    "DAT_ULT_ALTERACAO",
+    "TIPO_ALTERACAO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "4d8b9f105ffbaba0",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "90d17ce7-6a9b-4bfb-804c-6d52e43af264",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "NUM_TAD",
+    "SEQ_POLIGONO",
+    "SQ_POLIGONO_AIEMOB",
+    "NO_AREA",
+    "AREA_POLIGONO",
+    "SEQ_PONTO_POLIGONO",
+    "SQ_COORDENADA_AIEMOB",
+    "ORDEM",
+    "LONGITUDE",
+    "LATITUDE",
+    "WKT",
+    "DS_ORGAO_EMISSOR_EMBARGO",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
+ },
+ {
+  "id": "61b2ed80586c69be",
+  "kind": "declared",
+  "schema_kind": "described",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "21347475-cd71-41de-a677-f0fbaa8c02b2",
+  "resource_name": null,
+  "changes": {
+   "fields_removed": [
+    "SEQ_TAD",
+    "NUM_TAD",
+    "ADMINISTRATIVO",
+    "NU_LEI_COMP",
+    "NU_ARTIGO_COMP",
+    "NU_PAR_INC_AL",
+    "ULTIMA_ATUALIZACAO_RELATORIO"
+   ],
+   "schema_removed": true
+  }
  }
 ]

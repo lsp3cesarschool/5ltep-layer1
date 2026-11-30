@@ -2,94 +2,88 @@
  "fields": [
   {
    "name": "SEQ_TAD",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o termo cadastrado no Sistema de Cadastro, Arrecadação e Fiscalização (Sicafi).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "SEQ_DECISAO_JUDICIAL",
-   "type": "any",
+   "type": "integer",
    "description": "Chave que identifica de forma única o registro de decisão judicial.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "DAT_DECISAO_EMBARGO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data do proferimento da decisão pela autoridade judicial (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "TIPO_DECISAO",
-   "type": "any",
-   "description": "Tipo de decisão: desembargo (suspensão de embargo) ou embargo (restabelecimento de * embargo)",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Tipo de decisão: desembargo (suspensão de embargo) ou embargo (restabelecimento de embargo).",
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DES_OBSERVACAO",
-   "type": "any",
+   "type": "string",
    "description": "Descrição da decisão judicial cadastrada no sistema de fiscalização.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TEXT"
   },
   {
    "name": "NUM_PESSOA_INTERESSADO",
-   "type": "any",
+   "type": "integer",
    "description": "Número de registro no banco de dados do Ibama relativo à pessoa envolvida no processo judicial.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "INTEGER"
   },
   {
    "name": "INTERESSADO",
-   "type": "any",
-   "description": "Pessoa envolvida no processo que motivou a decisão judicial",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "string",
+   "description": "Pessoa envolvida no processo que motivou a decisão judicial.",
+   "declaredType": "VARCHAR"
   },
   {
    "name": "CPF_CNPJ_INTERESSADO",
-   "type": "any",
+   "type": "string",
    "description": "Número de Cadastro Nacional de Pessoa Jurídica (CNPJ) ou Cadastro de Pessoa Física (CPF) da pessoa.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "TIPO_ACAO",
-   "type": "any",
+   "type": "string",
    "description": "Tipo de registro de decisão judicial: inclusão; alteração.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "VARCHAR"
   },
   {
    "name": "DAT_INCLUSAO_ACAO",
-   "type": "any",
+   "type": "datetime",
    "description": "Data de registro da decisão judicial no sistema de fiscalização (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "TIMESTAMP"
   },
   {
    "name": "SIT_CANCELADO",
-   "type": "any",
+   "type": "string",
    "description": "Identifica se o registro de decisão judicial se encontra cancelado no sistema: N - Não; S - Sim.",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "declaredType": "CHAR"
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
-   "type": "any",
-   "description": "D Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
-   "declaredType": "",
-   "mappingNote": "type not declared"
+   "type": "datetime",
+   "description": "Data e horário referente à última atualização do recurso no portal de dados abertos (formato ISO 8601).",
+   "declaredType": "TIMESTAMP"
   }
  ],
  "x5ltep": {
-  "status": "described",
+  "status": "declared",
   "source": {
-   "kind": "description",
-   "resource_id": "0a4284aa-e142-4d6d-823f-9958f26c829e"
+   "kind": "dictionary",
+   "dictionary_id": "50c96fd8-8089-4b15-96d5-6ee09e03f878",
+   "dictionary_name": "Metadados - Decisões judiciais",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/50c96fd8-8089-4b15-96d5-6ee09e03f878/download/metadados_termo-de-embargo-decisoes-judiciais.csv",
+   "sha256": "0168e03770ba189a86f52908190dca61d0d89b6c3e1b6c66e5fabec5c34d8577",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
   }
  }
 }

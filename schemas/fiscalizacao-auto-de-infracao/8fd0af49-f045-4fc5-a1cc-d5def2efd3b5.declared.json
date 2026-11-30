@@ -1,0 +1,101 @@
+{
+ "fields": [
+  {
+   "name": "SEQ_AUTO_INFRACAO",
+   "type": "integer",
+   "description": "Chave de identificação do auto de infração no sistema.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NUM_AUTO_INFRACAO",
+   "type": "string",
+   "description": "Número de identificação do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "CD_SERIE__AUTO_INFRACAO",
+   "type": "string",
+   "description": "Código da série do auto de infração.",
+   "declaredType": "String"
+  },
+  {
+   "name": "SEQ_POLIGONO",
+   "type": "integer",
+   "description": "Identificador sequencial do polígono associado ao auto de infração.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SQ_POLIGONO_AIEMOB",
+   "type": "integer",
+   "description": "Identificador sequencial do polígono no sistema AIeMob.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "NO_AREA",
+   "type": "string",
+   "description": "Nome ou identificação da área associada ao polígono.",
+   "declaredType": "String"
+  },
+  {
+   "name": "AREA_POLIGONO",
+   "type": "number",
+   "description": "Área do polígono geográfico, conforme unidade de medida utilizada no sistema.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "SEQ_PONTO_POLIGONO",
+   "type": "integer",
+   "description": "Identificador sequencial do ponto que compõe o polígono.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "SQ_CORDENADA_AIEMOB",
+   "type": "integer",
+   "description": "Identificador sequencial da coordenada no sistema AIeMob.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "ORDEM",
+   "type": "integer",
+   "description": "Ordem do ponto na sequência de vértices do polígono.",
+   "declaredType": "Integer"
+  },
+  {
+   "name": "LONGITUDE",
+   "type": "number",
+   "description": "Coordenada geográfica de longitude do ponto, em graus decimais.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "LATITUDE",
+   "type": "number",
+   "description": "Coordenada geográfica de latitude do ponto, em graus decimais.",
+   "declaredType": "Decimal"
+  },
+  {
+   "name": "DS_WKT",
+   "type": "string",
+   "description": "Representação da geometria em formato Well-Known Text (WKT).",
+   "declaredType": "String"
+  },
+  {
+   "name": "ULTIMA_ATUALIZACAO_RELATORIO",
+   "type": "datetime",
+   "description": "Data e horário da última atualização do recurso na Plataforma de Dados Abertos (ISO 8601).",
+   "declaredType": "DateTime"
+  }
+ ],
+ "x5ltep": {
+  "status": "declared",
+  "source": {
+   "kind": "dictionary",
+   "dictionary_id": "381383b3-eb63-4114-bc22-8dcb3a7b6646",
+   "dictionary_name": "Metadados - Coordenadas geográficas",
+   "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/09850847-5ba2-435a-942c-a5dcd7e970c9/resource/381383b3-eb63-4114-bc22-8dcb3a7b6646/download/autos-de-infracao-coordenadas-geograficas_.csv",
+   "sha256": "271a4df67af6315366901384e7cfe095fc11d34461304db1d3bda44d3dff2f17",
+   "reader": "csv",
+   "part": "",
+   "link_method": "header"
+  }
+ }
+}
