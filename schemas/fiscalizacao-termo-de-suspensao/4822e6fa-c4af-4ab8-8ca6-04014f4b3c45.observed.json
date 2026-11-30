@@ -105,7 +105,7 @@
   {
    "name": "DES_JUSTIFICATIVA",
    "type": "string",
-   "sampleEmptyShare": 0.1742
+   "sampleEmptyShare": 0.1728
   },
   {
    "name": "FORMA_ENTREGA",
@@ -125,12 +125,12 @@
   {
    "name": "SEQ_AUTO_INFRACAO",
    "type": "number",
-   "sampleEmptyShare": 0.6554
+   "sampleEmptyShare": 0.6578
   },
   {
    "name": "NUM_AUTO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.6554
+   "sampleEmptyShare": 0.6578
   },
   {
    "name": "SEQ_NOTIFICACAO",
@@ -186,12 +186,12 @@
   {
    "name": "TIPO_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.029
+   "sampleEmptyShare": 0.028
   },
   {
    "name": "JUSTIFICATIVA_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.029
+   "sampleEmptyShare": 0.028
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -202,8 +202,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:27+00:00",
-  "sha256": "5e697b84c21cec4be75e0eafaa091fb5e2b29e63bc5d44a48667f47130d1fe10",
+  "observed_at": "2026-11-30T16:35:46+00:00",
+  "sha256": "7c518089aba0fa701d78d663d145efc1ec801a04d056950e8fca4d9563019ab5",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

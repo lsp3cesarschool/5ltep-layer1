@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.052
+   "sampleEmptyShare": 0.0556
   },
   {
    "name": "CD_TAD",
@@ -13,7 +13,7 @@
   {
    "name": "CD_SERIE_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.3418
+   "sampleEmptyShare": 0.3658
   },
   {
    "name": "ID_ANEXO_TAD",
@@ -23,7 +23,7 @@
   {
    "name": "NU_ANEXO_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.3948
+   "sampleEmptyShare": 0.418
   },
   {
    "name": "TP_ANEXO",
@@ -33,26 +33,26 @@
   {
    "name": "DS_ANEXO",
    "type": "string",
-   "sampleEmptyShare": 0.0396
+   "sampleEmptyShare": 0.0378
   },
   {
    "name": "DT_APREENSAO",
-   "type": "date",
-   "format": "%Y-%m-%d",
+   "type": "datetime",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
    "type": "datetime",
-   "format": "%Y-%m-%d %H:%M",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T11:39:12+00:00",
-  "sha256": "5512ddb83ad4743650031801685c2ac15a9704d54d2f8d50d7711fd5ce6a5062",
-  "encoding": "utf-8",
+  "observed_at": "2026-11-30T14:13:25+00:00",
+  "sha256": "4603768bab8708514cdbc8693b0900e8c429cad99c84b81ee2c116b5a125b7cd",
+  "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,
   "tables": 1,

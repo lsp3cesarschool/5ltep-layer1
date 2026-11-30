@@ -40,29 +40,29 @@
   {
    "name": "SER_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.5944
+   "sampleEmptyShare": 0.6046
   },
   {
    "name": "DAT_EMBARGO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.008
+   "sampleEmptyShare": 0.0082
   },
   {
    "name": "DAT_IMPRESSAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.8482
+   "sampleEmptyShare": 0.853
   },
   {
    "name": "FORMA_ENTREGA",
    "type": "string",
-   "sampleEmptyShare": 0.145
+   "sampleEmptyShare": 0.1418
   },
   {
    "name": "NUM_PROCESSO",
    "type": "string",
-   "sampleEmptyShare": 0.4744
+   "sampleEmptyShare": 0.4852
   },
   {
    "name": "DES_TAD",
@@ -72,32 +72,32 @@
   {
    "name": "COD_MUNICIPIO",
    "type": "integer",
-   "sampleEmptyShare": 0.0046
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "MUNICIPIO",
    "type": "string",
-   "sampleEmptyShare": 0.0046
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "UF",
    "type": "string",
-   "sampleEmptyShare": 0.0046
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "DES_LOCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.2934
+   "sampleEmptyShare": 0.3012
   },
   {
    "name": "NUM_LONGITUDE_TAD",
    "type": "number",
-   "sampleEmptyShare": 0.0516
+   "sampleEmptyShare": 0.0498
   },
   {
    "name": "NUM_LATITUDE_TAD",
    "type": "number",
-   "sampleEmptyShare": 0.0472
+   "sampleEmptyShare": 0.0454
   },
   {
    "name": "DETER_PRODES",
@@ -118,33 +118,33 @@
    "falseValues": [
     "N"
    ],
-   "sampleEmptyShare": 0.9806
+   "sampleEmptyShare": 0.98
   },
   {
    "name": "QTD_AREA_EMBARGADA",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.3846
+   "sampleEmptyShare": 0.3784
   },
   {
    "name": "NOME_IMOVEL",
    "type": "string",
-   "sampleEmptyShare": 0.9526
+   "sampleEmptyShare": 0.9528
   },
   {
    "name": "TIPO_AREA",
    "type": "string",
-   "sampleEmptyShare": 0.3376
+   "sampleEmptyShare": 0.3318
   },
   {
    "name": "GEOM_AREA_EMBARGADA",
    "type": "string",
-   "sampleEmptyShare": 0.2606
+   "sampleEmptyShare": 0.2544
   },
   {
    "name": "UNID_APRESENTACAO",
    "type": "string",
-   "sampleEmptyShare": 0.008
+   "sampleEmptyShare": 0.0082
   },
   {
    "name": "UNID_CONTROLE",
@@ -154,68 +154,68 @@
   {
    "name": "SIT_DESEMBARGO",
    "type": "string",
-   "sampleEmptyShare": 0.947
+   "sampleEmptyShare": 0.9414
   },
   {
    "name": "DAT_DESEMBARGO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.947
+   "sampleEmptyShare": 0.9414
   },
   {
    "name": "DES_DESEMBARGO",
    "type": "string",
-   "sampleEmptyShare": 0.947
+   "sampleEmptyShare": 0.9414
   },
   {
    "name": "SEQ_AUTO_INFRACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.313
+   "sampleEmptyShare": 0.3192
   },
   {
    "name": "SEQ_NOTIFICACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.9746
+   "sampleEmptyShare": 0.9754
   },
   {
    "name": "SEQ_ACAO_FISCALIZATORIA",
    "type": "integer",
-   "sampleEmptyShare": 0.2818
+   "sampleEmptyShare": 0.2756
   },
   {
    "name": "OPERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.9596
+   "sampleEmptyShare": 0.9614
   },
   {
    "name": "SEQ_ORDEM_FISCALIZACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.2728
+   "sampleEmptyShare": 0.2662
   },
   {
    "name": "ORDEM_FISCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.2728
+   "sampleEmptyShare": 0.2662
   },
   {
    "name": "UNID_ORDENADORA",
    "type": "string",
-   "sampleEmptyShare": 0.2728
+   "sampleEmptyShare": 0.2662
   },
   {
    "name": "SEQ_SOLICITACAO_RECURSO",
    "type": "integer",
-   "sampleEmptyShare": 0.4014
+   "sampleEmptyShare": 0.3928
   },
   {
    "name": "SOLICITACAO_RECURSO",
    "type": "number",
-   "sampleEmptyShare": 0.4014
+   "sampleEmptyShare": 0.3928
   },
   {
    "name": "OPERACAO_SOL_RECURSO",
    "type": "string",
-   "sampleEmptyShare": 0.4014
+   "sampleEmptyShare": 0.3928
   },
   {
    "name": "DAT_ULT_ALTERACAO",
@@ -226,12 +226,12 @@
   {
    "name": "TIPO_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.373
+   "sampleEmptyShare": 0.3688
   },
   {
    "name": "JUSTIFICATIVA_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.373
+   "sampleEmptyShare": 0.3688
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -242,8 +242,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T14:21:30+00:00",
-  "sha256": "fd4b4c9a05dec5bbcf178d1a6cea54968801d98bc303ff64fc257396a7e9f4ed",
+  "observed_at": "2026-11-30T14:11:31+00:00",
+  "sha256": "177f36933ff63bc14a859fc1f86524be555222e8d2fd54d14e0282761ae0c471",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

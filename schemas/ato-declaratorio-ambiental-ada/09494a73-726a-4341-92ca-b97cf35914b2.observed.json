@@ -33,7 +33,7 @@
   {
    "name": "Código do Imóvel no Incra",
    "type": "string",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0002
   },
   {
    "name": "Nome do Imóvel",
@@ -63,17 +63,17 @@
   {
    "name": "Área Total do Imóvel(ATI)",
    "type": "number",
-   "sampleEmptyShare": 0.0056
+   "sampleEmptyShare": 0.0022
   },
   {
    "name": "APP(ha)",
    "type": "number",
-   "sampleEmptyShare": 0.1658
+   "sampleEmptyShare": 0.1936
   },
   {
    "name": "Reserva Legal(ha)",
    "type": "number",
-   "sampleEmptyShare": 0.7298
+   "sampleEmptyShare": 0.6468
   },
   {
    "name": "Sobreposição ARL (ha)",
@@ -83,7 +83,7 @@
   {
    "name": "Área Líquida ARL (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.7298
+   "sampleEmptyShare": 0.6468
   },
   {
    "name": "Área RPPN (ha)",
@@ -108,7 +108,7 @@
   {
    "name": "Área AIE (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.979
+   "sampleEmptyShare": 0.9692
   },
   {
    "name": "Sobreposição AIE (ha)",
@@ -123,7 +123,7 @@
   {
    "name": "Área Líquida AIE (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.979
+   "sampleEmptyShare": 0.9692
   },
   {
    "name": "Área Servidão Ambiental (ha)",
@@ -188,7 +188,7 @@
   {
    "name": "Reflorestamento (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.9166
+   "sampleEmptyShare": 0.8822
   },
   {
    "name": "Pastagens (ha)",
@@ -239,8 +239,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T16:55:51+00:00",
-  "sha256": "75877c0e58499d41fb68003227e280185fdab47338aefd34d0c6ba51ef6dbd71",
+  "observed_at": "2026-11-30T16:14:51+00:00",
+  "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

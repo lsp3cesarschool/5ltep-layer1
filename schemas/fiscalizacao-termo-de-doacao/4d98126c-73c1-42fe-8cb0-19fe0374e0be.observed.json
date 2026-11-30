@@ -3,7 +3,7 @@
   {
    "name": "SEQ_DOACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.044
+   "sampleEmptyShare": 0.0444
   },
   {
    "name": "NUM_DOACAO",
@@ -13,7 +13,7 @@
   {
    "name": "SER_DOACAO",
    "type": "string",
-   "sampleEmptyShare": 0.162
+   "sampleEmptyShare": 0.1624
   },
   {
    "name": "COD_SUBSTITUICAO",
@@ -38,7 +38,7 @@
   {
    "name": "DES_TIPO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.1026
+   "sampleEmptyShare": 0.103
   },
   {
    "name": "QTD_DOACAO_BEM",
@@ -53,7 +53,7 @@
   {
    "name": "NU_VALOR",
    "type": "integer",
-   "sampleEmptyShare": 0.956
+   "sampleEmptyShare": 0.9556
   },
   {
    "name": "OBS_DOACAO_BEM",
@@ -134,8 +134,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:14+00:00",
-  "sha256": "474ad827a8f75f3f562310cb7ce418bf810b1df49a0bc1ca23b1c3172ed4b044",
+  "observed_at": "2026-11-30T16:35:24+00:00",
+  "sha256": "db1c9b6ec5df1fa7399904939982b8de5938f1e70ec839a6a99947d4562885e2",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

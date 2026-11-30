@@ -33,7 +33,7 @@
   {
    "name": "Codigo_do_Imovel_no_Incra",
    "type": "string",
-   "sampleEmptyShare": 0.0
+   "sampleEmptyShare": 0.0002
   },
   {
    "name": "Nome_do_Imovel",
@@ -63,17 +63,17 @@
   {
    "name": "Area_Total_do_Imovel_ATI",
    "type": "number",
-   "sampleEmptyShare": 0.0056
+   "sampleEmptyShare": 0.0022
   },
   {
    "name": "APP_ha",
    "type": "number",
-   "sampleEmptyShare": 0.1658
+   "sampleEmptyShare": 0.1936
   },
   {
    "name": "Reserva_Legal_ha",
    "type": "number",
-   "sampleEmptyShare": 0.7298
+   "sampleEmptyShare": 0.6468
   },
   {
    "name": "Sobreposicao_ARL_ha",
@@ -83,7 +83,7 @@
   {
    "name": "Area_Liquida_ARL_ha",
    "type": "number",
-   "sampleEmptyShare": 0.7298
+   "sampleEmptyShare": 0.6468
   },
   {
    "name": "Area_RPPN_ha",
@@ -108,7 +108,7 @@
   {
    "name": "Area_AIE_ha",
    "type": "number",
-   "sampleEmptyShare": 0.979
+   "sampleEmptyShare": 0.9692
   },
   {
    "name": "Sobreposicao_AIE_ha",
@@ -123,7 +123,7 @@
   {
    "name": "Area_Liquida_AIE_ha",
    "type": "number",
-   "sampleEmptyShare": 0.979
+   "sampleEmptyShare": 0.9692
   },
   {
    "name": "Area_Servidao_Ambiental_ha",
@@ -188,7 +188,7 @@
   {
    "name": "Reflorestamento_ha",
    "type": "number",
-   "sampleEmptyShare": 0.9166
+   "sampleEmptyShare": 0.8822
   },
   {
    "name": "Pastagens_ha",
@@ -239,8 +239,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T16:56:21+00:00",
-  "sha256": "fb6656f3099d31836269baf1b262deac49bb83c06247af9fd5b93174a4fb5fe3",
+  "observed_at": "2026-11-30T16:15:14+00:00",
+  "sha256": "4cdce380cf131abbee6ec53b977539b5ce0c9c9aeb0c3c0aab1726d466bb5d74",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

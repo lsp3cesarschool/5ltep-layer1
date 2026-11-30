@@ -8,17 +8,17 @@
   {
    "name": "SEQ_DOACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.882
+   "sampleEmptyShare": 0.8852
   },
   {
    "name": "NUM_DOACAO",
    "type": "string",
-   "sampleEmptyShare": 0.882
+   "sampleEmptyShare": 0.8852
   },
   {
    "name": "SER_DOACAO",
    "type": "string",
-   "sampleEmptyShare": 0.9654
+   "sampleEmptyShare": 0.9688
   },
   {
    "name": "COD_SUBSTITUICAO",
@@ -44,58 +44,58 @@
   {
    "name": "DAT_DOACAO",
    "type": "string",
-   "sampleEmptyShare": 0.882
+   "sampleEmptyShare": 0.8852
   },
   {
    "name": "DAT_ALTERACAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.882
+   "sampleEmptyShare": 0.8852
   },
   {
    "name": "TIPO_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.923
+   "sampleEmptyShare": 0.9258
   },
   {
    "name": "JUSTIFICATIVA_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.8738
+   "sampleEmptyShare": 0.876
   },
   {
    "name": "NUM_PESSOA_RECEBEDOR",
    "type": "integer",
-   "sampleEmptyShare": 0.2378
+   "sampleEmptyShare": 0.2342
   },
   {
    "name": "NOME_RECEBEDOR",
    "type": "string",
-   "sampleEmptyShare": 0.089
+   "sampleEmptyShare": 0.0854
   },
   {
    "name": "NUM_CPF_CNPJ_RECEBEDOR",
    "type": "string",
-   "sampleEmptyShare": 0.0938
+   "sampleEmptyShare": 0.0902
   },
   {
    "name": "NUM_PROCESSO",
    "type": "string",
-   "sampleEmptyShare": 0.064
+   "sampleEmptyShare": 0.0624
   },
   {
    "name": "DES_JUSTIFICATIVA",
    "type": "string",
-   "sampleEmptyShare": 0.07
+   "sampleEmptyShare": 0.0668
   },
   {
    "name": "DES_OBSERVACAO",
    "type": "string",
-   "sampleEmptyShare": 0.9496
+   "sampleEmptyShare": 0.9508
   },
   {
    "name": "VALOR_DOACAO",
    "type": "number",
-   "sampleEmptyShare": 0.928
+   "sampleEmptyShare": 0.9296
   },
   {
    "name": "COD_MUNICIPIO",
@@ -115,92 +115,92 @@
   {
    "name": "DES_LOCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.0424
+   "sampleEmptyShare": 0.0414
   },
   {
    "name": "NUM_LONGITUDE",
    "type": "number",
-   "sampleEmptyShare": 0.0582
+   "sampleEmptyShare": 0.0562
   },
   {
    "name": "NUM_LATITUDE",
    "type": "number",
-   "sampleEmptyShare": 0.0582
+   "sampleEmptyShare": 0.0562
   },
   {
    "name": "FORMA_ENTREGA",
    "type": "string",
-   "sampleEmptyShare": 0.9072
+   "sampleEmptyShare": 0.909
   },
   {
    "name": "UNID_APRESENTACAO",
    "type": "string",
-   "sampleEmptyShare": 0.118
+   "sampleEmptyShare": 0.1148
   },
   {
    "name": "UNID_CONTROLE",
    "type": "string",
-   "sampleEmptyShare": 0.8826
+   "sampleEmptyShare": 0.8858
   },
   {
    "name": "DS_COMPLEMENTAR",
    "type": "string",
-   "sampleEmptyShare": 0.528
+   "sampleEmptyShare": 0.526
   },
   {
    "name": "SEQ_AUTO_INFRACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.5258
+   "sampleEmptyShare": 0.5286
   },
   {
    "name": "NUM_AUTO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.514
+   "sampleEmptyShare": 0.5168
   },
   {
    "name": "SER_AUTO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.9704
+   "sampleEmptyShare": 0.9732
   },
   {
    "name": "SEQ_ACAO_FISCALIZATORIA",
    "type": "integer",
-   "sampleEmptyShare": 0.1462
+   "sampleEmptyShare": 0.1428
   },
   {
    "name": "CD_ACAO_FISCALIZATORIA",
    "type": "string",
-   "sampleEmptyShare": 0.0664
+   "sampleEmptyShare": 0.063
   },
   {
    "name": "SEQ_ORDEM_FISCALIZACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.0528
+   "sampleEmptyShare": 0.051
   },
   {
    "name": "NUM_ORDEM_FISCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.0528
+   "sampleEmptyShare": 0.051
   },
   {
    "name": "UNID_ORDENADORA",
    "type": "string",
-   "sampleEmptyShare": 0.0528
+   "sampleEmptyShare": 0.051
   },
   {
    "name": "SEQ_SOLICITACAO_RECURSO",
    "type": "integer",
-   "sampleEmptyShare": 0.07
+   "sampleEmptyShare": 0.0668
   },
   {
    "name": "NUM_SOLICITACAO_RECURSO",
    "type": "number",
-   "sampleEmptyShare": 0.07
+   "sampleEmptyShare": 0.0668
   },
   {
    "name": "OPERACAO_SOL_RECURSO",
    "type": "string",
-   "sampleEmptyShare": 0.07
+   "sampleEmptyShare": 0.0668
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -211,8 +211,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:12+00:00",
-  "sha256": "34fcdc6bba4df53d3a1c0e598fa328eddcb4b4a5b2464704a70367663522b44b",
+  "observed_at": "2026-11-30T16:35:18+00:00",
+  "sha256": "7808843334102c9e7a1a9b36026e2767814abcede01915e5be1b31f0d5d49721",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

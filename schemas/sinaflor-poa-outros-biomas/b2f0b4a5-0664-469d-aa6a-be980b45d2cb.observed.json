@@ -3,7 +3,7 @@
   {
    "name": "NRO_REGISTRO",
    "type": "string",
-   "sampleEmptyShare": 0.0049
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "DATA_DE_EMISSAO",
@@ -19,7 +19,7 @@
   {
    "name": "NRO_AUTORIZACAO_ORIGINAL",
    "type": "string",
-   "sampleEmptyShare": 0.9951
+   "sampleEmptyShare": 0.9952
   },
   {
    "name": "NRO_AUTORIZACAO_PMFS_VINCULADO",
@@ -55,12 +55,12 @@
   {
    "name": "IMOVEL_RURAL_VINCULADO",
    "type": "string",
-   "sampleEmptyShare": 0.239
+   "sampleEmptyShare": 0.2384
   },
   {
    "name": "NRO_CAR_IMOVEL_RURAL",
    "type": "string",
-   "sampleEmptyShare": 0.239
+   "sampleEmptyShare": 0.2384
   },
   {
    "name": "NOME_EMPREENDIMENTO_VINC",
@@ -92,7 +92,7 @@
   {
    "name": "ATIVIDADE_RT",
    "type": "string",
-   "sampleEmptyShare": 0.0146
+   "sampleEmptyShare": 0.0145
   },
   {
    "name": "ATIVIDADE",
@@ -107,7 +107,7 @@
   {
    "name": "NATUREZA_JURIDICA",
    "type": "string",
-   "sampleEmptyShare": 0.0049
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "COMPETENCIA_AVALIACAO",
@@ -122,12 +122,12 @@
   {
    "name": "AREA_MANEJO_FLORESTAL",
    "type": "string",
-   "sampleEmptyShare": 0.0576
+   "sampleEmptyShare": 0.0574
   },
   {
    "name": "NRO_UPA",
    "type": "string",
-   "sampleEmptyShare": 0.0049
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "AREA_UPA",
@@ -151,32 +151,32 @@
   {
    "name": "METODO_INVENTARIO",
    "type": "string",
-   "sampleEmptyShare": 0.0184
+   "sampleEmptyShare": 0.0183
   },
   {
    "name": "PRODUTO",
    "type": "string",
-   "sampleEmptyShare": 0.0024
+   "sampleEmptyShare": 0.0028
   },
   {
    "name": "NOME_CIENTIFICO",
    "type": "string",
-   "sampleEmptyShare": 0.0038
+   "sampleEmptyShare": 0.0042
   },
   {
    "name": "NOME_POPULAR",
    "type": "string",
-   "sampleEmptyShare": 0.0038
+   "sampleEmptyShare": 0.0042
   },
   {
    "name": "VOLUME",
    "type": "string",
-   "sampleEmptyShare": 0.0024
+   "sampleEmptyShare": 0.0028
   },
   {
    "name": "EQUACAO_VOLUME",
    "type": "string",
-   "sampleEmptyShare": 0.0597
+   "sampleEmptyShare": 0.0595
   },
   {
    "name": "SITUACAO",
@@ -187,7 +187,7 @@
    "name": "DATA_DA_SITUACAO",
    "type": "date",
    "format": "%d/%m/%y",
-   "sampleEmptyShare": 0.0049
+   "sampleEmptyShare": 0.0048
   },
   {
    "name": "ULTIMO_TRAMITE",
@@ -209,11 +209,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T16:50:55+00:00",
-  "sha256": "9e8498d22bcd08114e3ba10038c537ed6d585795eeb7ed0a30bfd20471fee59b",
+  "observed_at": "2026-11-30T16:13:46+00:00",
+  "sha256": "52c198e1c88a8745929773d6dfa04252ee24406b9b924bb6871102dccb33decd",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 2883,
+  "sample_rows": 2890,
   "tables": 1,
   "distinct_headers": 1
  }

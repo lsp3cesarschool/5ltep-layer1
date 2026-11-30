@@ -44,7 +44,7 @@
   {
    "name": "Enquadramento Legal",
    "type": "string",
-   "sampleEmptyShare": 0.2932
+   "sampleEmptyShare": 0.2928
   },
   {
    "name": "Valor do Auto",
@@ -70,8 +70,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:30+00:00",
-  "sha256": "557f517c18d6937fac4b37425c3f99fc605529453c8f53ed569b8d2f68b0095d",
+  "observed_at": "2026-11-30T14:12:48+00:00",
+  "sha256": "036c916818441a6d18f7c4329a6bc49254bbbe836e9ee6e5c00b1e855a55010d",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

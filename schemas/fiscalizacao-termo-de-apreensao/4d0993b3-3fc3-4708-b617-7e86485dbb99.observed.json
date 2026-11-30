@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.1318
+   "sampleEmptyShare": 0.1522
   },
   {
    "name": "CD_TERMO_APREENSAO",
@@ -44,12 +44,12 @@
   {
    "name": "NU_PARAGRAFO_ARTIGO_NORMA",
    "type": "integer",
-   "sampleEmptyShare": 0.6564
+   "sampleEmptyShare": 0.6494
   },
   {
    "name": "NU_INCISO_ARTIGO_NORMA",
    "type": "integer",
-   "sampleEmptyShare": 0.599
+   "sampleEmptyShare": 0.5968
   },
   {
    "name": "CD_ALINEA_ARTIGO_NORMA",
@@ -58,22 +58,22 @@
   },
   {
    "name": "DH_IMPRESSAO_TERMO_APREENSAO",
-   "type": "date",
-   "format": "%Y-%m-%d",
+   "type": "datetime",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
    "type": "datetime",
-   "format": "%Y-%m-%d %H:%M",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T11:39:28+00:00",
-  "sha256": "2c46bd7fdf82451551f866d842523f21bdb5fbad46283c9189565384311d302d",
-  "encoding": "utf-8",
+  "observed_at": "2026-11-30T14:13:25+00:00",
+  "sha256": "aeef0517567b0b2f2a2e61d10cfb2af8c9815a978eff15025217b1a395e711ea",
+  "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,
   "tables": 1,

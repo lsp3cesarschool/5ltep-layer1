@@ -13,12 +13,12 @@
   {
    "name": "Ponto_de_coleta",
    "type": "string",
-   "sampleEmptyShare": 0.0026
+   "sampleEmptyShare": 0.0028
   },
   {
    "name": "CNPJ_do_ponto_de_coleta",
    "type": "string",
-   "sampleEmptyShare": 0.314
+   "sampleEmptyShare": 0.3146
   },
   {
    "name": "CEP",
@@ -48,7 +48,7 @@
   {
    "name": "Sitio_na_internet",
    "type": "string",
-   "sampleEmptyShare": 0.9394
+   "sampleEmptyShare": 0.9364
   },
   {
    "name": "Acondicionamento",
@@ -58,8 +58,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:53+00:00",
-  "sha256": "d2d42d9cca61023314bc1184bf0c430da721c7e0fa7471dc0b7cbe842147c7af",
+  "observed_at": "2026-11-30T16:35:58+00:00",
+  "sha256": "1b4cc8511eafa15d070833eb17fb7cb57e1e07ed7e9c5da227a05e89e8df3327",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

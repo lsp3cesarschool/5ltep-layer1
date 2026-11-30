@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.0282
+   "sampleEmptyShare": 0.042
   },
   {
    "name": "CD_TAD",
@@ -13,22 +13,21 @@
   {
    "name": "CD_SERIE_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.2474
+   "sampleEmptyShare": 0.2636
   },
   {
    "name": "ID_ESPECIME",
    "type": "integer",
-   "sampleEmptyShare": 0.235
+   "sampleEmptyShare": 0.2514
   },
   {
    "name": "CD_ESPECIME",
    "type": "string",
-   "sampleEmptyShare": 0.765
+   "sampleEmptyShare": 0.7486
   },
   {
    "name": "QT_ESPECIME",
    "type": "number",
-   "decimalChar": ",",
    "sampleEmptyShare": 0.0038
   },
   {
@@ -39,7 +38,7 @@
   {
    "name": "DS_PRODUTO",
    "type": "string",
-   "sampleEmptyShare": 0.4488
+   "sampleEmptyShare": 0.443
   },
   {
    "name": "ST_CARACTERISTICA",
@@ -55,17 +54,17 @@
    "falseValues": [
     "N"
    ],
-   "sampleEmptyShare": 0.7658
+   "sampleEmptyShare": 0.7494
   },
   {
    "name": "TP_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.461
+   "sampleEmptyShare": 0.45
   },
   {
    "name": "DS_GRUPO",
    "type": "string",
-   "sampleEmptyShare": 0.6026
+   "sampleEmptyShare": 0.6058
   },
   {
    "name": "ID_TAXONOMIA",
@@ -75,7 +74,7 @@
   {
    "name": "NO_CIENTIFICO",
    "type": "string",
-   "sampleEmptyShare": 0.5614
+   "sampleEmptyShare": 0.547
   },
   {
    "name": "NO_POPULAR",
@@ -91,53 +90,52 @@
    "falseValues": [
     "N"
    ],
-   "sampleEmptyShare": 0.53
+   "sampleEmptyShare": 0.5168
   },
   {
    "name": "DS_OBSERVACAO",
    "type": "string",
-   "sampleEmptyShare": 0.8464
+   "sampleEmptyShare": 0.8384
   },
   {
    "name": "DT_ALTERACAO",
-   "type": "date",
-   "format": "%Y-%m-%d",
-   "sampleEmptyShare": 0.7966
+   "type": "datetime",
+   "format": "%d/%m/%Y %H:%M",
+   "sampleEmptyShare": 0.7998
   },
   {
    "name": "VL_ESPECIME_APREENDIDO",
    "type": "number",
-   "decimalChar": ",",
-   "sampleEmptyShare": 0.765
+   "sampleEmptyShare": 0.7486
   },
   {
    "name": "CD_TERMO_DESTINO",
    "type": "string",
-   "sampleEmptyShare": 0.5678
+   "sampleEmptyShare": 0.56
   },
   {
    "name": "DS_TIPO_TERMO_DESTINO",
    "type": "string",
-   "sampleEmptyShare": 0.5678
+   "sampleEmptyShare": 0.56
   },
   {
    "name": "DT_APREENSAO",
-   "type": "date",
-   "format": "%Y-%m-%d",
+   "type": "datetime",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
    "type": "datetime",
-   "format": "%Y-%m-%d %H:%M",
+   "format": "%d/%m/%Y %H:%M",
    "sampleEmptyShare": 0.0
   }
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-02T11:37:13+00:00",
-  "sha256": "5a4de5c370ed164d70fc3745cd69f6286c0c7ce52ea830e97c0b9f2edb0b8262",
-  "encoding": "utf-8",
+  "observed_at": "2026-11-30T14:13:21+00:00",
+  "sha256": "a5df90a164b6e069e4e164deaec9cc6aaad55d26db16a6686d80ec9bfe217ab3",
+  "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,
   "tables": 1,

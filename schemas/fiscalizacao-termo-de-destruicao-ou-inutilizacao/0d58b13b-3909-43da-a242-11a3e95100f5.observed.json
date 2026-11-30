@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.0977
+   "sampleEmptyShare": 0.098
   },
   {
    "name": "NUM_TAD",
@@ -13,7 +13,7 @@
   {
    "name": "SER_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.6586
+   "sampleEmptyShare": 0.6602
   },
   {
    "name": "COD_SUBSTITUICAO",
@@ -23,12 +23,12 @@
   {
    "name": "SEQ_ESPECIME_APREENDIDO",
    "type": "integer",
-   "sampleEmptyShare": 0.4408
+   "sampleEmptyShare": 0.4415
   },
   {
    "name": "CD_ESPECIME",
    "type": "string",
-   "sampleEmptyShare": 0.5592
+   "sampleEmptyShare": 0.5585
   },
   {
    "name": "QTD_ESPECIME_APREENDIDO",
@@ -43,17 +43,17 @@
   {
    "name": "DESCRICAO_PRODUTO",
    "type": "string",
-   "sampleEmptyShare": 0.2268
+   "sampleEmptyShare": 0.2258
   },
   {
    "name": "SITUACAO_CARACTERISTICA",
    "type": "string",
-   "sampleEmptyShare": 0.3965
+   "sampleEmptyShare": 0.3974
   },
   {
    "name": "ST_PERECIVEL",
    "type": "string",
-   "sampleEmptyShare": 0.5592
+   "sampleEmptyShare": 0.5585
   },
   {
    "name": "TIPO",
@@ -63,22 +63,22 @@
   {
    "name": "GRUPO",
    "type": "string",
-   "sampleEmptyShare": 0.7044
+   "sampleEmptyShare": 0.7058
   },
   {
    "name": "SEQ_TAXONOMIA",
    "type": "integer",
-   "sampleEmptyShare": 0.8258
+   "sampleEmptyShare": 0.8266
   },
   {
    "name": "NOME_CIENTIFICO",
    "type": "string",
-   "sampleEmptyShare": 0.1206
+   "sampleEmptyShare": 0.122
   },
   {
    "name": "NOME_POPULAR",
    "type": "string",
-   "sampleEmptyShare": 0.2112
+   "sampleEmptyShare": 0.2102
   },
   {
    "name": "CITES",
@@ -94,18 +94,18 @@
   {
    "name": "OBSERVACAO",
    "type": "string",
-   "sampleEmptyShare": 0.6986
+   "sampleEmptyShare": 0.6973
   },
   {
    "name": "DAT_ALTERACAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.5929
+   "sampleEmptyShare": 0.5928
   },
   {
    "name": "NU_VALOR",
    "type": "integer",
-   "sampleEmptyShare": 0.5599
+   "sampleEmptyShare": 0.5593
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -116,11 +116,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:11+00:00",
-  "sha256": "6803b3bfca177de1664cd7b662023af518a5dc299820feef60264682bb17144c",
+  "observed_at": "2026-11-30T16:35:14+00:00",
+  "sha256": "9caeb8f8d9d8b5b9cf806f9036dbde9807cf30c7446e4198759de814cd91e1fe",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 3972,
+  "sample_rows": 3991,
   "tables": 1,
   "distinct_headers": 1
  }

@@ -3,7 +3,7 @@
   {
    "name": "SEQ_SOLTURA",
    "type": "string",
-   "sampleEmptyShare": 0.9236
+   "sampleEmptyShare": 0.9242
   },
   {
    "name": "NUM_SOLTURA",
@@ -18,7 +18,7 @@
   {
    "name": "COD_SUBSTITUICAO",
    "type": "string",
-   "sampleEmptyShare": 0.9842
+   "sampleEmptyShare": 0.9844
   },
   {
    "name": "DES_STATUS_FORMULARIO",
@@ -75,24 +75,24 @@
   {
    "name": "DES_LOCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.0663
+   "sampleEmptyShare": 0.0661
   },
   {
    "name": "NUM_LONGITUDE",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0642
+   "sampleEmptyShare": 0.064
   },
   {
    "name": "NUM_LATITUDE",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0642
+   "sampleEmptyShare": 0.064
   },
   {
    "name": "FORMA_ENTREGA",
    "type": "string",
-   "sampleEmptyShare": 0.9236
+   "sampleEmptyShare": 0.9242
   },
   {
    "name": "UNID_APRESENTACAO",
@@ -107,28 +107,28 @@
   {
    "name": "DES_JUSTIFICATIVA",
    "type": "string",
-   "sampleEmptyShare": 0.3224
+   "sampleEmptyShare": 0.3211
   },
   {
    "name": "DAT_ALTERACAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.9236
+   "sampleEmptyShare": 0.9242
   },
   {
    "name": "TIPO_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.9236
+   "sampleEmptyShare": 0.9242
   },
   {
    "name": "JUSTIFICATIVA_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.896
+   "sampleEmptyShare": 0.8968
   },
   {
    "name": "DES_OBSERVACAO",
    "type": "string",
-   "sampleEmptyShare": 0.5248
+   "sampleEmptyShare": 0.5246
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -139,11 +139,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T14:21:51+00:00",
-  "sha256": "83cf9dae252047acea5b5922b648b6f20d6800cd2d790db740f75921b05d9112",
+  "observed_at": "2026-11-30T14:44:55+00:00",
+  "sha256": "e9ac88b62073e97d6529626a0012b455431d29a11894bcaffa69ef2df27db2af",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 3365,
+  "sample_rows": 3391,
   "tables": 1,
   "distinct_headers": 1
  }

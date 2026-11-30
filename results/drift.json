@@ -1055,5 +1055,134 @@
    ],
    "schema_removed": true
   }
+ },
+ {
+  "id": "dc21313a7ae46a44",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-embargo",
+  "resource_id": "21347475-cd71-41de-a677-f0fbaa8c02b2",
+  "resource_name": "Enquadramento complementar",
+  "at": "2026-11-30T14:12:31+00:00",
+  "before_sha256": "20d85fd6787710ee15ac8e7d2983f6d1eeb0c46d40198f53f62d0e973cac8f44",
+  "after_sha256": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
+  "changes": {
+   "columns_added": [
+    "NUM_TAD",
+    "NU_LEI_COMP",
+    "NU_ARTIGO_COMP",
+    "NU_PAR_INC_AL"
+   ],
+   "columns_removed": [
+    "CD_TERMO_APREENSAO",
+    "ID_ENQUADRAMENTO",
+    "DS_DISPOSITIVO_LEGAL_COMPLEMENTAR",
+    "DS_ARTIGO_DISP_COMPLEMENTAR",
+    "DS_PAR_INC_AL_DISP_COMPLEMENTAR",
+    "DH_IMPRESSAO_TERMO_APREENSAO"
+   ]
+  }
+ },
+ {
+  "id": "7ab041ede1cd8997",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "081627a0-d158-44a8-88b0-600929e93526",
+  "resource_name": "Termo de apreensão – espécime apreendido",
+  "at": "2026-11-30T14:13:21+00:00",
+  "before_sha256": "5a4de5c370ed164d70fc3745cd69f6286c0c7ce52ea830e97c0b9f2edb0b8262",
+  "after_sha256": "a5df90a164b6e069e4e164deaec9cc6aaad55d26db16a6686d80ec9bfe217ab3",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "3878fcb7686bcb64",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "10869c00-3e91-4da2-99a9-e73c976a9af6",
+  "resource_name": "Termo de apreensão – anexos",
+  "at": "2026-11-30T14:13:25+00:00",
+  "before_sha256": "5512ddb83ad4743650031801685c2ac15a9704d54d2f8d50d7711fd5ce6a5062",
+  "after_sha256": "4603768bab8708514cdbc8693b0900e8c429cad99c84b81ee2c116b5a125b7cd",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "be5da3e744742ae3",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "e8f66578-2df7-424e-bd85-bcbf260243a9",
+  "resource_name": "Termo de apreensão - anexo",
+  "at": "2026-11-30T14:13:27+00:00",
+  "before_sha256": "b42d6c7c28de64591315d9a8780d81b13ca2a51470a40b9d66a4247571ac3a0d",
+  "after_sha256": "fd10b558110330bbe3a6482a962018ce45ffb098de7bd7e2b7895687d1a1038e",
+  "changes": {
+   "columns_reordered": true
+  }
+ },
+ {
+  "id": "91562e8115018347",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "4d0993b3-3fc3-4708-b617-7e86485dbb99",
+  "resource_name": "Termo de apreensão - enquadramento",
+  "at": "2026-11-30T14:13:25+00:00",
+  "before_sha256": "2c46bd7fdf82451551f866d842523f21bdb5fbad46283c9189565384311d302d",
+  "after_sha256": "aeef0517567b0b2f2a2e61d10cfb2af8c9815a978eff15025217b1a395e711ea",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "89b70f82ab242990",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b",
+  "resource_id": "92f92021-28df-42b7-bbbb-a4f77b3a078e",
+  "resource_name": "Bem destruído",
+  "at": "2026-11-30T14:13:28+00:00",
+  "before_sha256": "d52b7a84f6da92309c4547cbb31b67802ee66cebaf1d54183b9ff846431eb594",
+  "after_sha256": "7a5fd82beeed6ac6ca088d68fc69c65d527473ede853ae5331c48ab29a85a088",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "5d575895626d1a08",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "497ac942-f584-415c-bed8-a5bb09f97463",
+  "resource_name": "Termo de apreensão - enquadramento complementar",
+  "at": "2026-11-30T14:33:01+00:00",
+  "before_sha256": "20d85fd6787710ee15ac8e7d2983f6d1eeb0c46d40198f53f62d0e973cac8f44",
+  "after_sha256": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
+  "changes": {
+   "columns_added": [
+    "NUM_TAD",
+    "NU_LEI_COMP",
+    "NU_ARTIGO_COMP",
+    "NU_PAR_INC_AL"
+   ],
+   "columns_removed": [
+    "CD_TERMO_APREENSAO",
+    "ID_ENQUADRAMENTO",
+    "DS_DISPOSITIVO_LEGAL_COMPLEMENTAR",
+    "DS_ARTIGO_DISP_COMPLEMENTAR",
+    "DS_PAR_INC_AL_DISP_COMPLEMENTAR",
+    "DH_IMPRESSAO_TERMO_APREENSAO"
+   ]
+  }
  }
 ]

@@ -3,12 +3,12 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.1001
+   "sampleEmptyShare": 0.1003
   },
   {
    "name": "NUM_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.1001
+   "sampleEmptyShare": 0.1003
   },
   {
    "name": "SER_TAD",
@@ -49,11 +49,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-23T17:44:09+00:00",
-  "sha256": "c93fd5b94096bd74ae8dd6f269d2f431a9a333efb3f5c7178b8d78cf90d69aeb",
+  "observed_at": "2026-11-30T16:35:12+00:00",
+  "sha256": "f55ce58d3bc4cd5ac695bf618c75068081da0abb3bddc41f769e7cc6d86e1b01",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 1518,
+  "sample_rows": 1526,
   "tables": 1,
   "distinct_headers": 1
  }

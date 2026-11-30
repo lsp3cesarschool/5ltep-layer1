@@ -5,8 +5,8 @@
   "name": "IBAMA",
   "title": "IBAMA open data portal (Dados Abertos IBAMA)"
  },
- "generated_at": "2026-11-23T17:48:44+00:00",
- "census_at": "2026-11-23T13:22:07+00:00",
+ "generated_at": "2026-11-30T16:46:03+00:00",
+ "census_at": "2026-11-30T14:06:42+00:00",
  "method": {
   "rotation_days": 28,
   "sample_rows": 5000,
@@ -29,43 +29,43 @@
   "total": 79,
   "with_tables": 77,
   "by_level": {
-   "0": 44,
-   "1": 13,
-   "2": 20,
+   "0": 40,
+   "1": 12,
+   "2": 25,
    "3": 0,
    "4": 0
   }
  },
  "tables": {
-  "total": 193,
+  "total": 188,
   "by_level": {
-   "0": 75,
-   "1": 45,
-   "2": 73,
+   "0": 54,
+   "1": 32,
+   "2": 102,
    "3": 0,
    "4": 0
   },
-  "validated": 182,
-  "validation_coverage": 0.943,
+  "validated": 177,
+  "validation_coverage": 0.9415,
   "errors": 11,
   "queue_remaining": 0,
   "declared_gb": 0.0,
-  "size_unknown": 192,
+  "size_unknown": 187,
   "by_format": {
    "csv": {
-    "files": 98,
+    "files": 101,
     "gb": 0.0,
-    "size_unknown": 97
+    "size_unknown": 100
    },
    "zip": {
-    "files": 93,
+    "files": 84,
     "gb": 0.0,
-    "size_unknown": 93
+    "size_unknown": 84
    },
    "json": {
-    "files": 1,
+    "files": 2,
     "gb": 0.0,
-    "size_unknown": 1
+    "size_unknown": 2
    },
    "xml": {
     "files": 1,
@@ -77,35 +77,35 @@
   "queue_largest": []
  },
  "schema_sources": {
-  "described": 45,
-  "declared": 72
+  "declared": 101,
+  "described": 32
  },
  "conformance_by_source": {
-  "described": {
-   "verifiable": 45,
-   "conformant": 18,
-   "l1_rate": 0.4
-  },
   "declared": {
-   "verifiable": 72,
-   "conformant": 20,
-   "l1_rate": 0.2778
+   "verifiable": 101,
+   "conformant": 41,
+   "l1_rate": 0.4059
+  },
+  "described": {
+   "verifiable": 32,
+   "conformant": 10,
+   "l1_rate": 0.3125
   }
  },
- "verifiable": 117,
- "conformant": 38,
- "l1_rate": 0.3248,
+ "verifiable": 133,
+ "conformant": 51,
+ "l1_rate": 0.3835,
  "l1_pass": false,
  "drift": {
-  "observed": 16,
-  "declared": 8,
+  "observed": 23,
+  "declared": 21,
   "files_with_baseline": 188,
-  "first_baseline_at": "2026-11-02T11:32:15+00:00",
-  "last_observed_at": "2026-11-23T17:45:30+00:00"
+  "first_baseline_at": "2026-11-02T11:32:27+00:00",
+  "last_observed_at": "2026-11-30T16:39:42+00:00"
  },
  "coverage": {
-  "files": 193,
-  "read": 182,
+  "files": 188,
+  "read": 177,
   "empty": 0,
   "not_tabular": 0,
   "too_large": 0,
@@ -119,28 +119,22 @@
    "HTTP 404 · siscom.ibama.gov.br": 10,
    "other · stibamadadosabertosprd.blob.core.windows.net": 1
   },
-  "read_without_schema": 65,
-  "checked": 117,
-  "conform": 38,
-  "fail_missing_fields": 40,
-  "fail_undeclared_columns": 48,
-  "fail_cells_over_limit": 43,
-  "fail_only_cells": 30
+  "read_without_schema": 44,
+  "checked": 133,
+  "conform": 51,
+  "fail_missing_fields": 39,
+  "fail_undeclared_columns": 45,
+  "fail_cells_over_limit": 50,
+  "fail_only_cells": 36
  },
  "not_tables": {
-  "count": 6,
+  "count": 4,
   "resources": [
    {
     "dataset": "arrecadacao-com-tcfa",
     "id": "26417789-b10d-4528-b8aa-13ae8ba2139f",
     "name": "Arrecadação com TCFA",
     "contents": "zip without tables (first entries: ['arrecadacao_com_tcfa_AC.html', 'arrecadacao_com_tcfa_AL.html', 'arrecadacao_com_tcfa_AM.html', 'arrecadacao_com_tcfa_AP.html', 'arrecadacao_com_tcfa_BA.html'])"
-   },
-   {
-    "dataset": "arrecadacao-de-multas-ambientais-bens-tutelados",
-    "id": "9f200e1a-dd01-4328-9e44-127b7e7ee966",
-    "name": "Arrecadação de Multas Ambientais Distribuídas ...",
-    "contents": "zip without tables (first entries: ['arrecadacao_de_multas_ambientais_por_bens_tutelados_AC.html', 'arrecadacao_de_multas_ambientais_por_bens_tutelados_AL.html', 'arrecadacao_de_multas_ambientais_por_"
    },
    {
     "dataset": "ato-declaratorio-ambiental-ada",
@@ -159,67 +153,67 @@
     "id": "5b528448-8225-44ef-bb8a-f5bd26abc4d3",
     "name": "Volume de Julgamento de Auto de Infração",
     "contents": "zip without tables (first entries: ['julgamentos_auto_infracao_realizado_ambito_ibama_AC.html', 'julgamentos_auto_infracao_realizado_ambito_ibama_AL.html', 'julgamentos_auto_infracao_realizado_ambito_"
-   },
-   {
-    "dataset": "multas-ambientais-distribuidas-por-bens-tutelados",
-    "id": "45afa8f4-25ec-414d-8ea6-34a70814fc36",
-    "name": "Quantidade de Multas Ambientais Distribuídas ...",
-    "contents": "zip without tables (first entries: ['multas_ambientais_distribuidas_por_bens_tutelados_AC.html', 'multas_ambientais_distribuidas_por_bens_tutelados_AL.html', 'multas_ambientais_distribuidas_por_bens_t"
    }
   ]
  },
  "distributions": {
-  "tables_with_other_formats": 95,
-  "other_formats": 174,
-  "compared": 173,
-  "same_columns": 123,
+  "tables_with_other_formats": 98,
+  "other_formats": 179,
+  "compared": 178,
+  "same_columns": 127,
   "spelling_only": 22,
-  "different_columns": 28,
+  "different_columns": 29,
   "not_compared": {
    "error": 1
   },
   "by_format": {
-   "json": 87,
-   "xml": 87
+   "json": 89,
+   "xml": 90
   }
  },
  "network": {
   "total": {
-   "files": 193,
+   "files": 188,
    "failed_files": 11,
-   "gb": 28.2,
-   "minutes": 524.7,
-   "end_to_end_mb_s": 0.9,
-   "zip_download_mb_s": 21.17,
-   "first_byte_s_median": 0.18,
-   "network_share": 0.025,
-   "network_mb_s": 36.28,
-   "request_failures": {}
+   "gb": 27.72,
+   "minutes": 321.3,
+   "end_to_end_mb_s": 1.44,
+   "zip_download_mb_s": 24.91,
+   "first_byte_s_median": 0.2,
+   "network_share": 0.038,
+   "network_mb_s": 38.05,
+   "request_failures": {
+    "HTTP 404": 15
+   }
   },
   "by_host": {
    "stibamadadosabertosprd.blob.core.windows.net": {
-    "files": 149,
+    "files": 154,
     "failed_files": 1,
-    "gb": 25.42,
-    "minutes": 521.7,
-    "end_to_end_mb_s": 0.81,
-    "zip_download_mb_s": 21.19,
+    "gb": 24.96,
+    "minutes": 318.5,
+    "end_to_end_mb_s": 1.31,
+    "zip_download_mb_s": 24.91,
     "first_byte_s_median": 0.19,
-    "network_share": 0.024,
-    "network_mb_s": 33.29,
-    "request_failures": {}
+    "network_share": 0.034,
+    "network_mb_s": 37.9,
+    "request_failures": {
+     "HTTP 404": 10
+    }
    },
    "dadosabertos.ibama.gov.br": {
-    "files": 34,
+    "files": 24,
     "failed_files": 0,
-    "gb": 2.78,
-    "minutes": 3.0,
-    "end_to_end_mb_s": 15.34,
-    "zip_download_mb_s": 14.97,
-    "first_byte_s_median": 0.17,
-    "network_share": 0.076,
-    "network_mb_s": 202.9,
-    "request_failures": {}
+    "gb": 2.76,
+    "minutes": 2.8,
+    "end_to_end_mb_s": 16.59,
+    "zip_download_mb_s": null,
+    "first_byte_s_median": 0.23,
+    "network_share": 0.421,
+    "network_mb_s": 39.41,
+    "request_failures": {
+     "HTTP 404": 5
+    }
    },
    "siscom.ibama.gov.br": {
     "files": 10,
@@ -237,13 +231,13 @@
  },
  "findings": {
   "dictionaries": {
-   "total": 47,
+   "total": 66,
    "by_format": {
-    "CSV": 47
+    "CSV": 66
    },
-   "machine_readable": 47,
+   "machine_readable": 66,
    "human_readable": 0,
-   "machine_readable_and_read": 47,
+   "machine_readable_and_read": 66,
    "unreadable_by_reason": {},
    "pdf_link_not_a_pdf": 0,
    "unreachable": 0,
@@ -253,57 +247,57 @@
    "naming_another_dataset": 0
   },
   "links": {
-   "tables": 199,
+   "tables": 192,
    "by_method": {
-    "none": 80,
-    "header": 69,
-    "description": 46,
-    "name": 4
+    "header": 97,
+    "none": 57,
+    "description": 33,
+    "name": 5
    },
-   "fields_listed_in_description": 46
+   "fields_listed_in_description": 34
   },
   "types": {
-   "fields_declared": 949,
+   "fields_declared": 1317,
    "distinct_spellings": 60,
-   "fields_with_recognised_type": 0.9979,
+   "fields_with_recognised_type": 0.9985,
    "unrecognised_spellings": [
     "null"
    ],
    "top_spellings": {
+    "String": 237,
     "texto": 201,
+    "VARCHAR": 164,
     "string": 137,
-    "VARCHAR": 109,
-    "String": 103,
+    "INTEGER": 79,
+    "Integer": 55,
     "float": 40,
-    "INTEGER": 39,
     "int": 32,
-    "Integer": 27,
+    "DECIMAL": 31,
+    "Date": 26,
+    "CHAR": 26,
     "Texto (String)": 24,
-    "numero": 19,
-    "DECIMAL": 19,
-    "data (DD/MM/AA)": 18,
-    "CHAR": 14,
-    "número decimal": 13,
-    "Date": 11
+    "Decimal": 23,
+    "TEXT": 23,
+    "TIMESTAMP": 22
    },
-   "date_fields": 92,
-   "date_fields_with_declared_format": 0.3913
+   "date_fields": 139,
+   "date_fields_with_declared_format": 0.259
   },
   "files_vs_dictionaries": {
-   "checked": 117,
-   "with_declared_fields_missing": 40,
-   "with_undeclared_columns": 48,
+   "checked": 133,
+   "with_declared_fields_missing": 39,
+   "with_undeclared_columns": 45,
    "with_spelling_differences": 48,
-   "with_similar_names": 19,
-   "similar_names": 131,
+   "with_similar_names": 18,
+   "similar_names": 130,
    "declared_fields_missing": 303,
    "formats_inferred_from_data": {
-    "trueValues": 16,
-    "falseValues": 16,
-    "type": 11,
-    "format": 59,
-    "decimalChar": 24,
-    "groupChar": 20
+    "format": 141,
+    "decimalChar": 45,
+    "groupChar": 22,
+    "type": 35,
+    "trueValues": 29,
+    "falseValues": 29
    }
   },
   "copies": {
@@ -316,10 +310,10 @@
    "results_copied": 0
   },
   "files": {
-   "validated": 182,
+   "validated": 177,
    "encodings": {
-    "utf-8-sig": 83,
-    "utf-8": 99
+    "utf-8-sig": 87,
+    "utf-8": 90
    },
    "delimiters": {
     ";": 119
@@ -329,11 +323,11 @@
    "zips_with_several_headers": 2,
    "with_columns_without_name": 0,
    "not_tabular": 0,
-   "not_tables": 6,
+   "not_tables": 4,
    "formats": {
     "csv": 119,
-    "json": 31,
-    "xml": 32
+    "json": 29,
+    "xml": 29
    },
    "unreachable_by_reason": {
     "HTTP 404": 10,
@@ -361,11 +355,11 @@
    }
   },
   "delivery": {
-   "probed_at": "2026-11-23T13:22:07+00:00",
+   "probed_at": "2026-11-30T14:06:42+00:00",
    "hosts": {
     "dadosabertos.ibama.gov.br": {
-     "linked": 34,
-     "files": 34,
+     "linked": 24,
+     "files": 24,
      "served_by": [
       "dadosabertos.ibama.gov.br"
      ],
@@ -374,16 +368,15 @@
      ],
      "probes": 3,
      "range": "honoured",
-     "with_etag": 34,
-     "with_last_modified": 34,
+     "with_etag": 24,
+     "with_last_modified": 24,
      "without_validator": 0,
      "without_length": 0,
-     "of": 34,
+     "of": 24,
      "generic_type": 0,
-     "typed": 34,
+     "typed": 24,
      "content_types": {
-      "text/csv": 25,
-      "application/zip": 9
+      "text/csv": 24
      },
      "broken_links": 0,
      "redirect_loops": 0
@@ -407,8 +400,8 @@
      "redirect_loops": 0
     },
     "stibamadadosabertosprd.blob.core.windows.net": {
-     "linked": 149,
-     "files": 148,
+     "linked": 154,
+     "files": 153,
      "served_by": [
       "stibamadadosabertosprd.blob.core.windows.net"
      ],
@@ -417,15 +410,15 @@
      ],
      "probes": 3,
      "range": "honoured",
-     "with_etag": 148,
-     "with_last_modified": 148,
+     "with_etag": 153,
+     "with_last_modified": 153,
      "without_validator": 0,
      "without_length": 0,
-     "of": 148,
-     "generic_type": 148,
-     "typed": 148,
+     "of": 153,
+     "generic_type": 153,
+     "typed": 153,
      "content_types": {
-      "application/octet-stream": 148
+      "application/octet-stream": 153
      },
      "broken_links": 0,
      "redirect_loops": 0
@@ -441,8 +434,8 @@
     {
      "id": "media-type",
      "host": "stibamadadosabertosprd.blob.core.windows.net",
-     "n": 148,
-     "of": 148,
+     "n": 153,
+     "of": 153,
      "types": [
       "application/octet-stream"
      ]
@@ -469,11 +462,11 @@
   },
   {
    "name": "arrecadacao-de-multas-ambientais-bens-tutelados",
-   "level": 0,
+   "level": 2,
    "tables": 3,
-   "verifiable": 0,
-   "conformant": 0,
-   "l1_rate": null
+   "verifiable": 3,
+   "conformant": 3,
+   "l1_rate": 1.0
   },
   {
    "name": "ato-declaratorio-ambiental-ada",
@@ -597,11 +590,11 @@
   },
   {
    "name": "fiscalizacao-auto-de-infracao",
-   "level": 0,
+   "level": 2,
    "tables": 14,
-   "verifiable": 0,
-   "conformant": 0,
-   "l1_rate": null
+   "verifiable": 14,
+   "conformant": 11,
+   "l1_rate": 0.7857
   },
   {
    "name": "fiscalizacao-notificacao",
@@ -614,10 +607,10 @@
   {
    "name": "fiscalizacao-termo-de-apreensao",
    "level": 1,
-   "tables": 12,
-   "verifiable": 12,
-   "conformant": 11,
-   "l1_rate": 0.9167
+   "tables": 7,
+   "verifiable": 7,
+   "conformant": 6,
+   "l1_rate": 0.8571
   },
   {
    "name": "fiscalizacao-termo-de-demolicao",
@@ -653,7 +646,7 @@
   },
   {
    "name": "fiscalizacao-termo-de-embargo",
-   "level": 1,
+   "level": 2,
    "tables": 8,
    "verifiable": 8,
    "conformant": 3,
@@ -733,11 +726,11 @@
   },
   {
    "name": "multas-ambientais-distribuidas-por-bens-tutelados",
-   "level": 0,
+   "level": 2,
    "tables": 3,
-   "verifiable": 0,
-   "conformant": 0,
-   "l1_rate": null
+   "verifiable": 3,
+   "conformant": 3,
+   "l1_rate": 1.0
   },
   {
    "name": "pescador-profissional",
@@ -749,11 +742,11 @@
   },
   {
    "name": "pessoas-juridicas-inscritas-no-ctf-aida",
-   "level": 0,
+   "level": 2,
    "tables": 1,
-   "verifiable": 0,
-   "conformant": 0,
-   "l1_rate": null
+   "verifiable": 1,
+   "conformant": 1,
+   "l1_rate": 1.0
   },
   {
    "name": "pessoas-juridicas-inscritas-no-ctf-app",
