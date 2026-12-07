@@ -4,7 +4,7 @@
   "name": "IBAMA",
   "title": "IBAMA open data portal (Dados Abertos IBAMA)"
  },
- "generated_at": "2026-11-30T14:06:42+00:00",
+ "generated_at": "2026-12-07T13:56:22+00:00",
  "datasets": [
   {
    "name": "antropizacao-dos-biomas-extra-amazonicos",
@@ -361,6 +361,32 @@
      "candidate": "zip",
      "last_modified": "2026-07-08T20:23:15.261870",
      "size": null,
+     "attached": false,
+     "datastore": null,
+     "described": 0,
+     "link": null,
+     "level": 0
+    }
+   ],
+   "level": 0
+  },
+  {
+   "name": "audit-probe-1314123",
+   "title": "AUDIT PROBE 1314123 - 可删除",
+   "organization": "Dados Abertos",
+   "url": "https://dadosabertos.ibama.gov.br/dataset/audit-probe-1314123",
+   "metadata_modified": "2026-12-03T23:20:49.611845",
+   "resources_total": 1,
+   "dictionaries": [],
+   "tables": [
+    {
+     "id": "a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c",
+     "name": "probe-1314123",
+     "format": "TXT",
+     "url": "https://dadosabertos.ibama.gov.br/dataset/0aad26a3-e47d-44c9-a3cd-8ca084bfa977/resource/a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c/download/probe_1314123.txt",
+     "candidate": "csv",
+     "last_modified": "2026-12-03T23:12:32.242068",
+     "size": 20,
      "attached": false,
      "datastore": null,
      "described": 0,
@@ -801,7 +827,7 @@
    "title": "Efluentes Líquidos",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/efluentes-liquidos",
-   "metadata_modified": "2021-09-18T12:52:11.218795",
+   "metadata_modified": "2026-12-03T22:01:12.735306",
    "resources_total": 4,
    "dictionaries": [],
    "tables": [
@@ -809,9 +835,9 @@
      "id": "9ae4b7c3-6dd2-4e83-a117-7411c2cad222",
      "name": "Efluentes Líquidos",
      "format": "CSV",
-     "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/efluentesLiquidos/relatorio.csv",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/EFLUENTES_LIQUIDOS/efluentes_liquidos.csv",
      "candidate": "csv",
-     "last_modified": "2021-09-16T17:44:04.746117",
+     "last_modified": "2026-12-01T20:02:59.613874",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -821,13 +847,13 @@
        "id": "9856fa16-96ff-4192-9a06-13efda404c8c",
        "name": "Efluentes Líquidos",
        "format": "json",
-       "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/efluentesLiquidos/relatorio.json"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/EFLUENTES_LIQUIDOS/efluentes_liquidos.json"
       },
       {
        "id": "67fe00cd-9b62-4ede-a52a-d29e72d05823",
        "name": "Efluentes Líquidos",
        "format": "xml",
-       "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/efluentesLiquidos/relatorio.xml"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/EFLUENTES_LIQUIDOS/efluentes_liquidos.xml"
       }
      ],
      "link": null,
@@ -1783,7 +1809,7 @@
    "title": "Fiscalização - termo de apreensão",
    "organization": "Dados Abertos",
    "url": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao",
-   "metadata_modified": "2026-11-25T18:55:34.834350",
+   "metadata_modified": "2026-12-01T18:47:56.151465",
    "resources_total": 18,
    "dictionaries": [],
    "tables": [
@@ -1952,9 +1978,9 @@
      "id": "497ac942-f584-415c-bed8-a5bb09f97463",
      "name": "Termo de apreensão - enquadramento complementar",
      "format": "CSV",
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.csv",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO_COMPLEMENTAR/termo_apreensao_enquadramento_complementar.csv",
      "candidate": "csv",
-     "last_modified": "2026-11-18T13:59:34.850003",
+     "last_modified": "2026-12-01T18:47:10.496908",
      "size": null,
      "attached": false,
      "datastore": null,
@@ -1965,13 +1991,13 @@
        "id": "a96d568d-2beb-44bd-84ce-19522dd0f856",
        "name": "Termo de apreensão - enquadramento complementar",
        "format": "json",
-       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.json"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO_COMPLEMENTAR/termo_apreensao_enquadramento_complementar.json"
       },
       {
        "id": "76095503-a1e2-4e5d-8f02-fd05aa632522",
        "name": "Termo de apreensão - enquadramento complementar",
        "format": "xml",
-       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.xml"
+       "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO_COMPLEMENTAR/termo_apreensao_enquadramento_complementar.xml"
       }
      ],
      "link": {
@@ -3553,8 +3579,8 @@
      "link": {
       "dictionary": "c1c94c7c-48f7-41d9-afe4-5cb2f0343688",
       "part": 0,
-      "method": "name",
-      "score": 1.0
+      "method": "header",
+      "score": 0.857
      },
      "level": 2
     },
@@ -7989,23 +8015,23 @@
   }
  ],
  "delivery": {
-  "probed_at": "2026-11-30T14:06:42+00:00",
+  "probed_at": "2026-12-07T13:56:22+00:00",
   "by_host": {
    "dadosabertos.ibama.gov.br": [
     {
-     "id": "4aed5817-45fd-49b9-ad42-e5d8addc8621",
+     "id": "a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c",
      "candidate": "csv",
      "status": 206,
      "served_by": "dadosabertos.ibama.gov.br",
      "server": "cloudflare",
-     "accept_ranges": null,
+     "accept_ranges": "bytes",
      "etag": true,
      "last_modified": true,
      "content_length": true,
-     "content_type": "text/csv"
+     "content_type": "text/plain"
     },
     {
-     "id": "9ae4b7c3-6dd2-4e83-a117-7411c2cad222",
+     "id": "4aed5817-45fd-49b9-ad42-e5d8addc8621",
      "candidate": "csv",
      "status": 206,
      "served_by": "dadosabertos.ibama.gov.br",

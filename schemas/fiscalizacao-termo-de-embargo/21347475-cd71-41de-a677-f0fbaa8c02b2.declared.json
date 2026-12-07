@@ -53,7 +53,7 @@
    "sha256": "63b15c97120c52b4766118fd7057ab0714fe23e44033128ffaa5a84dc2eb4135",
    "reader": "csv",
    "part": "",
-   "link_method": "name"
+   "link_method": "header"
   }
  }
 }
