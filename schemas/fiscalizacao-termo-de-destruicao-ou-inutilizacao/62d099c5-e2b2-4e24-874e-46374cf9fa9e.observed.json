@@ -3,12 +3,12 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.1003
+   "sampleEmptyShare": 0.1086
   },
   {
    "name": "NUM_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.1003
+   "sampleEmptyShare": 0.1086
   },
   {
    "name": "SER_TAD",
@@ -18,7 +18,7 @@
   {
    "name": "COD_SUBSTITUICAO",
    "type": "string",
-   "sampleEmptyShare": 0.9954
+   "sampleEmptyShare": 0.9955
   },
   {
    "name": "ADMINISTRATIVO",
@@ -49,11 +49,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:35:12+00:00",
-  "sha256": "f55ce58d3bc4cd5ac695bf618c75068081da0abb3bddc41f769e7cc6d86e1b01",
+  "observed_at": "2026-12-07T18:17:13+00:00",
+  "sha256": "53ec094c411960a7fa734be4450fd316f584e761211db4405cc53ce889fe63f4",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 1526,
+  "sample_rows": 1547,
   "tables": 1,
   "distinct_headers": 1
  }

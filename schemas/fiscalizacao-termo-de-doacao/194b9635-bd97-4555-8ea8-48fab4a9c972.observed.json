@@ -23,7 +23,7 @@
   {
    "name": "SQ_ENQUADRAMENTO",
    "type": "integer",
-   "sampleEmptyShare": 0.0618
+   "sampleEmptyShare": 0.0592
   },
   {
    "name": "ADMINISTRATIVO",
@@ -33,27 +33,27 @@
   {
    "name": "NORMA_TIPO",
    "type": "string",
-   "sampleEmptyShare": 0.0618
+   "sampleEmptyShare": 0.0592
   },
   {
    "name": "NORMA_NUMERO",
    "type": "string",
-   "sampleEmptyShare": 0.5522
+   "sampleEmptyShare": 0.5458
   },
   {
    "name": "ARTIGO",
    "type": "string",
-   "sampleEmptyShare": 0.0618
+   "sampleEmptyShare": 0.0592
   },
   {
    "name": "NU_PARAGRAFO",
    "type": "string",
-   "sampleEmptyShare": 0.752
+   "sampleEmptyShare": 0.75
   },
   {
    "name": "NU_INCISO",
    "type": "string",
-   "sampleEmptyShare": 0.967
+   "sampleEmptyShare": 0.969
   },
   {
    "name": "CD_ALINEA",
@@ -69,8 +69,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:35:31+00:00",
-  "sha256": "3b2f99f9b7dfbe11a8c7c9df73652a25f39c1948eb21933c053003a0dfb3c8a6",
+  "observed_at": "2026-12-07T18:17:34+00:00",
+  "sha256": "2f4cc105b44ed24ce65ec7032083b8a1aae4ce3cbe1a6228363bf85c3c793507",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

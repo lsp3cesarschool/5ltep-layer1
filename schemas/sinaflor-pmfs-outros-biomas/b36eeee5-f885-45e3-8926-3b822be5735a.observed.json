@@ -50,12 +50,12 @@
   {
    "name": "IMOVEL_RURAL_VINCULADO",
    "type": "string",
-   "sampleEmptyShare": 0.2291
+   "sampleEmptyShare": 0.2289
   },
   {
    "name": "NRO_CAR_IMOVEL_RURAL",
    "type": "string",
-   "sampleEmptyShare": 0.2291
+   "sampleEmptyShare": 0.2289
   },
   {
    "name": "NOME_EMPREENDIMENTO_VINC",
@@ -198,13 +198,13 @@
   {
    "name": "ULTIMO_TRAMITE",
    "type": "string",
-   "sampleEmptyShare": 0.1983
+   "sampleEmptyShare": 0.1987
   },
   {
    "name": "DATA_DO_TRAMITE",
    "type": "date",
    "format": "%d/%m/%y",
-   "sampleEmptyShare": 0.1983
+   "sampleEmptyShare": 0.1987
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -215,11 +215,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:36:18+00:00",
-  "sha256": "22e20eb5ec5d1315f753ec4ba8c10226f7d07b2b9b3daca4ee53c128d3585bf5",
+  "observed_at": "2026-12-07T18:18:27+00:00",
+  "sha256": "d2714cba7d889e67b750a8d9385e4814a7810f555c7f41f18ba5548bbce22eae",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 1851,
+  "sample_rows": 1852,
   "tables": 1,
   "distinct_headers": 1
  }

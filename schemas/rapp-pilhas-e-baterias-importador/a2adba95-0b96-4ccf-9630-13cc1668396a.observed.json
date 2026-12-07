@@ -18,7 +18,7 @@
   {
    "name": "CNPJ do ponto de coleta",
    "type": "string",
-   "sampleEmptyShare": 0.3146
+   "sampleEmptyShare": 0.3164
   },
   {
    "name": "CEP",
@@ -48,7 +48,7 @@
   {
    "name": "Sítio na internet",
    "type": "string",
-   "sampleEmptyShare": 0.9362
+   "sampleEmptyShare": 0.9406
   },
   {
    "name": "Acondicionamento",
@@ -58,8 +58,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:36:00+00:00",
-  "sha256": "aa797f8cc1582965f7fbc0200e3fc57a8212a421f80a1bfdc6ca7ff64c420e20",
+  "observed_at": "2026-12-07T18:18:08+00:00",
+  "sha256": "562dade99da88e96c37a0559ab6c0670f798d22f9a8930382fb6fc2d1ec91e48",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

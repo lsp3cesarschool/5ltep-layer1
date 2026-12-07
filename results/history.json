@@ -286,5 +286,37 @@
   "gone_total": 15,
   "drift_observed": 23,
   "drift_declared": 21
+ },
+ {
+  "at": "2026-12-07T13:56:22+00:00",
+  "report_at": "2026-12-07T18:32:07+00:00",
+  "commit": "5ade39b",
+  "files": 189,
+  "read": 178,
+  "checked": 133,
+  "conform": 51,
+  "l1_rate": 0.3835,
+  "not_downloaded": 11,
+  "levels": [
+   55,
+   32,
+   102,
+   0,
+   0
+  ],
+  "dataset_levels": [
+   41,
+   12,
+   25,
+   0,
+   0
+  ],
+  "fixed": 0,
+  "broken": 0,
+  "new_files": 1,
+  "gone_files": 0,
+  "gone_total": 15,
+  "drift_observed": 25,
+  "drift_declared": 21
  }
 ]

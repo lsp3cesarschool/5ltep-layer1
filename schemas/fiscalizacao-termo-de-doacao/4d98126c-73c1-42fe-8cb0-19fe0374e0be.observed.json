@@ -3,7 +3,7 @@
   {
    "name": "SEQ_DOACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.0444
+   "sampleEmptyShare": 0.046
   },
   {
    "name": "NUM_DOACAO",
@@ -13,7 +13,7 @@
   {
    "name": "SER_DOACAO",
    "type": "string",
-   "sampleEmptyShare": 0.1624
+   "sampleEmptyShare": 0.164
   },
   {
    "name": "COD_SUBSTITUICAO",
@@ -23,12 +23,12 @@
   {
    "name": "SEQ_DOACAO_BEM",
    "type": "integer",
-   "sampleEmptyShare": 0.3298
+   "sampleEmptyShare": 0.33
   },
   {
    "name": "DES_BEM_APREENDIDO",
    "type": "string",
-   "sampleEmptyShare": 0.0676
+   "sampleEmptyShare": 0.0674
   },
   {
    "name": "DES_TIPO_BEM",
@@ -38,27 +38,27 @@
   {
    "name": "DES_TIPO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.103
+   "sampleEmptyShare": 0.1038
   },
   {
    "name": "QTD_DOACAO_BEM",
    "type": "number",
-   "sampleEmptyShare": 0.3298
+   "sampleEmptyShare": 0.33
   },
   {
    "name": "DES_UNIDADE_MEDIDA",
    "type": "string",
-   "sampleEmptyShare": 0.0208
+   "sampleEmptyShare": 0.02
   },
   {
    "name": "NU_VALOR",
    "type": "integer",
-   "sampleEmptyShare": 0.9556
+   "sampleEmptyShare": 0.954
   },
   {
    "name": "OBS_DOACAO_BEM",
    "type": "string",
-   "sampleEmptyShare": 0.3982
+   "sampleEmptyShare": 0.3984
   },
   {
    "name": "TIPO_VEICULO",
@@ -73,27 +73,27 @@
   {
    "name": "DES_MODELO",
    "type": "string",
-   "sampleEmptyShare": 0.9538
+   "sampleEmptyShare": 0.9546
   },
   {
    "name": "DES_PLACA_VEICULO",
    "type": "string",
-   "sampleEmptyShare": 0.9572
+   "sampleEmptyShare": 0.9578
   },
   {
    "name": "DES_COR",
    "type": "string",
-   "sampleEmptyShare": 0.9818
+   "sampleEmptyShare": 0.9826
   },
   {
    "name": "CHASSI_NUM_MOTOR",
    "type": "string",
-   "sampleEmptyShare": 0.9644
+   "sampleEmptyShare": 0.9652
   },
   {
    "name": "DES_ANO_VEICULO",
    "type": "integer",
-   "sampleEmptyShare": 0.9568
+   "sampleEmptyShare": 0.9574
   },
   {
    "name": "NU_ANO_MOD",
@@ -134,8 +134,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:35:24+00:00",
-  "sha256": "db1c9b6ec5df1fa7399904939982b8de5938f1e70ec839a6a99947d4562885e2",
+  "observed_at": "2026-12-07T18:17:25+00:00",
+  "sha256": "fc5fa166136ae7cadaf532b6cfc88e019cb41db0b3229a40f3fd806df9616eb8",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

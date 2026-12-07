@@ -2724,7 +2724,7 @@
  },
  "21e21d34-b71c-4f41-8ad3-ee5743fb8e00": {
   "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
-  "checked_at": "2026-11-30T16:26:55+00:00",
+  "checked_at": "2026-12-07T18:13:49+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "e38fda1b14f101d8",
   "ckan": {
@@ -2734,9 +2734,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.21,
-   "download_s": 35.41,
-   "network_s": 34.42
+   "first_byte_s": 0.84,
+   "download_s": 41.58,
+   "network_s": 39.97
   },
   "first_seen": "2026-10-03T10:31:15+00:00",
   "pass_history": [
@@ -2775,24 +2775,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:26:55+00:00",
-  "seconds": 254.8,
-  "sha256": "625ddc75c886ecfb00ac6805ce1fe2c113157e8138e7e6eb40125f46af037d5a",
-  "bytes": 854479703,
+  "validated_at": "2026-12-07T18:13:49+00:00",
+  "seconds": 211.3,
+  "sha256": "3007be1eb3946ba7935f9e6c9f7f4564bb8763a228d7734dfe7d83c4cc2c4bad",
+  "bytes": 855292949,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E9E8D474ECB",
-   "last_modified": "Mon, 30 Nov 2026 04:58:19 GMT",
-   "content_length": 854479703,
+   "etag": "0x8DF541E2A7F1DEC",
+   "last_modified": "Mon, 07 Dec 2026 04:54:24 GMT",
+   "content_length": 855292949,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 540,
-   "rows": 31186784,
+   "rows": 31225222,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -2837,7 +2841,7 @@
      "Número do Trecho": "NUMERO_TRECHO",
      "Tipo de Transporte": "TIPO_TRANSPORTE"
     },
-    "cells_checked": 124747136,
+    "cells_checked": 124900888,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -2863,7 +2867,7 @@
  },
  "45702319-7f8c-4e22-ade4-607935928c5e": {
   "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
-  "checked_at": "2026-11-30T16:30:34+00:00",
+  "checked_at": "2026-12-07T18:14:59+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "e38fda1b14f101d8",
   "ckan": {
@@ -2873,9 +2877,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.24,
-   "download_s": 40.59,
-   "network_s": 39.29
+   "first_byte_s": 0.28,
+   "download_s": 70.03,
+   "network_s": 68.76
   },
   "first_seen": "2026-10-03T10:33:49+00:00",
   "pass_history": [
@@ -2914,24 +2918,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:30:34+00:00",
-  "seconds": 926.0,
-  "sha256": "b17c3f41a704611c006f2ce5d17edc7e8a0ad935f5b4c9760037c9fe8cebe792",
-  "bytes": 1149078963,
+  "validated_at": "2026-12-07T18:14:59+00:00",
+  "seconds": 1054.3,
+  "sha256": "1c7dea6ef69eceb4ae9fb7e6b9cf7ff4bbb1ee164e2c95074d7754a9071cdf55",
+  "bytes": 1150179345,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4EA0CD8171C5",
-   "last_modified": "Mon, 30 Nov 2026 05:14:25 GMT",
-   "content_length": 1149078963,
+   "etag": "0x8DF54206C0988D7",
+   "last_modified": "Mon, 07 Dec 2026 05:10:33 GMT",
+   "content_length": 1150179345,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 540,
-   "rows": 31186784,
+   "rows": 31225222,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -2974,7 +2982,7 @@
      "Número do Trecho": "NUMERO_TRECHO",
      "Tipo de Transporte": "TIPO_TRANSPORTE"
     },
-    "cells_checked": 124747136,
+    "cells_checked": 124900888,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -3000,7 +3008,7 @@
  },
  "2b2107f4-8aea-4b27-9c0e-739f9d799026": {
   "dataset": "dof-trechos-e-veiculos-de-transportes-florestais-detalhes",
-  "checked_at": "2026-11-30T16:31:14+00:00",
+  "checked_at": "2026-12-07T18:16:02+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "e38fda1b14f101d8",
   "ckan": {
@@ -3010,9 +3018,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.26,
-   "download_s": 39.38,
-   "network_s": 38.11
+   "first_byte_s": 0.23,
+   "download_s": 62.32,
+   "network_s": 61.06
   },
   "first_seen": "2026-10-03T10:45:54+00:00",
   "pass_history": [
@@ -3051,24 +3059,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:31:14+00:00",
-  "seconds": 607.9,
-  "sha256": "06689cd227c3300e768ee2744b2fe81b7d0ae65eb74983014a22232aa0a75f9a",
-  "bytes": 1107400789,
+  "validated_at": "2026-12-07T18:16:02+00:00",
+  "seconds": 823.9,
+  "sha256": "b7094d9ea22e9d380c8e72adaa2c5ac98170c006abaf5494fc94232fac62dc49",
+  "bytes": 1108563968,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E9F55884D67",
-   "last_modified": "Mon, 30 Nov 2026 05:03:55 GMT",
-   "content_length": 1107400789,
+   "etag": "0x8DF541EEEF6A85F",
+   "last_modified": "Mon, 07 Dec 2026 04:59:54 GMT",
+   "content_length": 1108563968,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 540,
-   "rows": 31186784,
+   "rows": 31225222,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -3111,7 +3123,7 @@
      "Número do Trecho": "NUMERO_TRECHO",
      "Tipo de Transporte": "TIPO_TRANSPORTE"
     },
-    "cells_checked": 124747136,
+    "cells_checked": 124900888,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -6458,7 +6470,7 @@
  },
  "826b90b3-1fff-4ed2-a892-d3bb85370e15": {
   "dataset": "fiscalizacao-notificacao",
-  "checked_at": "2026-11-30T16:34:42+00:00",
+  "checked_at": "2026-12-07T18:16:39+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "4753c99736fa0671",
   "ckan": {
@@ -6468,9 +6480,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.21,
-   "download_s": 4.38,
-   "network_s": 4.07
+   "first_byte_s": 0.19,
+   "download_s": 4.66,
+   "network_s": 4.36
   },
   "distributions": [
    {
@@ -6531,24 +6543,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:34:42+00:00",
-  "seconds": 15.4,
-  "sha256": "a908126732ded5c9de90190a05f09b6a195592647297f5d2ce5afac181cf1ad1",
-  "bytes": 115340065,
+  "validated_at": "2026-12-07T18:16:39+00:00",
+  "seconds": 18.6,
+  "sha256": "6b4cd8ae5e2821c0a21428eb81de2d4833ef3544653be487ee1916c24d5821f8",
+  "bytes": 115613517,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4EC21F9E704E",
-   "last_modified": "Mon, 30 Nov 2026 09:12:57 GMT",
-   "content_length": 115340065,
+   "etag": "0x8DF5442C1C16E1B",
+   "last_modified": "Mon, 07 Dec 2026 09:16:20 GMT",
+   "content_length": 115613517,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 440587,
+   "rows": 440759,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -6568,25 +6584,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 17623480,
-    "cells_with_errors": 468002,
-    "error_rate": 0.026556,
+    "cells_checked": 17630360,
+    "cells_with_errors": 551387,
+    "error_rate": 0.031275,
     "errors_by_field": {
-     "DAT_NOTIFICACAO": {
-      "type": {
-       "count": 354252,
-       "rows": [
-        1,
-        2,
-        3,
-        4,
-        6
-       ]
-      }
-     },
      "PRAZO_APRESENTACAO": {
       "type": {
-       "count": 90558,
+       "count": 90730,
        "rows": [
         1,
         2,
@@ -6596,15 +6600,27 @@
        ]
       }
      },
+     "DAT_NOTIFICACAO": {
+      "type": {
+       "count": 437465,
+       "rows": [
+        74,
+        94,
+        100,
+        101,
+        103
+       ]
+      }
+     },
      "DAT_IMPRESSAO": {
       "type": {
        "count": 23192,
        "rows": [
-        21174,
-        21175,
-        24505,
-        25713,
-        25721
+        21346,
+        21347,
+        24677,
+        25885,
+        25893
        ]
       }
      }
@@ -6628,7 +6644,7 @@
      },
      "DAT_NOTIFICACAO": {
       "type": "datetime (date values carry a time)",
-      "format": "%Y-%m-%d %H:%M"
+      "format": "%Y-%m-%d %H:%M:%S"
      },
      "DAT_ALTERACAO": {
       "type": "datetime (date values carry a time)",
@@ -8706,7 +8722,7 @@
  },
  "0522b605-5c8e-4d04-a57a-ce217ce9bb61": {
   "dataset": "fiscalizacao-termo-de-demolicao",
-  "checked_at": "2026-11-30T16:34:53+00:00",
+  "checked_at": "2026-12-07T18:16:53+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "6c27dddc8a53379a",
   "ckan": {
@@ -8716,9 +8732,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.64,
-   "download_s": 1.89,
-   "network_s": 1.25
+   "first_byte_s": 0.18,
+   "download_s": 0.18,
+   "network_s": 0.0
   },
   "distributions": [
    {
@@ -8779,24 +8795,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:34:53+00:00",
-  "seconds": 6.0,
-  "sha256": "8d44d36d21e3a2a79b3c67c1a5e21f9a93bf352f71583a1091118be96bfa0ee4",
-  "bytes": 1001323,
+  "validated_at": "2026-12-07T18:16:53+00:00",
+  "seconds": 3.8,
+  "sha256": "ef6edc9bbe7e56d1c345a43e990618f30e0b9d3102774e385280d8cdfb1bc0a2",
+  "bytes": 1002206,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E97110D13F9",
-   "last_modified": "Mon, 30 Nov 2026 04:04:44 GMT",
-   "content_length": 1001323,
+   "etag": "0x8DF5416AE22FAFC",
+   "last_modified": "Mon, 07 Dec 2026 04:00:49 GMT",
+   "content_length": 1002206,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 1019,
+   "rows": 1020,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -8816,13 +8836,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 40760,
-    "cells_with_errors": 884,
-    "error_rate": 0.021688,
+    "cells_checked": 40800,
+    "cells_with_errors": 885,
+    "error_rate": 0.021691,
     "errors_by_field": {
      "NUM_SOLICITACAO_RECURSO": {
       "type": {
-       "count": 884,
+       "count": 885,
        "rows": [
         1,
         2,
@@ -8898,7 +8918,7 @@
  },
  "9e715d83-f7eb-4dcc-b686-23252325ebbf": {
   "dataset": "fiscalizacao-termo-de-demolicao",
-  "checked_at": "2026-11-30T16:34:57+00:00",
+  "checked_at": "2026-12-07T18:16:57+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "e2a94c7894024010",
   "ckan": {
@@ -8908,8 +8928,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.15,
-   "download_s": 0.15,
+   "first_byte_s": 0.19,
+   "download_s": 0.2,
    "network_s": 0.0
   },
   "distributions": [
@@ -8971,24 +8991,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:34:57+00:00",
-  "seconds": 1.8,
-  "sha256": "cdd5b476ef532f1f64b5468195a0de74c61c3686cb2936f3494d974e36bf0b60",
-  "bytes": 216927,
+  "validated_at": "2026-12-07T18:16:57+00:00",
+  "seconds": 2.1,
+  "sha256": "980a1b17175e59b9f51ad766dc243bdcdb2e108fe4098f3733ea8db77916c2ca",
+  "bytes": 217185,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E971196F711",
-   "last_modified": "Mon, 30 Nov 2026 04:04:45 GMT",
-   "content_length": 216927,
+   "etag": "0x8DF5416AE97D659",
+   "last_modified": "Mon, 07 Dec 2026 04:00:50 GMT",
+   "content_length": 217185,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 4181,
+   "rows": 4186,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9008,9 +9032,9 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 50172,
+    "cells_checked": 50232,
     "cells_with_errors": 41,
-    "error_rate": 0.000817,
+    "error_rate": 0.000816,
     "errors_by_field": {
      "COD_SUBSTITUICAO": {
       "type": {
@@ -9051,7 +9075,7 @@
  },
  "e62430da-5c2e-4447-94f7-bd2d92496137": {
   "dataset": "fiscalizacao-termo-de-demolicao",
-  "checked_at": "2026-11-30T16:34:59+00:00",
+  "checked_at": "2026-12-07T18:16:58+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "b9248c03438de845",
   "ckan": {
@@ -9061,8 +9085,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.18,
-   "download_s": 0.18,
+   "first_byte_s": 0.17,
+   "download_s": 0.17,
    "network_s": 0.0
   },
   "distributions": [
@@ -9124,17 +9148,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:34:59+00:00",
-  "seconds": 1.4,
-  "sha256": "3f4f7fb278961def696b8e54b65c4e20b209413d9b97547dbdc1d79203e0beb3",
+  "validated_at": "2026-12-07T18:16:58+00:00",
+  "seconds": 1.5,
+  "sha256": "6a7b674ffb7e5bae09eddd18f5146fa5fa48211f88005907cdfd24bb5f781050",
   "bytes": 17602,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E971204F4EE",
-   "last_modified": "Mon, 30 Nov 2026 04:04:45 GMT",
+   "etag": "0x8DF5416AF155326",
+   "last_modified": "Mon, 07 Dec 2026 04:00:51 GMT",
    "content_length": 17602,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -9188,7 +9216,7 @@
  },
  "e2279c55-804e-409b-aaaf-1b7408d8ca52": {
   "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-  "checked_at": "2026-11-30T16:35:00+00:00",
+  "checked_at": "2026-12-07T18:17:00+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "e3218c3d71ab37fa",
   "ckan": {
@@ -9199,8 +9227,8 @@
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
    "first_byte_s": 0.21,
-   "download_s": 1.06,
-   "network_s": 0.84
+   "download_s": 0.38,
+   "network_s": 0.16
   },
   "distributions": [
    {
@@ -9261,24 +9289,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:00+00:00",
-  "seconds": 5.7,
-  "sha256": "ae49b48b31dedcf642568fb4bdba082eba13062b521c8f99ccd74e28dd02e41d",
-  "bytes": 6793156,
+  "validated_at": "2026-12-07T18:17:00+00:00",
+  "seconds": 5.3,
+  "sha256": "76bdec60f5e7b781ea133bd00c997ddaf64f9d5bfe2f223c9241644354753634",
+  "bytes": 6819201,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E973B865995",
-   "last_modified": "Mon, 30 Nov 2026 04:05:55 GMT",
-   "content_length": 6793156,
+   "etag": "0x8DF5416D8BA0568",
+   "last_modified": "Mon, 07 Dec 2026 04:02:01 GMT",
+   "content_length": 6819201,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 9657,
+   "rows": 9696,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9298,13 +9330,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 405594,
-    "cells_with_errors": 3425,
-    "error_rate": 0.008444,
+    "cells_checked": 407232,
+    "cells_with_errors": 3439,
+    "error_rate": 0.008445,
     "errors_by_field": {
      "NOME_PESSOA_AUTUADA": {
       "type": {
-       "count": 3425,
+       "count": 3439,
        "rows": [
         80,
         81,
@@ -9380,7 +9412,7 @@
  },
  "13f87098-c079-458d-93b6-810b708eb1e3": {
   "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-  "checked_at": "2026-11-30T16:35:05+00:00",
+  "checked_at": "2026-12-07T18:17:05+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "6a08c861ccf7277b",
   "ckan": {
@@ -9390,9 +9422,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.22,
-   "download_s": 0.36,
-   "network_s": 0.14
+   "first_byte_s": 0.19,
+   "download_s": 0.2,
+   "network_s": 0.01
   },
   "distributions": [
    {
@@ -9453,24 +9485,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:05+00:00",
+  "validated_at": "2026-12-07T18:17:05+00:00",
   "seconds": 4.4,
-  "sha256": "51f0fd878530d489ae90aff17e3a190c410ea6560a128ca1ff85f08c6b9233d7",
-  "bytes": 3482546,
+  "sha256": "6ee7ea7585d5b5195e1bd3478020c9c0f1910b958eda113047b28e366bd2ecbb",
+  "bytes": 3501852,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E9735A886B2",
-   "last_modified": "Mon, 30 Nov 2026 04:05:45 GMT",
-   "content_length": 3482546,
+   "etag": "0x8DF5416D2CB4F63",
+   "last_modified": "Mon, 07 Dec 2026 04:01:51 GMT",
+   "content_length": 3501852,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 25187,
+   "rows": 25304,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9490,7 +9526,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 654862,
+    "cells_checked": 657904,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -9530,7 +9566,7 @@
  },
  "17d20dcb-1848-4f8a-a972-fa7dfe4a1e7f": {
   "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-  "checked_at": "2026-11-30T16:35:09+00:00",
+  "checked_at": "2026-12-07T18:17:09+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "fbf5d12556e908db",
   "ckan": {
@@ -9540,8 +9576,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.16,
-   "download_s": 0.16,
+   "first_byte_s": 0.18,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "distributions": [
@@ -9603,24 +9639,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:09+00:00",
-  "seconds": 3.3,
-  "sha256": "32136aa6d81f410fbf91b68f434301143b5c4d5613278e92ebd22cecc3e253bd",
-  "bytes": 1598819,
+  "validated_at": "2026-12-07T18:17:09+00:00",
+  "seconds": 3.8,
+  "sha256": "34610ba25e352e51ea0e27b4fb6f3d41345f6a84cfb408ce938770939969467c",
+  "bytes": 1610206,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E97328EE783",
-   "last_modified": "Mon, 30 Nov 2026 04:05:40 GMT",
-   "content_length": 1598819,
+   "etag": "0x8DF5416CFF6C90A",
+   "last_modified": "Mon, 07 Dec 2026 04:01:46 GMT",
+   "content_length": 1610206,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 28015,
+   "rows": 28225,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9640,13 +9680,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 336180,
-    "cells_with_errors": 28193,
-    "error_rate": 0.083863,
+    "cells_checked": 338700,
+    "cells_with_errors": 28403,
+    "error_rate": 0.083859,
     "errors_by_field": {
      "NORMA_TIPO": {
       "type": {
-       "count": 28015,
+       "count": 28225,
        "rows": [
         1,
         2,
@@ -9662,9 +9702,9 @@
        "rows": [
         146,
         302,
-        2726,
-        2983,
-        3156
+        2745,
+        3003,
+        3178
        ]
       }
      }
@@ -9695,7 +9735,7 @@
  },
  "62d099c5-e2b2-4e24-874e-46374cf9fa9e": {
   "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-  "checked_at": "2026-11-30T16:35:12+00:00",
+  "checked_at": "2026-12-07T18:17:13+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "6284d2c9db35e53a",
   "ckan": {
@@ -9705,8 +9745,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "distributions": [
@@ -9768,24 +9808,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:12+00:00",
-  "seconds": 2.0,
-  "sha256": "f55ce58d3bc4cd5ac695bf618c75068081da0abb3bddc41f769e7cc6d86e1b01",
-  "bytes": 102166,
+  "validated_at": "2026-12-07T18:17:13+00:00",
+  "seconds": 2.3,
+  "sha256": "53ec094c411960a7fa734be4450fd316f584e761211db4405cc53ce889fe63f4",
+  "bytes": 103125,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E973A4B5474",
-   "last_modified": "Mon, 30 Nov 2026 04:05:53 GMT",
-   "content_length": 102166,
+   "etag": "0x8DF5416D7707866",
+   "last_modified": "Mon, 07 Dec 2026 04:01:59 GMT",
+   "content_length": 103125,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 1526,
+   "rows": 1547,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9805,9 +9849,9 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 10682,
+    "cells_checked": 10829,
     "cells_with_errors": 7,
-    "error_rate": 0.000655,
+    "error_rate": 0.000646,
     "errors_by_field": {
      "COD_SUBSTITUICAO": {
       "type": {
@@ -9841,7 +9885,7 @@
  },
  "0d58b13b-3909-43da-a242-11a3e95100f5": {
   "dataset": "fiscalizacao-termo-de-destruicao-ou-inutilizacao",
-  "checked_at": "2026-11-30T16:35:14+00:00",
+  "checked_at": "2026-12-07T18:17:15+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "05167ff279d27bc0",
   "ckan": {
@@ -9914,24 +9958,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:14+00:00",
-  "seconds": 3.9,
-  "sha256": "9caeb8f8d9d8b5b9cf806f9036dbde9807cf30c7446e4198759de814cd91e1fe",
-  "bytes": 666437,
+  "validated_at": "2026-12-07T18:17:15+00:00",
+  "seconds": 4.2,
+  "sha256": "f51159fb48519156d8b1ccd704ad8136c2cfae4bd993498584ba3f60accd1acc",
+  "bytes": 667421,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E973A8B70EE",
-   "last_modified": "Mon, 30 Nov 2026 04:05:53 GMT",
-   "content_length": 666437,
+   "etag": "0x8DF5416D7B22D91",
+   "last_modified": "Mon, 07 Dec 2026 04:01:59 GMT",
+   "content_length": 667421,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 3991,
+   "rows": 3999,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -9951,13 +9999,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 83811,
-    "cells_with_errors": 1625,
-    "error_rate": 0.019389,
+    "cells_checked": 83979,
+    "cells_with_errors": 1627,
+    "error_rate": 0.019374,
     "errors_by_field": {
      "DAT_ALTERACAO": {
       "type": {
-       "count": 1625,
+       "count": 1627,
        "rows": [
         1,
         2,
@@ -10364,7 +10412,7 @@
  },
  "2c53046a-664c-4d27-8dd1-159b5f054448": {
   "dataset": "fiscalizacao-termo-de-doacao",
-  "checked_at": "2026-11-30T16:35:18+00:00",
+  "checked_at": "2026-12-07T18:17:19+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "fc9478add1329113",
   "ckan": {
@@ -10374,9 +10422,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.18,
-   "download_s": 0.74,
-   "network_s": 0.55
+   "first_byte_s": 0.19,
+   "download_s": 0.52,
+   "network_s": 0.32
   },
   "distributions": [
    {
@@ -10437,24 +10485,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:18+00:00",
-  "seconds": 6.7,
-  "sha256": "7808843334102c9e7a1a9b36026e2767814abcede01915e5be1b31f0d5d49721",
-  "bytes": 9096174,
+  "validated_at": "2026-12-07T18:17:19+00:00",
+  "seconds": 6.6,
+  "sha256": "738c29805bd4994163984d7e296e7931b6756790073a4f7a93968a7fffac3434",
+  "bytes": 9104183,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E8FAF8C55E9",
-   "last_modified": "Mon, 30 Nov 2026 03:11:54 GMT",
-   "content_length": 9096174,
+   "etag": "0x8DF540F89B07245",
+   "last_modified": "Mon, 07 Dec 2026 03:09:42 GMT",
+   "content_length": 9104183,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 21704,
+   "rows": 21720,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -10474,13 +10526,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 868160,
-    "cells_with_errors": 39543,
-    "error_rate": 0.045548,
+    "cells_checked": 868800,
+    "cells_with_errors": 39561,
+    "error_rate": 0.045535,
     "errors_by_field": {
      "DES_STATUS_FORMULARIO": {
       "type": {
-       "count": 20345,
+       "count": 20361,
        "rows": [
         1,
         2,
@@ -10516,7 +10568,7 @@
      },
      "FORMA_ENTREGA": {
       "type": {
-       "count": 4926,
+       "count": 4928,
        "rows": [
         6,
         15,
@@ -10587,7 +10639,7 @@
  },
  "4d98126c-73c1-42fe-8cb0-19fe0374e0be": {
   "dataset": "fiscalizacao-termo-de-doacao",
-  "checked_at": "2026-11-30T16:35:24+00:00",
+  "checked_at": "2026-12-07T18:17:25+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "ec573ae2db78ea88",
   "ckan": {
@@ -10597,8 +10649,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.18,
+   "first_byte_s": 0.24,
+   "download_s": 0.25,
    "network_s": 0.0
   },
   "distributions": [
@@ -10660,24 +10712,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:24+00:00",
-  "seconds": 3.7,
-  "sha256": "db1c9b6ec5df1fa7399904939982b8de5938f1e70ec839a6a99947d4562885e2",
-  "bytes": 3518470,
+  "validated_at": "2026-12-07T18:17:25+00:00",
+  "seconds": 4.3,
+  "sha256": "fc5fa166136ae7cadaf532b6cfc88e019cb41db0b3229a40f3fd806df9616eb8",
+  "bytes": 3519919,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E8FB8073B66",
-   "last_modified": "Mon, 30 Nov 2026 03:12:08 GMT",
-   "content_length": 3518470,
+   "etag": "0x8DF540F9185309E",
+   "last_modified": "Mon, 07 Dec 2026 03:09:55 GMT",
+   "content_length": 3519919,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 23624,
+   "rows": 23634,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -10697,7 +10753,7 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 614224,
+    "cells_checked": 614484,
     "cells_with_errors": 0,
     "error_rate": 0.0,
     "errors_by_field": {},
@@ -10741,7 +10797,7 @@
  },
  "7409947a-637a-4ac6-827f-caf439617944": {
   "dataset": "fiscalizacao-termo-de-doacao",
-  "checked_at": "2026-11-30T16:35:28+00:00",
+  "checked_at": "2026-12-07T18:17:29+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "f998b3424e51f22f",
   "ckan": {
@@ -10752,8 +10808,8 @@
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
    "first_byte_s": 0.21,
-   "download_s": 0.35,
-   "network_s": 0.14
+   "download_s": 0.38,
+   "network_s": 0.16
   },
   "distributions": [
    {
@@ -10890,24 +10946,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:28+00:00",
-  "seconds": 4.1,
-  "sha256": "d254da7c356185b1d2f9f642f0a1143e0f8bc7ee014ced62483c5d6b1356c9d5",
-  "bytes": 5800836,
+  "validated_at": "2026-12-07T18:17:29+00:00",
+  "seconds": 5.2,
+  "sha256": "457d7d790a955b67fe8f843cc171b4d3ed0650642ccaf68efd8876c70de2b70e",
+  "bytes": 5801796,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E8FBE3ACB23",
-   "last_modified": "Mon, 30 Nov 2026 03:12:18 GMT",
-   "content_length": 5800836,
+   "etag": "0x8DF540F97C181EA",
+   "last_modified": "Mon, 07 Dec 2026 03:10:05 GMT",
+   "content_length": 5801796,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 33631,
+   "rows": 33638,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -10927,13 +10987,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 739882,
-    "cells_with_errors": 11797,
-    "error_rate": 0.015944,
+    "cells_checked": 740036,
+    "cells_with_errors": 11804,
+    "error_rate": 0.015951,
     "errors_by_field": {
      "NUM_DOACAO": {
       "type": {
-       "count": 11797,
+       "count": 11804,
        "rows": [
         1,
         2,
@@ -10980,7 +11040,7 @@
  },
  "194b9635-bd97-4555-8ea8-48fab4a9c972": {
   "dataset": "fiscalizacao-termo-de-doacao",
-  "checked_at": "2026-11-30T16:35:31+00:00",
+  "checked_at": "2026-12-07T18:17:34+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "ebd3c2ec877a88c7",
   "ckan": {
@@ -10990,9 +11050,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.19,
-   "download_s": 0.2,
-   "network_s": 0.0
+   "first_byte_s": 0.18,
+   "download_s": 0.19,
+   "network_s": 0.01
   },
   "distributions": [
    {
@@ -11053,24 +11113,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:31+00:00",
-  "seconds": 3.6,
-  "sha256": "3b2f99f9b7dfbe11a8c7c9df73652a25f39c1948eb21933c053003a0dfb3c8a6",
-  "bytes": 2324708,
+  "validated_at": "2026-12-07T18:17:34+00:00",
+  "seconds": 4.1,
+  "sha256": "2f4cc105b44ed24ce65ec7032083b8a1aae4ce3cbe1a6228363bf85c3c793507",
+  "bytes": 2325107,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E8FC5876243",
-   "last_modified": "Mon, 30 Nov 2026 03:12:31 GMT",
-   "content_length": 2324708,
+   "etag": "0x8DF540F9F5343DB",
+   "last_modified": "Mon, 07 Dec 2026 03:10:18 GMT",
+   "content_length": 2325107,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 38760,
+   "rows": 38766,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -11090,31 +11154,19 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 503880,
-    "cells_with_errors": 45809,
-    "error_rate": 0.090913,
+    "cells_checked": 503958,
+    "cells_with_errors": 45819,
+    "error_rate": 0.090918,
     "errors_by_field": {
      "NORMA_NUMERO": {
       "type": {
-       "count": 21022,
+       "count": 21026,
        "rows": [
         1,
+        2,
         4,
-        6,
-        8,
-        9
-       ]
-      }
-     },
-     "NU_PARAGRAFO": {
-      "type": {
-       "count": 14949,
-       "rows": [
-        3,
-        11,
-        14,
-        17,
-        19
+        5,
+        7
        ]
       }
      },
@@ -11123,10 +11175,22 @@
        "count": 8588,
        "rows": [
         4,
+        5,
+        6,
+        10,
+        12
+       ]
+      }
+     },
+     "NU_PARAGRAFO": {
+      "type": {
+       "count": 14955,
+       "rows": [
+        8,
         9,
         10,
-        11,
-        20
+        12,
+        27
        ]
       }
      },
@@ -11134,11 +11198,11 @@
       "type": {
        "count": 1250,
        "rows": [
-        35023,
-        35048,
-        35058,
-        35059,
-        35061
+        34649,
+        34654,
+        34655,
+        36106,
+        36107
        ]
       }
      }
@@ -11170,7 +11234,7 @@
  },
  "d9c1208f-1f35-4708-b9fb-abd022de894c": {
   "dataset": "fiscalizacao-termo-de-doacao",
-  "checked_at": "2026-11-30T16:35:35+00:00",
+  "checked_at": "2026-12-07T18:17:38+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "bfc7dee44ddbf26f",
   "ckan": {
@@ -11180,8 +11244,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.18,
-   "download_s": 0.19,
+   "first_byte_s": 0.17,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "distributions": [
@@ -11243,24 +11307,28 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:35+00:00",
-  "seconds": 3.3,
-  "sha256": "870036b5b484b91017ab6c3d70ba5b3187680b6faf09604f3feffcb5c638f89d",
-  "bytes": 1849364,
+  "validated_at": "2026-12-07T18:17:38+00:00",
+  "seconds": 3.8,
+  "sha256": "ea7fa4c897630e4ccb70f34b50fbd50e48897b1a971b53602ebc019bca4913cb",
+  "bytes": 1849670,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E8FCA8F6758",
-   "last_modified": "Mon, 30 Nov 2026 03:12:39 GMT",
-   "content_length": 1849364,
+   "etag": "0x8DF540FA43B7DB2",
+   "last_modified": "Mon, 07 Dec 2026 03:10:26 GMT",
+   "content_length": 1849670,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 38760,
+   "rows": 38766,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -11280,19 +11348,19 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 426360,
+    "cells_checked": 426426,
     "cells_with_errors": 1250,
-    "error_rate": 0.002932,
+    "error_rate": 0.002931,
     "errors_by_field": {
      "NUM_DOACAO": {
       "type": {
        "count": 1250,
        "rows": [
-        26875,
-        26917,
-        26925,
-        26926,
-        26927
+        22577,
+        22581,
+        22583,
+        22622,
+        22630
        ]
       }
      }
@@ -12836,7 +12904,7 @@
  },
  "f0073116-1642-4e4d-ac1f-153f3fcd21b4": {
   "dataset": "fiscalizacao-termo-de-incineracao",
-  "checked_at": "2026-11-30T16:35:38+00:00",
+  "checked_at": "2026-12-07T18:17:42+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "e4247b03c7f56fdd",
   "ckan": {
@@ -12846,8 +12914,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "distributions": [
@@ -12909,17 +12977,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:38+00:00",
-  "seconds": 4.3,
-  "sha256": "d486e05fc4b7df210ba076856f8061c0916224297c0f7b12ff610e8b1d35bbda",
+  "validated_at": "2026-12-07T18:17:42+00:00",
+  "seconds": 4.2,
+  "sha256": "962160536d05548ee0eb8585fa8b0582fa9690713baa87eb22469cd127403ebb",
   "bytes": 375275,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E971CCBAF2B",
-   "last_modified": "Mon, 30 Nov 2026 04:05:04 GMT",
+   "etag": "0x8DF5416B90A5CDE",
+   "last_modified": "Mon, 07 Dec 2026 04:01:08 GMT",
    "content_length": 375275,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -13002,7 +13074,7 @@
  },
  "08a27674-c9f2-4cd9-a4b9-2b2e3cf00948": {
   "dataset": "fiscalizacao-termo-de-incineracao",
-  "checked_at": "2026-11-30T16:35:42+00:00",
+  "checked_at": "2026-12-07T18:17:46+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "baa008835193ba00",
   "ckan": {
@@ -13012,8 +13084,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.18,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "distributions": [
@@ -13075,17 +13147,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:42+00:00",
-  "seconds": 3.1,
-  "sha256": "7a35122ee38a22e8041b5a6c64b474ad5935f946b2aa158861dc0e9fb438d438",
+  "validated_at": "2026-12-07T18:17:46+00:00",
+  "seconds": 3.4,
+  "sha256": "f2291f83c488c0269aeeb6fe896e7ee334c34f61babe9ceb00a6f58f59488ba8",
   "bytes": 191309,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E971D2F81BB",
-   "last_modified": "Mon, 30 Nov 2026 04:05:04 GMT",
+   "etag": "0x8DF5416B9622C64",
+   "last_modified": "Mon, 07 Dec 2026 04:01:08 GMT",
    "content_length": 191309,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -13141,7 +13217,7 @@
  },
  "589ea44c-cc80-4d1c-9797-af3b8646202c": {
   "dataset": "fiscalizacao-termo-de-incineracao",
-  "checked_at": "2026-11-30T16:35:45+00:00",
+  "checked_at": "2026-12-07T18:17:49+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "5eb890458ad9c55a",
   "ckan": {
@@ -13151,8 +13227,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.33,
-   "download_s": 0.33,
+   "first_byte_s": 0.21,
+   "download_s": 0.21,
    "network_s": 0.0
   },
   "distributions": [
@@ -13214,17 +13290,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:45+00:00",
-  "seconds": 1.6,
-  "sha256": "e1c1e849064e4ce4d5476f9a7b8b2858e02dad977a293567898724e7cb00b6a9",
+  "validated_at": "2026-12-07T18:17:49+00:00",
+  "seconds": 1.4,
+  "sha256": "662b74675cbdc477923b8f9da537c17720a113df454a3a4eede0fd8438a3a967",
   "bytes": 13782,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E971D6BD1AA",
-   "last_modified": "Mon, 30 Nov 2026 04:05:05 GMT",
+   "etag": "0x8DF5416B9974AE7",
+   "last_modified": "Mon, 07 Dec 2026 04:01:08 GMT",
    "content_length": 13782,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -14165,7 +14245,7 @@
  },
  "4822e6fa-c4af-4ab8-8ca6-04014f4b3c45": {
   "dataset": "fiscalizacao-termo-de-suspensao",
-  "checked_at": "2026-11-30T16:35:46+00:00",
+  "checked_at": "2026-12-07T18:17:50+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "c3f85c2f522ff20e",
   "ckan": {
@@ -14175,9 +14255,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.2,
-   "download_s": 0.35,
-   "network_s": 0.14
+   "first_byte_s": 0.22,
+   "download_s": 0.4,
+   "network_s": 0.16
   },
   "distributions": [
    {
@@ -14238,24 +14318,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:46+00:00",
-  "seconds": 3.9,
-  "sha256": "7c518089aba0fa701d78d663d145efc1ec801a04d056950e8fca4d9563019ab5",
-  "bytes": 8091602,
+  "validated_at": "2026-12-07T18:17:50+00:00",
+  "seconds": 5.3,
+  "sha256": "fb9cc9cd90a66a7801ca92477e9457db2da28881d3e9f100e438d031f4eadd44",
+  "bytes": 8105587,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E9789AAAECE",
-   "last_modified": "Mon, 30 Nov 2026 04:08:06 GMT",
-   "content_length": 8091602,
+   "etag": "0x8DF54172B53277E",
+   "last_modified": "Mon, 07 Dec 2026 04:04:19 GMT",
+   "content_length": 8105587,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 10560,
+   "rows": 10581,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -14277,13 +14361,13 @@
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 390720,
-    "cells_with_errors": 10115,
-    "error_rate": 0.025888,
+    "cells_checked": 391497,
+    "cells_with_errors": 10136,
+    "error_rate": 0.02589,
     "errors_by_field": {
      "CD_ACAO_FISCALIZATORIA": {
       "type": {
-       "count": 6867,
+       "count": 6888,
        "rows": [
         1,
         2,
@@ -14297,11 +14381,11 @@
       "type": {
        "count": 3248,
        "rows": [
-        22,
-        273,
-        394,
-        415,
-        444
+        37,
+        293,
+        414,
+        435,
+        464
        ]
       }
      }
@@ -14354,7 +14438,7 @@
  },
  "5b31395e-1e45-4840-ab84-a2532212caa3": {
   "dataset": "fiscalizacao-termo-de-suspensao",
-  "checked_at": "2026-11-30T16:35:50+00:00",
+  "checked_at": "2026-12-07T18:17:55+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "06e2c4c16b41bbd3",
   "ckan": {
@@ -14364,8 +14448,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "distributions": [
@@ -14427,17 +14511,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:50+00:00",
-  "seconds": 3.2,
-  "sha256": "afba816ba4b76823b1ef445daa3323995a8031e2dad974b793a1e13f6c3d0deb",
+  "validated_at": "2026-12-07T18:17:55+00:00",
+  "seconds": 3.4,
+  "sha256": "f4efdc09ebe331d9d300028f5e64d965ac6abb4ec6ea4b1c7b19815d088e4be8",
   "bytes": 471285,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E978FBC24C7",
-   "last_modified": "Mon, 30 Nov 2026 04:08:16 GMT",
+   "etag": "0x8DF54173264202D",
+   "last_modified": "Mon, 07 Dec 2026 04:04:31 GMT",
    "content_length": 471285,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -14470,18 +14558,6 @@
     "cells_with_errors": 14483,
     "error_rate": 0.188507,
     "errors_by_field": {
-     "NORMA_NUMERO": {
-      "type": {
-       "count": 3826,
-       "rows": [
-        1,
-        3,
-        5,
-        7,
-        9
-       ]
-      }
-     },
      "NU_PARAGRAFO": {
       "type": {
        "count": 7542,
@@ -14498,6 +14574,18 @@
       "type": {
        "count": 2882,
        "rows": [
+        1,
+        3,
+        5,
+        7,
+        9
+       ]
+      }
+     },
+     "NORMA_NUMERO": {
+      "type": {
+       "count": 3826,
+       "rows": [
         2,
         4,
         6,
@@ -14510,11 +14598,11 @@
       "type": {
        "count": 233,
        "rows": [
-        19,
-        63,
-        107,
-        229,
-        233
+        6,
+        55,
+        126,
+        220,
+        230
        ]
       }
      }
@@ -14540,7 +14628,7 @@
  },
  "0c2237c6-bfca-4ab7-8063-03dc8bf72c11": {
   "dataset": "fiscalizacao-termo-de-suspensao",
-  "checked_at": "2026-11-30T16:35:53+00:00",
+  "checked_at": "2026-12-07T18:17:59+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "22d919a94fd8deb3",
   "ckan": {
@@ -14550,8 +14638,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "distributions": [
@@ -14613,17 +14701,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:53+00:00",
-  "seconds": 1.9,
-  "sha256": "1575a0623574736948c96106a126cae41eece6af62ce5965506e29d40fbbb4af",
+  "validated_at": "2026-12-07T18:17:59+00:00",
+  "seconds": 2.0,
+  "sha256": "164d695115b05c88a9440a0eadd1c14e8c67ceaaa6670d473f9fbf3c3a678792",
   "bytes": 85882,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E979110DE5C",
-   "last_modified": "Mon, 30 Nov 2026 04:08:19 GMT",
+   "etag": "0x8DF541733C49665",
+   "last_modified": "Mon, 07 Dec 2026 04:04:33 GMT",
    "content_length": 85882,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -18348,7 +18440,7 @@
  },
  "6c96417b-b6bf-4599-bb11-471c14ddbe56": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:55+00:00",
+  "checked_at": "2026-12-07T18:18:01+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "1b756ff437345c2c",
   "ckan": {
@@ -18358,8 +18450,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.18,
+   "first_byte_s": 0.19,
+   "download_s": 0.2,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:02+00:00",
@@ -18399,17 +18491,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:55+00:00",
-  "seconds": 0.5,
-  "sha256": "940eab0fcf3f8a8672227fb6e7bcf721a7111aeeddadb5bf5aa9352fbd81d478",
+  "validated_at": "2026-12-07T18:18:01+00:00",
+  "seconds": 0.7,
+  "sha256": "1cae52f5c34493b87a6dbc02be859496f0602a4cce4e42bcf450a1294e045e74",
   "bytes": 304622,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91A0C6C832",
-   "last_modified": "Mon, 30 Nov 2026 03:25:48 GMT",
+   "etag": "0x8DF541205B92C3C",
+   "last_modified": "Mon, 07 Dec 2026 03:27:29 GMT",
    "content_length": 304622,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -18501,7 +18597,7 @@
  },
  "0dcf7b76-12fd-498e-9ae2-d3de8e5331cb": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:55+00:00",
+  "checked_at": "2026-12-07T18:18:01+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "1b756ff437345c2c",
   "ckan": {
@@ -18511,8 +18607,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.18,
-   "download_s": 0.19,
+   "first_byte_s": 0.16,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:02+00:00",
@@ -18552,17 +18648,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:55+00:00",
-  "seconds": 1.0,
-  "sha256": "98562c65739d55c3286fa83110869d3998120a29c41fbbcf1b3e5f58f91ec039",
+  "validated_at": "2026-12-07T18:18:01+00:00",
+  "seconds": 1.2,
+  "sha256": "d6bb9c353339fa9a6c1198d21e5be19473bdfc914caab15c21de5c2abd84e991",
   "bytes": 457125,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91A0EF7F1A",
-   "last_modified": "Mon, 30 Nov 2026 03:25:48 GMT",
+   "etag": "0x8DF541205D478E3",
+   "last_modified": "Mon, 07 Dec 2026 03:27:29 GMT",
    "content_length": 457125,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -18663,7 +18763,7 @@
  },
  "8b4cc0cb-f3c6-4fe3-be79-94ab1867df71": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:56+00:00",
+  "checked_at": "2026-12-07T18:18:02+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "1b756ff437345c2c",
   "ckan": {
@@ -18673,8 +18773,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.16,
-   "download_s": 0.17,
+   "first_byte_s": 0.17,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:03+00:00",
@@ -18714,17 +18814,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:56+00:00",
-  "seconds": 0.9,
-  "sha256": "a47d7ff43a911e3cbba6148d16cbfbf97112962ccb45effc43cde2cb784a43fe",
+  "validated_at": "2026-12-07T18:18:02+00:00",
+  "seconds": 1.0,
+  "sha256": "582f3cebe154d50329686ca42fa7e84b8e797825725c083c01babbf6d8fd154f",
   "bytes": 445777,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91A0D92A08",
-   "last_modified": "Mon, 30 Nov 2026 03:25:48 GMT",
+   "etag": "0x8DF541205C2E565",
+   "last_modified": "Mon, 07 Dec 2026 03:27:29 GMT",
    "content_length": 445777,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -19252,7 +19356,7 @@
  },
  "4260f6e2-6598-415a-a371-0a8bf7b16bd6": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:57+00:00",
+  "checked_at": "2026-12-07T18:18:03+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "802fa19935973df1",
   "ckan": {
@@ -19262,8 +19366,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.19,
-   "download_s": 0.19,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:05+00:00",
@@ -19303,17 +19407,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:57+00:00",
+  "validated_at": "2026-12-07T18:18:03+00:00",
   "seconds": 0.3,
-  "sha256": "e2f7a1efe491f4efeb5bac3ebbc8183837ca88070a6e0e8ce29c392c68365912",
+  "sha256": "9c5885bb38d5e766343d21b6943c046f7256df72382fb5a180e9cd385c2952be",
   "bytes": 105662,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E919B7FAAD1",
-   "last_modified": "Mon, 30 Nov 2026 03:25:39 GMT",
+   "etag": "0x8DF5411EAB01911",
+   "last_modified": "Mon, 07 Dec 2026 03:26:43 GMT",
    "content_length": 105662,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -19383,7 +19491,7 @@
  },
  "7fcc2bcd-fdb0-4be5-b215-37973dc6dd2f": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:57+00:00",
+  "checked_at": "2026-12-07T18:18:03+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "802fa19935973df1",
   "ckan": {
@@ -19393,9 +19501,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.21,
-   "network_s": 0.03
+   "first_byte_s": 0.18,
+   "download_s": 0.18,
+   "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:06+00:00",
   "pass_history": [
@@ -19434,17 +19542,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:57+00:00",
+  "validated_at": "2026-12-07T18:18:03+00:00",
   "seconds": 0.5,
-  "sha256": "b81b1e5f08c8adb481fc3950534045d9d127d1aaa12c56eb88f1a407cf6f15e1",
+  "sha256": "6f1ffec1201a5008e5c11dc0a49216edfc809cbe17c22da9fddd988c6eccbaf0",
   "bytes": 159174,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E919B9A102D",
-   "last_modified": "Mon, 30 Nov 2026 03:25:39 GMT",
+   "etag": "0x8DF5411EAC93709",
+   "last_modified": "Mon, 07 Dec 2026 03:26:44 GMT",
    "content_length": 159174,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -19519,7 +19631,7 @@
  },
  "ebca9d7f-aceb-4c50-9f48-34f502d2eb55": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:57+00:00",
+  "checked_at": "2026-12-07T18:18:04+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "802fa19935973df1",
   "ckan": {
@@ -19570,17 +19682,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:57+00:00",
+  "validated_at": "2026-12-07T18:18:04+00:00",
   "seconds": 0.4,
-  "sha256": "c0cac6d43c8db0c788f2953b4c1010787f69b1e416f838e31fef6bd4c8345460",
+  "sha256": "69fee3c825d3185aed47418b1bdbf122a5a32844c180ef28dfe1ad3d031e4709",
   "bytes": 155540,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E919B88C845",
-   "last_modified": "Mon, 30 Nov 2026 03:25:39 GMT",
+   "etag": "0x8DF5411EAB7A242",
+   "last_modified": "Mon, 07 Dec 2026 03:26:43 GMT",
    "content_length": 155540,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -19648,7 +19764,7 @@
  },
  "6c1ec9e7-6615-4b99-bd38-a64d1267a3c8": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:58+00:00",
+  "checked_at": "2026-12-07T18:18:04+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "4df13a5a7e3afe2c",
   "ckan": {
@@ -19658,8 +19774,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.22,
-   "download_s": 0.27,
+   "first_byte_s": 0.2,
+   "download_s": 0.26,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:07+00:00",
@@ -19699,18 +19815,22 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:58+00:00",
-  "seconds": 0.8,
-  "sha256": "41bdfc00d3447c0f0fd2e54fbc1aac836033d693b13ae88e3a71721792c91c70",
-  "bytes": 3644460,
+  "validated_at": "2026-12-07T18:18:04+00:00",
+  "seconds": 1.1,
+  "sha256": "0fc81d38b969e278bef4c645212ce467e65af9aac73014c09de377bdfbcbae08",
+  "bytes": 3620692,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91DDA076F7",
-   "last_modified": "Mon, 30 Nov 2026 03:27:30 GMT",
-   "content_length": 3644460,
+   "etag": "0x8DF5411FDA3B851",
+   "last_modified": "Mon, 07 Dec 2026 03:27:15 GMT",
+   "content_length": 3620692,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
@@ -19763,7 +19883,7 @@
  },
  "d7f3fcc4-4a5d-413e-9213-9f6ede3a1380": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:35:58+00:00",
+  "checked_at": "2026-12-07T18:18:05+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "4df13a5a7e3afe2c",
   "ckan": {
@@ -19774,8 +19894,8 @@
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
    "first_byte_s": 0.21,
-   "download_s": 0.36,
-   "network_s": 0.08
+   "download_s": 0.58,
+   "network_s": 0.29
   },
   "first_seen": "2026-10-03T11:10:08+00:00",
   "pass_history": [
@@ -19814,18 +19934,22 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:35:58+00:00",
-  "seconds": 2.0,
-  "sha256": "1b4cc8511eafa15d070833eb17fb7cb57e1e07ed7e9c5da227a05e89e8df3327",
-  "bytes": 5013446,
+  "validated_at": "2026-12-07T18:18:05+00:00",
+  "seconds": 4.0,
+  "sha256": "b7cbb353bc8b1865f95b4c6b765b4f3dc78f76e7b9fdc8ebf13903fdec50e4ac",
+  "bytes": 4989904,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91DDE6A6D6",
-   "last_modified": "Mon, 30 Nov 2026 03:27:31 GMT",
-   "content_length": 5013446,
+   "etag": "0x8DF5411FDDDDDE9",
+   "last_modified": "Mon, 07 Dec 2026 03:27:16 GMT",
+   "content_length": 4989904,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
@@ -19881,7 +20005,7 @@
  },
  "a2adba95-0b96-4ccf-9630-13cc1668396a": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:36:00+00:00",
+  "checked_at": "2026-12-07T18:18:08+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "4df13a5a7e3afe2c",
   "ckan": {
@@ -19891,9 +20015,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.19,
-   "download_s": 0.36,
-   "network_s": 0.1
+   "first_byte_s": 0.22,
+   "download_s": 0.41,
+   "network_s": 0.11
   },
   "first_seen": "2026-10-03T11:10:10+00:00",
   "pass_history": [
@@ -19932,18 +20056,22 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:00+00:00",
-  "seconds": 1.7,
-  "sha256": "aa797f8cc1582965f7fbc0200e3fc57a8212a421f80a1bfdc6ca7ff64c420e20",
-  "bytes": 4936856,
+  "validated_at": "2026-12-07T18:18:08+00:00",
+  "seconds": 2.7,
+  "sha256": "562dade99da88e96c37a0559ab6c0670f798d22f9a8930382fb6fc2d1ec91e48",
+  "bytes": 4912129,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91DDC47838",
-   "last_modified": "Mon, 30 Nov 2026 03:27:30 GMT",
-   "content_length": 4936856,
+   "etag": "0x8DF5411FDBC5941",
+   "last_modified": "Mon, 07 Dec 2026 03:27:15 GMT",
+   "content_length": 4912129,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
@@ -20315,7 +20443,7 @@
  },
  "6cd160bc-baf4-4966-a520-47ac533f8890": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:36:01+00:00",
+  "checked_at": "2026-12-07T18:18:11+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "b21b3bb92fa75271",
   "ckan": {
@@ -20325,8 +20453,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.2,
-   "download_s": 0.2,
+   "first_byte_s": 0.16,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:13+00:00",
@@ -20366,17 +20494,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:01+00:00",
+  "validated_at": "2026-12-07T18:18:11+00:00",
   "seconds": 0.4,
-  "sha256": "0dc628f100e681aa409ff1f1f59f656d566df379e0bfefacafd31f2298fdaa5e",
+  "sha256": "7ac6ea8641705b7e4c3889a34429eae3cea56ca2093c8b18c518b8bb39c9aae7",
   "bytes": 115517,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91CEC8EDA1",
-   "last_modified": "Mon, 30 Nov 2026 03:27:05 GMT",
+   "etag": "0x8DF5412321EBE44",
+   "last_modified": "Mon, 07 Dec 2026 03:28:43 GMT",
    "content_length": 115517,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -20445,7 +20577,7 @@
  },
  "de5ffe29-1873-4b34-87e9-fa5cb7e1a6a7": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:36:02+00:00",
+  "checked_at": "2026-12-07T18:18:11+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "b21b3bb92fa75271",
   "ckan": {
@@ -20455,8 +20587,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.15,
-   "download_s": 0.15,
+   "first_byte_s": 0.17,
+   "download_s": 0.17,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:14+00:00",
@@ -20496,17 +20628,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:02+00:00",
-  "seconds": 0.4,
-  "sha256": "32b396628509035498c1d8a1de32f5548fbeb078468f7cc7ee06405abd004c64",
+  "validated_at": "2026-12-07T18:18:11+00:00",
+  "seconds": 0.6,
+  "sha256": "211129e8f904f29a5e087a97b8d8e48e1daf7d741e80a38ee70acdf6036b78a6",
   "bytes": 205403,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91CEE30F0E",
-   "last_modified": "Mon, 30 Nov 2026 03:27:05 GMT",
+   "etag": "0x8DF541232361882",
+   "last_modified": "Mon, 07 Dec 2026 03:28:43 GMT",
    "content_length": 205403,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -20578,7 +20714,7 @@
  },
  "a262adef-7e05-47fe-b1ab-56cc86980a05": {
   "dataset": "rapp-pilhas-e-baterias-importador",
-  "checked_at": "2026-11-30T16:36:02+00:00",
+  "checked_at": "2026-12-07T18:18:11+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "b21b3bb92fa75271",
   "ckan": {
@@ -20588,8 +20724,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 0.17,
+   "first_byte_s": 0.2,
+   "download_s": 0.21,
    "network_s": 0.0
   },
   "first_seen": "2026-10-03T11:10:15+00:00",
@@ -20629,17 +20765,21 @@
    [
     "2026-11-30",
     true
+   ],
+   [
+    "2026-12-07",
+    true
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:02+00:00",
-  "seconds": 0.4,
-  "sha256": "258467925378a8d72fa09397968e543583624af9757a6dfd41f088c2ff32b19c",
+  "validated_at": "2026-12-07T18:18:11+00:00",
+  "seconds": 0.6,
+  "sha256": "93ff6b7d93b7944edef8583374edddaafb7244530330c6a3f39c0b433dc7740e",
   "bytes": 192887,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E91CED2A6AE",
-   "last_modified": "Mon, 30 Nov 2026 03:27:05 GMT",
+   "etag": "0x8DF541232274032",
+   "last_modified": "Mon, 07 Dec 2026 03:28:43 GMT",
    "content_length": 192887,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -20706,7 +20846,7 @@
  },
  "3cf1fc83-c401-4b9f-b2fd-3ffddb35ddcb": {
   "dataset": "rapp-pilhas-e-baterias-reciclador",
-  "checked_at": "2026-11-30T16:36:02+00:00",
+  "checked_at": "2026-12-07T18:18:12+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "7118dd25ca0581e9",
   "ckan": {
@@ -20717,7 +20857,7 @@
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
    "first_byte_s": 0.16,
-   "download_s": 0.17,
+   "download_s": 0.16,
    "network_s": 0.0
   },
   "distributions": [
@@ -20779,17 +20919,21 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:02+00:00",
-  "seconds": 2.3,
+  "validated_at": "2026-12-07T18:18:12+00:00",
+  "seconds": 2.5,
   "sha256": "694e837c7814f953fb81cfbd6aa2be95fbb55ead2971909676f828adcc56314a",
   "bytes": 877985,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E914A8E3670",
-   "last_modified": "Mon, 30 Nov 2026 03:23:23 GMT",
+   "etag": "0x8DF54119D30192D",
+   "last_modified": "Mon, 07 Dec 2026 03:24:33 GMT",
    "content_length": 877985,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
@@ -20873,7 +21017,7 @@
  },
  "5baa8719-cbc7-4a31-956c-d8d016ab5672": {
   "dataset": "relatorios-de-comercializacao-de-agrotoxicos",
-  "checked_at": "2026-11-30T16:36:04+00:00",
+  "checked_at": "2026-12-07T18:18:14+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -20883,22 +21027,22 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.18,
-   "download_s": 0.63,
-   "network_s": 0.44
+   "first_byte_s": 0.21,
+   "download_s": 0.71,
+   "network_s": 0.49
   },
   "first_seen": "2026-10-03T11:10:18+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:04+00:00",
-  "seconds": 1.2,
-  "sha256": "12fa08c61fb8102a7c1d03729f4d90af46697cbbd937553dd95243a9010ff849",
-  "bytes": 13576797,
+  "validated_at": "2026-12-07T18:18:14+00:00",
+  "seconds": 1.5,
+  "sha256": "a36990d7f2972d1d0e1ad46f8a32879139ed0d3896166e2673de67e7c4424ed1",
+  "bytes": 13576794,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E9D9D3FFA45",
-   "last_modified": "Mon, 30 Nov 2026 04:51:36 GMT",
-   "content_length": 13576797,
+   "etag": "0x8DF541D34D3AC48",
+   "last_modified": "Mon, 07 Dec 2026 04:47:32 GMT",
+   "content_length": 13576794,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
@@ -21041,7 +21185,7 @@
  },
  "570e4b24-e728-4887-bd6c-864cc8c9f587": {
   "dataset": "relatorios-de-comercializacao-de-agrotoxicos",
-  "checked_at": "2026-11-30T16:36:10+00:00",
+  "checked_at": "2026-12-07T18:18:22+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -21051,22 +21195,22 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.19,
-   "download_s": 5.96,
-   "network_s": 5.62
+   "first_byte_s": 0.18,
+   "download_s": 7.27,
+   "network_s": 6.93
   },
   "first_seen": "2026-10-03T11:10:32+00:00",
   "pass_history": [],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:10+00:00",
-  "seconds": 13.2,
-  "sha256": "23fb26673dc050c3ea30a42685a4a01ef1a97c2bda0087a93a9f07a73432830e",
-  "bytes": 166100791,
+  "validated_at": "2026-12-07T18:18:22+00:00",
+  "seconds": 12.7,
+  "sha256": "ce8c121b70e2a15e7b64b16042512f7c3f03607f45d4890e483adc9c3bbabcee",
+  "bytes": 166100792,
   "kind": "json",
   "http": {
-   "etag": "0x8DF4E9D9F8F3E31",
-   "last_modified": "Mon, 30 Nov 2026 04:51:40 GMT",
-   "content_length": 166100791,
+   "etag": "0x8DF541D37A9E239",
+   "last_modified": "Mon, 07 Dec 2026 04:47:37 GMT",
+   "content_length": 166100792,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
@@ -22959,7 +23103,7 @@
  },
  "26694091-a6ec-45c0-a619-622382f7f7ad": {
   "dataset": "sinaflor-corte-de-arvores-isoladas",
-  "checked_at": "2026-11-30T16:40:42+00:00",
+  "checked_at": "2026-12-07T18:23:55+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "64087568f4e55b0b",
   "ckan": {
@@ -23595,7 +23739,7 @@
  },
  "b36eeee5-f885-45e3-8926-3b822be5735a": {
   "dataset": "sinaflor-pmfs-outros-biomas",
-  "checked_at": "2026-11-30T16:36:18+00:00",
+  "checked_at": "2026-12-07T18:18:27+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "29283f3b118a7f4f",
   "ckan": {
@@ -23605,8 +23749,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.15,
-   "download_s": 0.16,
+   "first_byte_s": 0.18,
+   "download_s": 0.19,
    "network_s": 0.0
   },
   "distributions": [
@@ -23668,24 +23812,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:18+00:00",
-  "seconds": 4.8,
-  "sha256": "22e20eb5ec5d1315f753ec4ba8c10226f7d07b2b9b3daca4ee53c128d3585bf5",
-  "bytes": 1146203,
+  "validated_at": "2026-12-07T18:18:27+00:00",
+  "seconds": 5.2,
+  "sha256": "d2714cba7d889e67b750a8d9385e4814a7810f555c7f41f18ba5548bbce22eae",
+  "bytes": 1146801,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E9750BF010B",
-   "last_modified": "Mon, 30 Nov 2026 04:06:31 GMT",
-   "content_length": 1146203,
+   "etag": "0x8DF5416EE9DEA4D",
+   "last_modified": "Mon, 07 Dec 2026 04:02:37 GMT",
+   "content_length": 1146801,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 1851,
+   "rows": 1852,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -23747,13 +23895,13 @@
      "ultima_atualizacao_relatorio": "ULTIMA_ATUALIZACAO_RELATORIO"
     },
     "similar_names": {},
-    "cells_checked": 75891,
-    "cells_with_errors": 1988,
-    "error_rate": 0.026195,
+    "cells_checked": 75932,
+    "cells_with_errors": 1990,
+    "error_rate": 0.026208,
     "errors_by_field": {
      "ultima_atualizacao_relatorio": {
       "type": {
-       "count": 1851,
+       "count": 1852,
        "rows": [
         1,
         2,
@@ -23765,7 +23913,7 @@
      },
      "nro_art": {
       "type": {
-       "count": 70,
+       "count": 71,
        "rows": [
         57,
         58,
@@ -23779,11 +23927,11 @@
       "type": {
        "count": 67,
        "rows": [
-        1785,
         1786,
         1787,
         1788,
-        1789
+        1789,
+        1790
        ]
       }
      }
@@ -24466,7 +24614,7 @@
  },
  "09a00f90-3eba-4a57-a557-dfdf6030c188": {
   "dataset": "sinaflor-uso-alternativo-do-solo",
-  "checked_at": "2026-11-30T16:36:22+00:00",
+  "checked_at": "2026-12-07T18:18:37+00:00",
   "schema_kind": "declared",
   "schema_fingerprint": "26b7c0199676459a",
   "ckan": {
@@ -24476,9 +24624,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.17,
-   "download_s": 4.59,
-   "network_s": 4.3
+   "first_byte_s": 0.2,
+   "download_s": 10.04,
+   "network_s": 9.71
   },
   "distributions": [
    {
@@ -24539,24 +24687,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:22+00:00",
-  "seconds": 16.9,
-  "sha256": "b4fe9d20982952ff5161b34fda6e2be0ebb173ebde3239b187827f452b671f90",
-  "bytes": 127989610,
+  "validated_at": "2026-12-07T18:18:37+00:00",
+  "seconds": 24.9,
+  "sha256": "42772256f1098116d28f0292f1c47e9083ee09c63de8d913e2b270513b70cd67",
+  "bytes": 128421777,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E91A4FD3A70",
-   "last_modified": "Mon, 30 Nov 2026 03:25:55 GMT",
-   "content_length": 127989610,
+   "etag": "0x8DF541172AC2FBC",
+   "last_modified": "Mon, 07 Dec 2026 03:23:22 GMT",
+   "content_length": 128421777,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 253503,
+   "rows": 254172,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -24614,13 +24766,13 @@
      "ultima_atualizacao_relatorio": "ULTIMA_ATUALIZACAO_RELATORIO"
     },
     "similar_names": {},
-    "cells_checked": 9379611,
-    "cells_with_errors": 890798,
-    "error_rate": 0.094972,
+    "cells_checked": 9404364,
+    "cells_with_errors": 893283,
+    "error_rate": 0.094986,
     "errors_by_field": {
      "data_de_emissao": {
       "type": {
-       "count": 253503,
+       "count": 254172,
        "rows": [
         1,
         2,
@@ -24632,7 +24784,7 @@
      },
      "data_de_validade": {
       "type": {
-       "count": 253503,
+       "count": 254172,
        "rows": [
         1,
         2,
@@ -24644,7 +24796,7 @@
      },
      "data_da_situacao": {
       "type": {
-       "count": 130289,
+       "count": 130767,
        "rows": [
         1,
         2,
@@ -24656,7 +24808,7 @@
      },
      "ultima_atualizacao_relatorio": {
       "type": {
-       "count": 253503,
+       "count": 254172,
        "rows": [
         1,
         2,
@@ -24714,7 +24866,7 @@
  },
  "eeb2d948-dcdd-44c8-916a-1dd131deacfb": {
   "dataset": "sinaflor-uso-alternativo-do-solo-agricultor-familiar",
-  "checked_at": "2026-11-30T16:36:35+00:00",
+  "checked_at": "2026-12-07T18:18:52+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "c36c3717b687a87c",
   "ckan": {
@@ -24724,8 +24876,8 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.16,
-   "download_s": 0.16,
+   "first_byte_s": 0.18,
+   "download_s": 0.18,
    "network_s": 0.0
   },
   "distributions": [
@@ -24787,24 +24939,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:35+00:00",
-  "seconds": 3.9,
-  "sha256": "c430d619ffef5d5f265c333d75e618a890240985b82220b1697fa188ff733c07",
-  "bytes": 639933,
+  "validated_at": "2026-12-07T18:18:52+00:00",
+  "seconds": 4.8,
+  "sha256": "8bea277e811460facf802779b36ec68d27f24171aa2510af56162fc661b59b15",
+  "bytes": 649997,
   "kind": "csv",
   "http": {
-   "etag": "0x8DF4E9D8088F7D5",
-   "last_modified": "Mon, 30 Nov 2026 04:50:48 GMT",
-   "content_length": 639933,
+   "etag": "0x8DF541D17B93B08",
+   "last_modified": "Mon, 07 Dec 2026 04:46:43 GMT",
+   "content_length": 649997,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 1,
-   "rows": 1585,
+   "rows": 1610,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -24824,13 +24980,13 @@
     "undeclared": [],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 42795,
-    "cells_with_errors": 8947,
-    "error_rate": 0.209066,
+    "cells_checked": 43470,
+    "cells_with_errors": 9089,
+    "error_rate": 0.209087,
     "errors_by_field": {
      "DATA_DE_EMISSAO": {
       "type": {
-       "count": 1585,
+       "count": 1610,
        "rows": [
         1,
         2,
@@ -24842,7 +24998,7 @@
      },
      "DATA_DE_VALIDADE": {
       "type": {
-       "count": 1585,
+       "count": 1610,
        "rows": [
         1,
         2,
@@ -24854,7 +25010,7 @@
      },
      "AREA_A_SER_SUPRIMIDA": {
       "type": {
-       "count": 1018,
+       "count": 1035,
        "rows": [
         1,
         2,
@@ -24877,7 +25033,7 @@
      },
      "DATA_DA_SITUACAO": {
       "type": {
-       "count": 1585,
+       "count": 1610,
        "rows": [
         1,
         2,
@@ -24889,7 +25045,7 @@
      },
      "DATA_DO_TRAMITE": {
       "type": {
-       "count": 1585,
+       "count": 1610,
        "rows": [
         1,
         2,
@@ -24901,7 +25057,7 @@
      },
      "ULTIMA_ATUALIZACAO_RELATORIO": {
       "type": {
-       "count": 1585,
+       "count": 1610,
        "rows": [
         1,
         2,
@@ -26616,7 +26772,7 @@
  },
  "8b868981-3062-414c-9bd9-e6a896c050fb": {
   "dataset": "volumes-explorados-inventario-amostral",
-  "checked_at": "2026-11-30T16:36:38+00:00",
+  "checked_at": "2026-12-07T18:18:57+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "a66c1f8cd9438676",
   "ckan": {
@@ -26626,9 +26782,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.21,
-   "download_s": 1.12,
-   "network_s": 0.84
+   "first_byte_s": 0.22,
+   "download_s": 2.31,
+   "network_s": 2.0
   },
   "first_seen": "2026-10-03T11:17:05+00:00",
   "pass_history": [
@@ -26667,24 +26823,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:36:38+00:00",
-  "seconds": 50.7,
-  "sha256": "bf316a0b38137b62f4f61e66490b73cb97e825b163d65c0328248df3f49021c6",
-  "bytes": 27919448,
+  "validated_at": "2026-12-07T18:18:57+00:00",
+  "seconds": 50.1,
+  "sha256": "222b9f61ebb2a91f5ae55faec7b2d04cedfd89f5a59d2e1d608746fb32a6141c",
+  "bytes": 28053423,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E9ACA540898",
-   "last_modified": "Mon, 30 Nov 2026 04:31:23 GMT",
-   "content_length": 27919448,
+   "etag": "0x8DF541A668F4775",
+   "last_modified": "Mon, 07 Dec 2026 04:27:27 GMT",
+   "content_length": 28053423,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 9,
-   "rows": 1593687,
+   "rows": 1600624,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26708,13 +26868,13 @@
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 28686366,
-    "cells_with_errors": 1752784,
-    "error_rate": 0.061102,
+    "cells_checked": 28811232,
+    "cells_with_errors": 1759990,
+    "error_rate": 0.061087,
     "errors_by_field": {
      "ULTIMA_ATUALIZACAO_RELATORIO": {
       "type": {
-       "count": 1593687,
+       "count": 1600624,
        "rows": [
         1,
         2,
@@ -26726,7 +26886,7 @@
      },
      "DATA_DA_SITUACAO": {
       "type": {
-       "count": 159097,
+       "count": 159366,
        "rows": [
         6,
         7,
@@ -26766,7 +26926,7 @@
  },
  "86a438d0-d599-462e-b771-28f69bcf2395": {
   "dataset": "volumes-explorados-inventario-amostral",
-  "checked_at": "2026-11-30T16:37:28+00:00",
+  "checked_at": "2026-12-07T18:19:44+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "a66c1f8cd9438676",
   "ckan": {
@@ -26776,9 +26936,9 @@
   },
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
-   "first_byte_s": 0.2,
-   "download_s": 1.89,
-   "network_s": 1.53
+   "first_byte_s": 0.23,
+   "download_s": 3.96,
+   "network_s": 3.53
   },
   "first_seen": "2026-10-03T11:17:37+00:00",
   "pass_history": [
@@ -26817,24 +26977,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:37:28+00:00",
-  "seconds": 135.6,
-  "sha256": "ffdd44c6f8df92e4fb002f37b9e47cb65e31f51b1b83cd0e14b931c55973dff3",
-  "bytes": 49296842,
+  "validated_at": "2026-12-07T18:19:44+00:00",
+  "seconds": 176.4,
+  "sha256": "62321ac23e47021070846eb4b20d474bccf8c8395164e9df37726ead9b22116d",
+  "bytes": 49531508,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E9ACB91F66E",
-   "last_modified": "Mon, 30 Nov 2026 04:31:25 GMT",
-   "content_length": 49296842,
+   "etag": "0x8DF541A67FAAD05",
+   "last_modified": "Mon, 07 Dec 2026 04:27:30 GMT",
+   "content_length": 49531508,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 9,
-   "rows": 1593687,
+   "rows": 1600624,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -26856,13 +27020,13 @@
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 28686366,
-    "cells_with_errors": 1752784,
-    "error_rate": 0.061102,
+    "cells_checked": 28811232,
+    "cells_with_errors": 1759990,
+    "error_rate": 0.061087,
     "errors_by_field": {
      "ULTIMA_ATUALIZACAO_RELATORIO": {
       "type": {
-       "count": 1593687,
+       "count": 1600624,
        "rows": [
         1,
         2,
@@ -26874,7 +27038,7 @@
      },
      "DATA_DA_SITUACAO": {
       "type": {
-       "count": 159097,
+       "count": 159366,
        "rows": [
         6,
         7,
@@ -26914,7 +27078,7 @@
  },
  "5d6f99ec-b9e1-4a62-ba03-231ff9f7234d": {
   "dataset": "volumes-explorados-inventario-amostral",
-  "checked_at": "2026-11-30T16:39:42+00:00",
+  "checked_at": "2026-12-07T18:22:37+00:00",
   "schema_kind": "described",
   "schema_fingerprint": "a66c1f8cd9438676",
   "ckan": {
@@ -26925,8 +27089,8 @@
   "host": "stibamadadosabertosprd.blob.core.windows.net",
   "timing": {
    "first_byte_s": 0.23,
-   "download_s": 2.11,
-   "network_s": 1.74
+   "download_s": 2.68,
+   "network_s": 2.28
   },
   "first_seen": "2026-10-03T11:18:54+00:00",
   "pass_history": [
@@ -26965,24 +27129,28 @@
    [
     "2026-11-30",
     false
+   ],
+   [
+    "2026-12-07",
+    false
    ]
   ],
   "status": "ok",
-  "validated_at": "2026-11-30T16:39:42+00:00",
-  "seconds": 75.2,
-  "sha256": "4f078b03d9cf890a22e1ee7ca61633e1cfb7871351f7546103ab3bdbe6855794",
-  "bytes": 47565403,
+  "validated_at": "2026-12-07T18:22:37+00:00",
+  "seconds": 80.7,
+  "sha256": "56397804d4ed0641df409bffa6d723e0b2501e8eea6b94790b8e7dc26e6f06e1",
+  "bytes": 47787848,
   "kind": "zip",
   "http": {
-   "etag": "0x8DF4E9ACAE0DD4F",
-   "last_modified": "Mon, 30 Nov 2026 04:31:24 GMT",
-   "content_length": 47565403,
+   "etag": "0x8DF541A6725610A",
+   "last_modified": "Mon, 07 Dec 2026 04:27:28 GMT",
+   "content_length": 47787848,
    "content_type": "application/octet-stream",
    "served_by": "stibamadadosabertosprd.blob.core.windows.net"
   },
   "summary": {
    "tables": 9,
-   "rows": 1593687,
+   "rows": 1600624,
    "ragged_rows": 0,
    "decode_errors": 0,
    "distinct_headers": 1,
@@ -27004,13 +27172,13 @@
     ],
     "spelling": {},
     "similar_names": {},
-    "cells_checked": 28686366,
-    "cells_with_errors": 1752784,
-    "error_rate": 0.061102,
+    "cells_checked": 28811232,
+    "cells_with_errors": 1759990,
+    "error_rate": 0.061087,
     "errors_by_field": {
      "ULTIMA_ATUALIZACAO_RELATORIO": {
       "type": {
-       "count": 1593687,
+       "count": 1600624,
        "rows": [
         1,
         2,
@@ -27022,7 +27190,7 @@
      },
      "DATA_DA_SITUACAO": {
       "type": {
-       "count": 159097,
+       "count": 159366,
        "rows": [
         6,
         7,
@@ -27062,7 +27230,7 @@
  },
  "26417789-b10d-4528-b8aa-13ae8ba2139f": {
   "dataset": "arrecadacao-com-tcfa",
-  "checked_at": "2026-11-09T13:50:48+00:00",
+  "checked_at": "2026-12-07T18:23:58+00:00",
   "schema_kind": null,
   "schema_fingerprint": null,
   "ckan": {
@@ -27074,7 +27242,7 @@
   "status": "not-tabular",
   "not_tabular_kind": "no-tables",
   "error": "zip without tables (first entries: ['arrecadacao_com_tcfa_AC.html', 'arrecadacao_com_tcfa_AL.html', 'arrecadacao_com_tcfa_AM.html', 'arrecadacao_com_tcfa_AP.html', 'arrecadacao_com_tcfa_BA.html'])",
-  "validated_at": "2026-11-09T13:50:48+00:00",
+  "validated_at": "2026-12-07T18:23:58+00:00",
   "reason": "rotation"
  },
  "d8876290-bd5f-427b-a8c7-f3777ab376d7": {

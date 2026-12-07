@@ -49,12 +49,12 @@
   {
    "name": "NU_PARAGRAFO",
    "type": "integer",
-   "sampleEmptyShare": 0.7859
+   "sampleEmptyShare": 0.786
   },
   {
    "name": "NU_INCISO",
    "type": "integer",
-   "sampleEmptyShare": 0.6982
+   "sampleEmptyShare": 0.698
   },
   {
    "name": "CD_ALINEA",
@@ -70,11 +70,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:34:57+00:00",
-  "sha256": "cdd5b476ef532f1f64b5468195a0de74c61c3686cb2936f3494d974e36bf0b60",
+  "observed_at": "2026-12-07T18:16:57+00:00",
+  "sha256": "980a1b17175e59b9f51ad766dc243bdcdb2e108fe4098f3733ea8db77916c2ca",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 4181,
+  "sample_rows": 4186,
   "tables": 1,
   "distinct_headers": 1
  }

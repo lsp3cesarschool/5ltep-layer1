@@ -5,7 +5,7 @@
   "name": "IBAMA",
   "title": "IBAMA open data portal (Dados Abertos IBAMA)"
  },
- "generated_at": "2026-12-07T18:12:25+00:00",
+ "generated_at": "2026-12-07T18:32:07+00:00",
  "census_at": "2026-12-07T13:56:22+00:00",
  "method": {
   "rotation_days": 28,
@@ -48,7 +48,7 @@
   "validated": 178,
   "validation_coverage": 0.9418,
   "errors": 11,
-  "queue_remaining": 46,
+  "queue_remaining": 0,
   "declared_gb": 0.0,
   "size_unknown": 187,
   "by_format": {
@@ -74,13 +74,7 @@
    }
   },
   "queue_gb": 0.0,
-  "queue_largest": [
-   {
-    "id": "13f87098-c079-458d-93b6-810b708eb1e3",
-    "name": "Bem destruído",
-    "gb": 0.0
-   }
-  ]
+  "queue_largest": []
  },
  "schema_sources": {
   "declared": 101,
@@ -107,7 +101,7 @@
   "declared": 21,
   "files_with_baseline": 189,
   "first_baseline_at": "2026-11-02T11:32:27+00:00",
-  "last_observed_at": "2026-12-07T17:58:22+00:00"
+  "last_observed_at": "2026-12-07T18:22:37+00:00"
  },
  "coverage": {
   "files": 189,
@@ -182,12 +176,12 @@
    "files": 189,
    "failed_files": 11,
    "gb": 28.0,
-   "minutes": 540.8,
-   "end_to_end_mb_s": 0.86,
-   "zip_download_mb_s": 23.16,
+   "minutes": 546.9,
+   "end_to_end_mb_s": 0.85,
+   "zip_download_mb_s": 21.08,
    "first_byte_s_median": 0.17,
-   "network_share": 0.024,
-   "network_mb_s": 35.72,
+   "network_share": 0.026,
+   "network_mb_s": 32.92,
    "request_failures": {
     "HTTP 404": 12
    }
@@ -197,12 +191,12 @@
     "files": 155,
     "failed_files": 1,
     "gb": 25.43,
-    "minutes": 538.2,
-    "end_to_end_mb_s": 0.79,
-    "zip_download_mb_s": 23.16,
+    "minutes": 544.3,
+    "end_to_end_mb_s": 0.78,
+    "zip_download_mb_s": 21.08,
     "first_byte_s_median": 0.17,
-    "network_share": 0.022,
-    "network_mb_s": 35.58,
+    "network_share": 0.024,
+    "network_mb_s": 32.55,
     "request_failures": {
      "HTTP 404": 10
     }

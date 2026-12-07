@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.7988
+   "sampleEmptyShare": 0.799
   },
   {
    "name": "STATUS_FORMULARIO",
@@ -29,7 +29,7 @@
   {
    "name": "SER_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.8204
+   "sampleEmptyShare": 0.8206
   },
   {
    "name": "COD_SUBSTITUICAO",
@@ -46,27 +46,27 @@
    "name": "DAT_IMPRESSAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.8204
+   "sampleEmptyShare": 0.8206
   },
   {
    "name": "NUM_PESSOA_AUTUADA",
    "type": "integer",
-   "sampleEmptyShare": 0.5447
+   "sampleEmptyShare": 0.5441
   },
   {
    "name": "NOME_PESSOA_AUTUADA",
    "type": "string",
-   "sampleEmptyShare": 0.4308
+   "sampleEmptyShare": 0.4304
   },
   {
    "name": "CPF_CNPJ_PESSOA_AUTUADA",
    "type": "string",
-   "sampleEmptyShare": 0.5172
+   "sampleEmptyShare": 0.5167
   },
   {
    "name": "NUM_PROCESSO",
    "type": "string",
-   "sampleEmptyShare": 0.1158
+   "sampleEmptyShare": 0.1157
   },
   {
    "name": "DES_TAD",
@@ -76,7 +76,7 @@
   {
    "name": "DS_COMPLEMENTAR",
    "type": "string",
-   "sampleEmptyShare": 0.4485
+   "sampleEmptyShare": 0.449
   },
   {
    "name": "COD_MUNICIPIO",
@@ -116,7 +116,7 @@
   {
    "name": "FORMA_ENTREGA",
    "type": "string",
-   "sampleEmptyShare": 0.9774
+   "sampleEmptyShare": 0.9775
   },
   {
    "name": "UNID_APRESENTACAO",
@@ -126,22 +126,22 @@
   {
    "name": "UNID_CONTROLE",
    "type": "string",
-   "sampleEmptyShare": 0.7988
+   "sampleEmptyShare": 0.799
   },
   {
    "name": "VALOR_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.7998
+   "sampleEmptyShare": 0.8
   },
   {
    "name": "SEQ_AUTO_INFRACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.6398
+   "sampleEmptyShare": 0.6402
   },
   {
    "name": "NUM_AUTO_INFRACAO",
    "type": "string",
-   "sampleEmptyShare": 0.6241
+   "sampleEmptyShare": 0.6245
   },
   {
    "name": "SEQ_NOTIFICACAO",
@@ -151,58 +151,58 @@
   {
    "name": "SEQ_ACAO_FISCALIZATORIA",
    "type": "integer",
-   "sampleEmptyShare": 0.0952
+   "sampleEmptyShare": 0.0951
   },
   {
    "name": "CD_ACAO_FISCALIZATORIA",
    "type": "string",
-   "sampleEmptyShare": 0.1796
+   "sampleEmptyShare": 0.1794
   },
   {
    "name": "SEQ_ORDEM_FISCALIZACAO",
    "type": "integer",
-   "sampleEmptyShare": 0.0432
+   "sampleEmptyShare": 0.0431
   },
   {
    "name": "NUM_ORDEM_FISCALIZACAO",
    "type": "string",
-   "sampleEmptyShare": 0.0432
+   "sampleEmptyShare": 0.0431
   },
   {
    "name": "UNID_ORDENADORA",
    "type": "string",
-   "sampleEmptyShare": 0.0432
+   "sampleEmptyShare": 0.0431
   },
   {
    "name": "SEQ_SOLICITACAO_RECURSO",
    "type": "integer",
-   "sampleEmptyShare": 0.1325
+   "sampleEmptyShare": 0.1324
   },
   {
    "name": "NUM_SOLICITACAO_RECURSO",
    "type": "number",
-   "sampleEmptyShare": 0.1325
+   "sampleEmptyShare": 0.1324
   },
   {
    "name": "OPERACAO_SOL_RECURSO",
    "type": "string",
-   "sampleEmptyShare": 0.1325
+   "sampleEmptyShare": 0.1324
   },
   {
    "name": "DAT_ALTERACAO",
    "type": "datetime",
    "format": "%Y-%m-%d %H:%M:%S",
-   "sampleEmptyShare": 0.7988
+   "sampleEmptyShare": 0.799
   },
   {
    "name": "TIPO_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.8067
+   "sampleEmptyShare": 0.8069
   },
   {
    "name": "JUSTIFICATIVA_ALTERACAO",
    "type": "string",
-   "sampleEmptyShare": 0.7655
+   "sampleEmptyShare": 0.7657
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -213,11 +213,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:34:53+00:00",
-  "sha256": "8d44d36d21e3a2a79b3c67c1a5e21f9a93bf352f71583a1091118be96bfa0ee4",
+  "observed_at": "2026-12-07T18:16:53+00:00",
+  "sha256": "ef6edc9bbe7e56d1c345a43e990618f30e0b9d3102774e385280d8cdfb1bc0a2",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 1019,
+  "sample_rows": 1020,
   "tables": 1,
   "distinct_headers": 1
  }
