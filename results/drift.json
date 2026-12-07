@@ -1184,5 +1184,47 @@
     "DH_IMPRESSAO_TERMO_APREENSAO"
    ]
   }
+ },
+ {
+  "id": "e6d7d126c65f5cf5",
+  "kind": "observed",
+  "dataset": "efluentes-liquidos",
+  "resource_id": "9ae4b7c3-6dd2-4e83-a117-7411c2cad222",
+  "resource_name": "Efluentes Líquidos",
+  "at": "2026-12-07T13:57:27+00:00",
+  "before_sha256": "d7a76f4739e2691cf87f58008afa586188350aea6c29ba7e0903e496f99ba77a",
+  "after_sha256": "250726997aa4e0c2720671692c02da8b3cba674e35faf85360686de6189c009f",
+  "changes": {
+   "encoding": {
+    "before": "utf-8",
+    "after": "utf-8-sig"
+   }
+  }
+ },
+ {
+  "id": "e0f963fd6aa9462f",
+  "kind": "observed",
+  "dataset": "fiscalizacao-termo-de-apreensao",
+  "resource_id": "497ac942-f584-415c-bed8-a5bb09f97463",
+  "resource_name": "Termo de apreensão - enquadramento complementar",
+  "at": "2026-12-07T14:32:37+00:00",
+  "before_sha256": "8fedd2d6ef2b5e0073333173ab52c90515f4a2e34fe1317042d70fcf9cb95e5b",
+  "after_sha256": "ec115568333bc316d4f46e56218078feacce04c51eb9518a04c177a33ef6089f",
+  "changes": {
+   "columns_added": [
+    "CD_TERMO_APREENSAO",
+    "ID_ENQUADRAMENTO",
+    "DS_DISPOSITIVO_LEGAL_COMPLEMENTAR",
+    "DS_ARTIGO_DISP_COMPLEMENTAR",
+    "DS_PAR_INC_AL_DISP_COMPLEMENTAR",
+    "DH_IMPRESSAO_TERMO_APREENSAO"
+   ],
+   "columns_removed": [
+    "NUM_TAD",
+    "NU_LEI_COMP",
+    "NU_ARTIGO_COMP",
+    "NU_PAR_INC_AL"
+   ]
+  }
  }
 ]

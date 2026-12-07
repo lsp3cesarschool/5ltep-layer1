@@ -43,33 +43,33 @@
   {
    "name": "NOME_PATIO_ORIGEM",
    "type": "string",
-   "sampleEmptyShare": 0.1828
+   "sampleEmptyShare": 0.1518
   },
   {
    "name": "NUM_SERIE_AUTEX",
    "type": "string",
-   "sampleEmptyShare": 0.2374
+   "sampleEmptyShare": 0.2368
   },
   {
    "name": "NUM_AUTORIZACAO_ORIGINAL",
    "type": "string",
-   "sampleEmptyShare": 0.2384
+   "sampleEmptyShare": 0.2378
   },
   {
    "name": "TIPO_AUTEX",
    "type": "string",
-   "sampleEmptyShare": 0.2374
+   "sampleEmptyShare": 0.2368
   },
   {
    "name": "ORGAO_EMISSOR_AUTEX",
    "type": "string",
-   "sampleEmptyShare": 0.4212
+   "sampleEmptyShare": 0.3896
   },
   {
    "name": "DATA_VALIDADE_AUTEX",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.2374
+   "sampleEmptyShare": 0.2368
   },
   {
    "name": "NUM_DI",
@@ -154,12 +154,12 @@
   {
    "name": "LATITUDE_DESTINO",
    "type": "number",
-   "sampleEmptyShare": 0.6948
+   "sampleEmptyShare": 0.6786
   },
   {
    "name": "LONGITUDE_DESTINO",
    "type": "number",
-   "sampleEmptyShare": 0.6948
+   "sampleEmptyShare": 0.6786
   },
   {
    "name": "NOME_PORTO_SAIDA",
@@ -248,12 +248,12 @@
   {
    "name": "NOME_CIENTIFICO",
    "type": "string",
-   "sampleEmptyShare": 0.0004
+   "sampleEmptyShare": 0.0008
   },
   {
    "name": "NOME_POPULAR",
    "type": "string",
-   "sampleEmptyShare": 0.0034
+   "sampleEmptyShare": 0.0062
   },
   {
    "name": "UNIDADE",
@@ -268,7 +268,7 @@
   {
    "name": "VALOR_UNITARIO",
    "type": "number",
-   "sampleEmptyShare": 0.0336
+   "sampleEmptyShare": 0.034
   },
   {
    "name": "VALOR_CONSOLIDADO",
@@ -289,8 +289,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:35:05+00:00",
-  "sha256": "e808be1103b1bb4c9d22010c7a56ccb71cf734e5ada22c3c4a0fdb33395884f1",
+  "observed_at": "2026-12-07T14:35:38+00:00",
+  "sha256": "0760556ba90ff4de66716596474dd6b15e3ed070b7e65df058e2fa1cb3c12031",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,

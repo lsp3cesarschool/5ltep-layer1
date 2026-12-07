@@ -33,7 +33,7 @@
   {
    "name": "Decisão Administrativa",
    "type": "string",
-   "sampleEmptyShare": 0.9079
+   "sampleEmptyShare": 0.9069
   },
   {
    "name": "Tipo Auto",
@@ -48,19 +48,19 @@
   {
    "name": "Enquadramento",
    "type": "string",
-   "sampleEmptyShare": 0.5708
+   "sampleEmptyShare": 0.5706
   },
   {
    "name": "Data Julgamento Principal",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.4502
+   "sampleEmptyShare": 0.4504
   },
   {
    "name": "Data Julgamento Recurso",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.7575
+   "sampleEmptyShare": 0.7572
   },
   {
    "name": "Data Auto",
@@ -98,11 +98,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:33:04+00:00",
-  "sha256": "00adc2df5d0ecfe77ab3056373f294c2b6dcb46b26fd83a272d8d05221daf55a",
+  "observed_at": "2026-12-07T14:32:40+00:00",
+  "sha256": "1822824debfd12f804f0eeb9cb5e5c35fb3a474f1f73b54d330fbe25c49e5d21",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 2952,
+  "sample_rows": 2953,
   "tables": 27,
   "distinct_headers": 1
  }

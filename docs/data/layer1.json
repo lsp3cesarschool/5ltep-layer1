@@ -5,13 +5,13 @@
    "name": "IBAMA",
    "title": "IBAMA open data portal (Dados Abertos IBAMA)"
   },
-  "generated_at": "2026-11-30T16:47:40+00:00",
-  "census_at": "2026-11-30T14:06:42+00:00",
+  "generated_at": "2026-12-07T18:12:25+00:00",
+  "census_at": "2026-12-07T13:56:22+00:00",
   "datasets": {
-   "total": 79,
-   "with_tables": 77,
+   "total": 80,
+   "with_tables": 78,
    "by_level": {
-    "0": 40,
+    "0": 41,
     "1": 12,
     "2": 25,
     "3": 0,
@@ -19,23 +19,23 @@
    }
   },
   "tables": {
-   "total": 188,
+   "total": 189,
    "by_level": {
-    "0": 54,
+    "0": 55,
     "1": 32,
     "2": 102,
     "3": 0,
     "4": 0
    },
-   "validated": 177,
-   "validation_coverage": 0.9415,
+   "validated": 178,
+   "validation_coverage": 0.9418,
    "errors": 11,
-   "queue_remaining": 0,
+   "queue_remaining": 46,
    "declared_gb": 0.0,
    "size_unknown": 187,
    "by_format": {
     "csv": {
-     "files": 101,
+     "files": 102,
      "gb": 0.0,
      "size_unknown": 100
     },
@@ -56,22 +56,28 @@
     }
    },
    "queue_gb": 0.0,
-   "queue_largest": []
+   "queue_largest": [
+    {
+     "id": "13f87098-c079-458d-93b6-810b708eb1e3",
+     "name": "Bem destruído",
+     "gb": 0.0
+    }
+   ]
   },
   "verifiable": 133,
   "conformant": 51,
   "l1_rate": 0.3835,
   "l1_pass": false,
   "drift": {
-   "observed": 23,
+   "observed": 25,
    "declared": 21,
-   "files_with_baseline": 188,
+   "files_with_baseline": 189,
    "first_baseline_at": "2026-11-02T11:32:27+00:00",
-   "last_observed_at": "2026-11-30T16:39:42+00:00"
+   "last_observed_at": "2026-12-07T17:58:22+00:00"
   },
   "coverage": {
-   "files": 188,
-   "read": 177,
+   "files": 189,
+   "read": 178,
    "empty": 0,
    "not_tabular": 0,
    "too_large": 0,
@@ -85,7 +91,7 @@
     "HTTP 404 · siscom.ibama.gov.br": 10,
     "other · stibamadadosabertosprd.blob.core.windows.net": 1
    },
-   "read_without_schema": 44,
+   "read_without_schema": 45,
    "checked": 133,
    "conform": 51,
    "fail_missing_fields": 39,
@@ -125,12 +131,12 @@
   "distributions": {
    "tables_with_other_formats": 98,
    "other_formats": 179,
-   "compared": 178,
-   "same_columns": 127,
+   "compared": 177,
+   "same_columns": 128,
    "spelling_only": 22,
-   "different_columns": 29,
+   "different_columns": 27,
    "not_compared": {
-    "error": 1
+    "error": 2
    },
    "by_format": {
     "json": 89,
@@ -139,30 +145,30 @@
   },
   "network": {
    "total": {
-    "files": 188,
+    "files": 189,
     "failed_files": 11,
-    "gb": 27.72,
-    "minutes": 321.3,
-    "end_to_end_mb_s": 1.44,
-    "zip_download_mb_s": 24.91,
-    "first_byte_s_median": 0.2,
-    "network_share": 0.038,
-    "network_mb_s": 38.05,
+    "gb": 28.0,
+    "minutes": 540.8,
+    "end_to_end_mb_s": 0.86,
+    "zip_download_mb_s": 23.16,
+    "first_byte_s_median": 0.17,
+    "network_share": 0.024,
+    "network_mb_s": 35.72,
     "request_failures": {
-     "HTTP 404": 15
+     "HTTP 404": 12
     }
    },
    "by_host": {
     "stibamadadosabertosprd.blob.core.windows.net": {
-     "files": 154,
+     "files": 155,
      "failed_files": 1,
-     "gb": 24.96,
-     "minutes": 318.5,
-     "end_to_end_mb_s": 1.31,
-     "zip_download_mb_s": 24.91,
-     "first_byte_s_median": 0.19,
-     "network_share": 0.034,
-     "network_mb_s": 37.9,
+     "gb": 25.43,
+     "minutes": 538.2,
+     "end_to_end_mb_s": 0.79,
+     "zip_download_mb_s": 23.16,
+     "first_byte_s_median": 0.17,
+     "network_share": 0.022,
+     "network_mb_s": 35.58,
      "request_failures": {
       "HTTP 404": 10
      }
@@ -170,15 +176,15 @@
     "dadosabertos.ibama.gov.br": {
      "files": 24,
      "failed_files": 0,
-     "gb": 2.76,
-     "minutes": 2.8,
-     "end_to_end_mb_s": 16.59,
+     "gb": 2.57,
+     "minutes": 2.7,
+     "end_to_end_mb_s": 16.0,
      "zip_download_mb_s": null,
      "first_byte_s_median": 0.23,
-     "network_share": 0.421,
-     "network_mb_s": 39.41,
+     "network_share": 0.432,
+     "network_mb_s": 37.08,
      "request_failures": {
-      "HTTP 404": 5
+      "HTTP 404": 2
      }
     },
     "siscom.ibama.gov.br": {
@@ -229,12 +235,12 @@
     "naming_another_dataset": 0
    },
    "links": {
-    "tables": 192,
+    "tables": 193,
     "by_method": {
-     "header": 97,
-     "none": 57,
+     "header": 98,
+     "none": 58,
      "description": 33,
-     "name": 5
+     "name": 4
     },
     "fields_listed_in_description": 34
    },
@@ -270,9 +276,9 @@
     "with_declared_fields_missing": 39,
     "with_undeclared_columns": 45,
     "with_spelling_differences": 48,
-    "with_similar_names": 18,
-    "similar_names": 130,
-    "declared_fields_missing": 303,
+    "with_similar_names": 19,
+    "similar_names": 131,
+    "declared_fields_missing": 298,
     "formats_inferred_from_data": {
      "format": 141,
      "decimalChar": 45,
@@ -292,13 +298,13 @@
     "results_copied": 0
    },
    "files": {
-    "validated": 177,
+    "validated": 178,
     "encodings": {
-     "utf-8-sig": 87,
+     "utf-8-sig": 88,
      "utf-8": 90
     },
     "delimiters": {
-     ";": 119
+     ";": 120
     },
     "with_decode_errors": 0,
     "with_ragged_rows": 2,
@@ -307,7 +313,7 @@
     "not_tabular": 0,
     "not_tables": 4,
     "formats": {
-     "csv": 119,
+     "csv": 120,
      "json": 29,
      "xml": 29
     },
@@ -337,7 +343,7 @@
     }
    },
    "delivery": {
-    "probed_at": "2026-11-30T14:06:42+00:00",
+    "probed_at": "2026-12-07T13:56:22+00:00",
     "hosts": {
      "dadosabertos.ibama.gov.br": {
       "linked": 24,
@@ -358,7 +364,8 @@
       "generic_type": 0,
       "typed": 24,
       "content_types": {
-       "text/csv": 24
+       "text/csv": 23,
+       "text/plain": 1
       },
       "broken_links": 0,
       "redirect_loops": 0
@@ -382,8 +389,8 @@
       "redirect_loops": 0
      },
      "stibamadadosabertosprd.blob.core.windows.net": {
-      "linked": 154,
-      "files": 153,
+      "linked": 155,
+      "files": 154,
       "served_by": [
        "stibamadadosabertosprd.blob.core.windows.net"
       ],
@@ -392,15 +399,15 @@
       ],
       "probes": 3,
       "range": "honoured",
-      "with_etag": 153,
-      "with_last_modified": 153,
+      "with_etag": 154,
+      "with_last_modified": 154,
       "without_validator": 0,
       "without_length": 0,
-      "of": 153,
-      "generic_type": 153,
-      "typed": 153,
+      "of": 154,
+      "generic_type": 154,
+      "typed": 154,
       "content_types": {
-       "application/octet-stream": 153
+       "application/octet-stream": 154
       },
       "broken_links": 0,
       "redirect_loops": 0
@@ -416,8 +423,8 @@
      {
       "id": "media-type",
       "host": "stibamadadosabertosprd.blob.core.windows.net",
-      "n": 153,
-      "of": 153,
+      "n": 154,
+      "of": 154,
       "types": [
        "application/octet-stream"
       ]
@@ -621,7 +628,7 @@
      "level": 0,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/ARRECADA%C3%87%C3%83O_COM_TCFA/arrecadacao_com_tcfa_html.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -764,8 +771,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/arrecadacao-de-multas-ambientais-bens-tutelados/resource/2101f665-fd24-40a6-ba9b-f8d04f6a7963"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:40+00:00",
-     "rows": 1592676,
+     "validated_at": "2026-12-07T14:03:55+00:00",
+     "rows": 1594069,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -801,7 +808,7 @@
       },
       "errors_by_field": {
        "Valor do Auto": {
-        "type": 92262
+        "type": 92341
        }
       }
      },
@@ -833,8 +840,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/arrecadacao-de-multas-ambientais-bens-tutelados/resource/2101f665-fd24-40a6-ba9b-f8d04f6a7963"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:42+00:00",
-     "rows": 1592676,
+     "validated_at": "2026-12-07T14:03:57+00:00",
+     "rows": 1594069,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -890,8 +897,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/arrecadacao-de-multas-ambientais-bens-tutelados/resource/2101f665-fd24-40a6-ba9b-f8d04f6a7963"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:56+00:00",
-     "rows": 1592676,
+     "validated_at": "2026-12-07T14:04:50+00:00",
+     "rows": 1594069,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -989,8 +996,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:14:51+00:00",
-     "rows": 6206866,
+     "validated_at": "2026-12-07T17:40:21+00:00",
+     "rows": 6206870,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -1017,8 +1024,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:15:14+00:00",
-     "rows": 6206866,
+     "validated_at": "2026-12-07T17:40:52+00:00",
+     "rows": 6206870,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -1045,8 +1052,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:16:55+00:00",
-     "rows": 6206866,
+     "validated_at": "2026-12-07T17:45:09+00:00",
+     "rows": 6206870,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -1059,6 +1066,44 @@
      "distributions": [],
      "schema_files": {
       "observed": "schemas/ato-declaratorio-ambiental-ada/c4c9db21-036a-4eb7-9d96-cb979f8448c9.observed.json"
+     }
+    }
+   ]
+  },
+  {
+   "name": "audit-probe-1314123",
+   "title": "AUDIT PROBE 1314123 - 可删除",
+   "organization": "Dados Abertos",
+   "url": "https://dadosabertos.ibama.gov.br/dataset/audit-probe-1314123",
+   "level": 0,
+   "dictionaries": [],
+   "tables": [
+    {
+     "id": "a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c",
+     "name": "probe-1314123",
+     "level": 0,
+     "url": "https://dadosabertos.ibama.gov.br/dataset/0aad26a3-e47d-44c9-a3cd-8ca084bfa977/resource/a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c/download/probe_1314123.txt",
+     "size": 20,
+     "queued": false,
+     "copy_of": null,
+     "copy_failed": false,
+     "sampled": false,
+     "dictionary": null,
+     "status": "ok",
+     "validated_at": "2026-12-07T13:57:20+00:00",
+     "rows": 2,
+     "schema_kind": null,
+     "error": null,
+     "encodings": [
+      "utf-8"
+     ],
+     "distinct_headers": 1,
+     "conformance": null,
+     "drift_events": 0,
+     "not_a_table": false,
+     "distributions": [],
+     "schema_files": {
+      "observed": "schemas/audit-probe-1314123/a8fbeb19-2b7a-492e-b7ed-b84b6bd00a4c.observed.json"
      }
     }
    ]
@@ -1119,8 +1164,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp/resource/d5c0fa8b-b522-446a-a281-15f587783935"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:17:12+00:00",
-     "rows": 143691755,
+     "validated_at": "2026-12-07T14:11:20+00:00",
+     "rows": 144110116,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1170,8 +1215,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp/resource/18f536f4-f584-48ba-869d-5db9d61dd4cd"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:15:00+00:00",
-     "rows": 143691755,
+     "validated_at": "2026-12-07T14:08:30+00:00",
+     "rows": 144110116,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1225,8 +1270,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/autorizacao-ambiental-para-o-transporte-interestadual-de-produtos-perigosos-aatipp/resource/e66352e2-be24-4fc2-89a0-c18d59b334a5"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:16:05+00:00",
-     "rows": 143691755,
+     "validated_at": "2026-12-07T14:09:48+00:00",
+     "rows": 144110116,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1361,7 +1406,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:17:57+00:00",
+     "validated_at": "2026-12-07T17:46:25+00:00",
      "rows": 491805,
      "schema_kind": null,
      "error": null,
@@ -1389,7 +1434,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:19:15+00:00",
+     "validated_at": "2026-12-07T17:48:32+00:00",
      "rows": 491805,
      "schema_kind": null,
      "error": null,
@@ -1417,7 +1462,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:21:01+00:00",
+     "validated_at": "2026-12-07T17:51:07+00:00",
      "rows": 491805,
      "schema_kind": null,
      "error": null,
@@ -1460,8 +1505,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-conversoes-de-produtos-florestais/resource/5f9d395c-41ec-4b8d-a0c0-3ad1a5b9192a"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:22:40+00:00",
-     "rows": 6170286,
+     "validated_at": "2026-12-07T17:54:12+00:00",
+     "rows": 6190721,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1574,8 +1619,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-conversoes-de-produtos-florestais/resource/762ce581-1096-4e83-bceb-dcaea43d7790"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:23:09+00:00",
-     "rows": 6170286,
+     "validated_at": "2026-12-07T17:57:07+00:00",
+     "rows": 6190721,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1688,8 +1733,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-conversoes-de-produtos-florestais/resource/c1414b9c-b760-45e7-8ad2-3a5f226e2e9b"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:26:19+00:00",
-     "rows": 6170286,
+     "validated_at": "2026-12-07T17:58:22+00:00",
+     "rows": 6190721,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1812,8 +1857,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-transportes-de-produtos-florestais/resource/f89e36de-38a6-41b0-8c46-556cbbb28895"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:35:05+00:00",
-     "rows": 31846937,
+     "validated_at": "2026-12-07T14:35:38+00:00",
+     "rows": 32472857,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -1984,8 +2029,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-transportes-de-produtos-florestais/resource/992f4336-5392-448a-bef1-fff7e7c45d3d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T15:23:29+00:00",
-     "rows": 31846937,
+     "validated_at": "2026-12-07T15:02:39+00:00",
+     "rows": 32472857,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -2165,8 +2210,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/dof-transportes-de-produtos-florestais/resource/a7fe3ed9-8981-495a-9f26-63351422e700"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:36+00:00",
-     "rows": 31846937,
+     "validated_at": "2026-12-07T16:37:54+00:00",
+     "rows": 32472857,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -2345,7 +2390,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/DOF/DOFTrechos/csv.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -2414,7 +2459,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/DOF/DOFTrechos/xml.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -2483,7 +2528,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/DOF/DOFTrechos/json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -2560,7 +2605,7 @@
      "id": "9ae4b7c3-6dd2-4e83-a117-7411c2cad222",
      "name": "Efluentes Líquidos",
      "level": 0,
-     "url": "https://dadosabertos.ibama.gov.br/dados/RAPP/efluentesLiquidos/relatorio.csv",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/EFLUENTES_LIQUIDOS/efluentes_liquidos.csv",
      "size": null,
      "queued": false,
      "copy_of": null,
@@ -2568,16 +2613,16 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:07:23+00:00",
-     "rows": 486956,
+     "validated_at": "2026-12-07T13:57:27+00:00",
+     "rows": 500216,
      "schema_kind": null,
      "error": null,
      "encodings": [
-      "utf-8"
+      "utf-8-sig"
      ],
      "distinct_headers": 1,
      "conformance": null,
-     "drift_events": 0,
+     "drift_events": 1,
      "not_a_table": false,
      "distributions": [
       {
@@ -2586,75 +2631,16 @@
        "name": "Efluentes Líquidos",
        "status": "ok",
        "read_as": "json",
-       "same_columns": false,
-       "missing": [
-        "categoria de atividade",
-        "codigo do detalhe",
-        "detalhe",
-        "tipo de emissao para o solo"
-       ],
-       "extra": [
-        "coddetalhe",
-        "descategoria",
-        "desdetalhe",
-        "tipoemissaosolo"
-       ],
-       "spelling": {
-        "classe do corpo receptor": "classecorporeceptor",
-        "compart ambiental da emissao": "compartambientalemissao",
-        "corpo receptor": "corporeceptor",
-        "eficiencia do tratamento": "eficienciatratamento",
-        "empresa receptora do efluente": "empresareceptoraefluente",
-        "nivel de tratamento": "niveltratamento",
-        "nome do corpo hidrico": "nomecorpohidrico",
-        "razao social": "razaosocial",
-        "se outro qual": "seoutroqual",
-        "situacao cadastral": "situacaocadastral",
-        "tipo corpo receptor": "tipocorporeceptor",
-        "tipo de emissao": "tipoemissao",
-        "tipo de tratamento": "tipotratamento",
-        "codigo da categoria": "codcategoria",
-        "desc monitoramento utilizado": "desmonitoramentoutilizado"
-       },
-       "spelling_only": false
+       "same_columns": true,
+       "missing": [],
+       "extra": []
       },
       {
        "id": "67fe00cd-9b62-4ede-a52a-d29e72d05823",
        "format": "xml",
        "name": "Efluentes Líquidos",
-       "status": "ok",
-       "read_as": "xml",
-       "same_columns": false,
-       "missing": [
-        "categoria de atividade",
-        "codigo do detalhe",
-        "detalhe",
-        "tipo de emissao para o solo"
-       ],
-       "extra": [
-        "coddetalhe",
-        "descategoria",
-        "desdetalhe",
-        "tipoemissaosolo"
-       ],
-       "spelling": {
-        "classe do corpo receptor": "classecorporeceptor",
-        "compart ambiental da emissao": "compartambientalemissao",
-        "corpo receptor": "corporeceptor",
-        "eficiencia do tratamento": "eficienciatratamento",
-        "empresa receptora do efluente": "empresareceptoraefluente",
-        "nivel de tratamento": "niveltratamento",
-        "nome do corpo hidrico": "nomecorpohidrico",
-        "razao social": "razaosocial",
-        "se outro qual": "seoutroqual",
-        "situacao cadastral": "situacaocadastral",
-        "tipo corpo receptor": "tipocorporeceptor",
-        "tipo de emissao": "tipoemissao",
-        "tipo de tratamento": "tipotratamento",
-        "codigo da categoria": "codcategoria",
-        "desc monitoramento utilizado": "desmonitoramentoutilizado"
-       },
-       "spelling_only": false
+       "status": "error",
+       "reason": "ParseError: not well-formed (invalid token): line 5, column 17"
       }
      ],
      "schema_files": {
@@ -2762,7 +2748,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:38+00:00",
+     "validated_at": "2026-12-07T14:52:50+00:00",
      "rows": 1082,
      "schema_kind": null,
      "error": null,
@@ -3104,8 +3090,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:43+00:00",
-     "rows": 1836,
+     "validated_at": "2026-12-07T14:52:55+00:00",
+     "rows": 1844,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -3252,8 +3238,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/f61e6342-654e-42c8-8d6c-3aaca1043ae7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:07:39+00:00",
-     "rows": 714062,
+     "validated_at": "2026-12-07T13:57:39+00:00",
+     "rows": 714392,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -3262,7 +3248,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.033507,
+      "error_rate": 0.033508,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -3365,22 +3351,22 @@
         "type": 112
        },
        "NUM_PESSOA_INFRATOR": {
-        "type": 712465
+        "type": 712821
        },
        "ST_AUTO_MIGRADO_AIE": {
         "type": 621142
        },
        "INFRACAO_AREA": {
-        "type": 230772
+        "type": 231102
        },
        "SEQ_NOTIFICACAO": {
-        "type": 14215
+        "type": 14217
        },
        "DAT_HORA_AUTO_INFRACAO": {
         "type": 90581
        },
        "ID_SICAFI_BIOMAS_ATINGIDOS_INFRACAO": {
-        "type": 5819
+        "type": 5820
        },
        "NUM_LONGITUDE_AUTO": {
         "type": 4
@@ -3392,7 +3378,7 @@
         "type": 14
        },
        "SEQ_ACAO_FISCALIZATORIA": {
-        "type": 181476
+        "type": 181850
        },
        "DENUNCIA_SISLIV": {
         "type": 138
@@ -3401,10 +3387,10 @@
         "type": 12988
        },
        "SEQ_SOLICITACAO_RECURSO": {
-        "type": 112054
+        "type": 112376
        },
        "DAT_CIENCIA_AUTUACAO": {
-        "type": 20629
+        "type": 20256
        },
        "DT_INICIO_ATO_INEQUIVOCO": {
         "type": 1818
@@ -3448,8 +3434,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/f61e6342-654e-42c8-8d6c-3aaca1043ae7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:07:48+00:00",
-     "rows": 714062,
+     "validated_at": "2026-12-07T13:57:44+00:00",
+     "rows": 714392,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -3458,7 +3444,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.031627,
+      "error_rate": 0.031635,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -3565,19 +3551,19 @@
         "type": 112
        },
        "NUM_PESSOA_INFRATOR": {
-        "type": 712465
+        "type": 712821
        },
        "ST_AUTO_MIGRADO_AIE": {
         "type": 621142
        },
        "INFRACAO_AREA": {
-        "type": 230772
+        "type": 231102
        },
        "SEQ_NOTIFICACAO": {
-        "type": 14215
+        "type": 14217
        },
        "ID_SICAFI_BIOMAS_ATINGIDOS_INFRACAO": {
-        "type": 5819
+        "type": 5820
        },
        "NUM_LONGITUDE_AUTO": {
         "type": 4
@@ -3589,7 +3575,7 @@
         "type": 14
        },
        "SEQ_ACAO_FISCALIZATORIA": {
-        "type": 181476
+        "type": 181850
        },
        "DENUNCIA_SISLIV": {
         "type": 138
@@ -3598,7 +3584,7 @@
         "type": 12988
        },
        "SEQ_SOLICITACAO_RECURSO": {
-        "type": 112054
+        "type": 112376
        },
        "DT_FATO_INFRACIONAL": {
         "type": 1933
@@ -3642,8 +3628,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/f61e6342-654e-42c8-8d6c-3aaca1043ae7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:07:59+00:00",
-     "rows": 714062,
+     "validated_at": "2026-12-07T13:57:50+00:00",
+     "rows": 714392,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -3652,7 +3638,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.031627,
+      "error_rate": 0.031635,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -3759,19 +3745,19 @@
         "type": 112
        },
        "NUM_PESSOA_INFRATOR": {
-        "type": 712465
+        "type": 712821
        },
        "ST_AUTO_MIGRADO_AIE": {
         "type": 621142
        },
        "INFRACAO_AREA": {
-        "type": 230772
+        "type": 231102
        },
        "SEQ_NOTIFICACAO": {
-        "type": 14215
+        "type": 14217
        },
        "ID_SICAFI_BIOMAS_ATINGIDOS_INFRACAO": {
-        "type": 5819
+        "type": 5820
        },
        "NUM_LONGITUDE_AUTO": {
         "type": 4
@@ -3783,7 +3769,7 @@
         "type": 14
        },
        "SEQ_ACAO_FISCALIZATORIA": {
-        "type": 181476
+        "type": 181850
        },
        "DENUNCIA_SISLIV": {
         "type": 138
@@ -3792,7 +3778,7 @@
         "type": 12988
        },
        "SEQ_SOLICITACAO_RECURSO": {
-        "type": 112054
+        "type": 112376
        },
        "DT_FATO_INFRACIONAL": {
         "type": 1933
@@ -3836,8 +3822,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:09:02+00:00",
-     "rows": 693002,
+     "validated_at": "2026-12-07T14:00:26+00:00",
+     "rows": 693396,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -3891,8 +3877,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:09:22+00:00",
-     "rows": 693002,
+     "validated_at": "2026-12-07T14:01:02+00:00",
+     "rows": 693396,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -3946,8 +3932,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/4a6f9c77-2e32-4308-8a9b-6d77fa14fcd8"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:09:54+00:00",
-     "rows": 693002,
+     "validated_at": "2026-12-07T14:01:49+00:00",
+     "rows": 693396,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4001,8 +3987,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/25deeea9-497d-4636-94c7-109683408527"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:18+00:00",
-     "rows": 544208,
+     "validated_at": "2026-12-07T14:02:43+00:00",
+     "rows": 545967,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4089,8 +4075,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/2f4562c4-371d-4645-92ab-e1ccb8b9bc5d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:24+00:00",
-     "rows": 36480,
+     "validated_at": "2026-12-07T14:02:50+00:00",
+     "rows": 36586,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4161,8 +4147,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/a961396c-feb9-4158-aea4-e59e0159cafa"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:27+00:00",
-     "rows": 38547,
+     "validated_at": "2026-12-07T14:02:51+00:00",
+     "rows": 38518,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4171,7 +4157,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": true,
-      "error_rate": 0.005032,
+      "error_rate": 0.004998,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -4204,7 +4190,7 @@
       },
       "errors_by_field": {
        "ST_PERECIVEL": {
-        "type": 3879
+        "type": 3850
        }
       }
      },
@@ -4257,7 +4243,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/381383b3-eb63-4114-bc22-8dcb3a7b6646"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:31+00:00",
+     "validated_at": "2026-12-07T14:02:53+00:00",
      "rows": 73035,
      "schema_kind": "declared",
      "error": null,
@@ -4329,8 +4315,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/549c4c1a-0278-44fb-912f-817483073f6a"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:35+00:00",
-     "rows": 297107,
+     "validated_at": "2026-12-07T14:02:54+00:00",
+     "rows": 297482,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4401,8 +4387,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/d69f519e-2896-4e83-9dc4-30642c7fba1f"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:39+00:00",
-     "rows": 724117,
+     "validated_at": "2026-12-07T14:02:57+00:00",
+     "rows": 724343,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4456,8 +4442,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/d69f519e-2896-4e83-9dc4-30642c7fba1f"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:40+00:00",
-     "rows": 724117,
+     "validated_at": "2026-12-07T14:03:00+00:00",
+     "rows": 724343,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4511,8 +4497,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-auto-de-infracao/resource/d69f519e-2896-4e83-9dc4-30642c7fba1f"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:10:54+00:00",
-     "rows": 724117,
+     "validated_at": "2026-12-07T14:03:20+00:00",
+     "rows": 724343,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -4573,7 +4559,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/FISCALIZACAO_NOTIFICACAO/fiscalizacao_notificacao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -4819,8 +4805,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/beab1a59-3fd2-4e00-871d-0d2052ef2425"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:32:57+00:00",
-     "rows": 155680,
+     "validated_at": "2026-12-07T14:32:33+00:00",
+     "rows": 155830,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -4884,8 +4870,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/081627a0-d158-44a8-88b0-600929e93526"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:13:21+00:00",
-     "rows": 158381,
+     "validated_at": "2026-12-07T14:07:07+00:00",
+     "rows": 158552,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -4949,8 +4935,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/10869c00-3e91-4da2-99a9-e73c976a9af6"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:13:25+00:00",
-     "rows": 26310,
+     "validated_at": "2026-12-07T14:07:11+00:00",
+     "rows": 26419,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -4993,8 +4979,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/4d0993b3-3fc3-4708-b617-7e86485dbb99"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:13:25+00:00",
-     "rows": 144754,
+     "validated_at": "2026-12-07T14:07:12+00:00",
+     "rows": 145373,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -5090,7 +5076,7 @@
      "id": "497ac942-f584-415c-bed8-a5bb09f97463",
      "name": "Termo de apreensão - enquadramento complementar",
      "level": 1,
-     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS_DE_EMBARGO/TERMO_EMBARGO_ENQUADRAMENTO_COMPLEMENTAR/termo_de_embargo_enquadramento_complementar.csv",
+     "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_APREENSAO_ENQUADRAMENTO_COMPLEMENTAR/termo_apreensao_enquadramento_complementar.csv",
      "size": null,
      "queued": false,
      "copy_of": null,
@@ -5103,8 +5089,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/497ac942-f584-415c-bed8-a5bb09f97463"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:33:01+00:00",
-     "rows": 14890,
+     "validated_at": "2026-12-07T14:32:37+00:00",
+     "rows": 6207,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -5115,26 +5101,20 @@
       "pass": false,
       "error_rate": 0.0,
       "missing": [
-       "CD_TERMO_APREENSAO",
-       "DH_IMPRESSAO_TERMO_APREENSAO",
-       "DS_ARTIGO_DISP_COMPLEMENTAR",
-       "DS_DISPOSITIVO_LEGAL_COMPLEMENTAR",
-       "DS_PAR_INC_AL_ART_DISP_COMPLEMENTAR",
-       "ID_ENQUADRAMENTO"
+       "DS_PAR_INC_AL_ART_DISP_COMPLEMENTAR"
       ],
       "undeclared": [
-       "NUM_TAD",
-       "NU_ARTIGO_COMP",
-       "NU_LEI_COMP",
-       "NU_PAR_INC_AL"
+       "DS_PAR_INC_AL_DISP_COMPLEMENTAR"
       ],
       "spelling": {},
-      "similar_names": {},
+      "similar_names": {
+       "DS_PAR_INC_AL_ART_DISP_COMPLEMENTAR": "DS_PAR_INC_AL_DISP_COMPLEMENTAR"
+      },
       "declared_fields": 8,
       "inferred_formats": {},
       "errors_by_field": {}
      },
-     "drift_events": 2,
+     "drift_events": 3,
      "not_a_table": false,
      "distributions": [
       {
@@ -5180,8 +5160,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-apreensao/resource/e8f66578-2df7-424e-bd85-bcbf260243a9"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:13:27+00:00",
-     "rows": 26310,
+     "validated_at": "2026-12-07T14:07:15+00:00",
+     "rows": 26419,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -5265,7 +5245,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DEMOLICAO/termo_de_demolicao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5352,7 +5332,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DEMOLICAO/termo_de_demolicao_enquadramento.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5428,7 +5408,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DEMOLICAO/termo_de_demolicao_enquadramento_complementar.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5561,7 +5541,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DESTRUICAO/termo_destruicao_inutilizacao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5646,7 +5626,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DESTRUICAO/termo_destruicao_bem_destruido.csv",
      "size": 2767,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5714,7 +5694,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DESTRUICAO/termo_destruicao_enquadramento_legal.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5793,7 +5773,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DESTRUICAO/termo_destruicao_enquadramento_legal_complementar.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5865,7 +5845,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_DESTRUICAO/termo_destruicao_especime_apreendido.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -5962,7 +5942,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b/resource/2f335d4d-6707-4862-995d-f2fb6c7dd052"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:40+00:00",
+     "validated_at": "2026-12-07T14:52:52+00:00",
      "rows": 69,
      "schema_kind": "described",
      "error": null,
@@ -6027,7 +6007,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b/resource/92f92021-28df-42b7-bbbb-a4f77b3a078e"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:13:28+00:00",
+     "validated_at": "2026-12-07T14:07:17+00:00",
      "rows": 178,
      "schema_kind": "described",
      "error": null,
@@ -6092,7 +6072,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-destruicao-ou-inutilizacao-serie-a-e-b/resource/0224f6a5-1f51-4a64-a8c4-f34729f04285"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:33:37+00:00",
+     "validated_at": "2026-12-07T14:33:47+00:00",
      "rows": 55,
      "schema_kind": "described",
      "error": null,
@@ -6207,7 +6187,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_FISCALIZACAO_DOACAO/DOACAO/termo_doacao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -6298,7 +6278,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_FISCALIZACAO_DOACAO/DOACAO/termo_doacao_bem_doado.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -6370,7 +6350,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_FISCALIZACAO_DOACAO/DOACAO/termo_doacao_especime_doado.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -6526,7 +6506,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_FISCALIZACAO_DOACAO/DOACAO/termo_doacao_enquadramento_legal.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -6611,7 +6591,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_FISCALIZACAO_DOACAO/DOACAO/termo_doacao_enquadramento_legal_complementar.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -6792,8 +6772,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/e1c3e36b-80f4-45e2-842c-d43fdde23265"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:07:32+00:00",
-     "rows": 117467,
+     "validated_at": "2026-12-07T13:57:34+00:00",
+     "rows": 117567,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -6802,7 +6782,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.096671,
+      "error_rate": 0.096798,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -6833,31 +6813,31 @@
       },
       "errors_by_field": {
        "DES_STATUS_FORMULARIO": {
-        "type": 114228
+        "type": 114440
        },
        "FORMA_ENTREGA": {
-        "type": 74303
+        "type": 74514
        },
        "SEQ_AUTO_INFRACAO": {
-        "type": 96876
+        "type": 97027
        },
        "SEQ_NOTIFICACAO": {
         "type": 6784
        },
        "TIPO_ALTERACAO": {
-        "type": 99594
+        "type": 99781
        },
        "SEQ_ACAO_FISCALIZATORIA": {
-        "type": 53730
+        "type": 53936
        },
        "SEQ_ORDEM_FISCALIZACAO": {
-        "type": 61595
+        "type": 61689
        },
        "DES_STATUS_FORMULARIO_AIE": {
-        "type": 30306
+        "type": 30400
        },
        "SEQ_SOLICITACAO_RECURSO": {
-        "type": 36510
+        "type": 36604
        },
        "EMBARGA_POLIGONO": {
         "type": 4513
@@ -6916,7 +6896,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/4973c6b8-ed27-4b16-9122-f5d83b6bd170"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:01+00:00",
+     "validated_at": "2026-12-07T14:03:27+00:00",
      "rows": 48755,
      "schema_kind": "declared",
      "error": null,
@@ -7020,7 +7000,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/d19967d7-b42a-4446-920b-3a219510153e"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:19+00:00",
+     "validated_at": "2026-12-07T14:04:53+00:00",
      "rows": 128500,
      "schema_kind": "declared",
      "error": null,
@@ -7102,8 +7082,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/1d5c31d8-a757-4ab1-b758-54a6dba886a8"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:24+00:00",
-     "rows": 15967,
+     "validated_at": "2026-12-07T14:04:59+00:00",
+     "rows": 15972,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7180,7 +7160,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/50c96fd8-8089-4b15-96d5-6ee09e03f878"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:05+00:00",
+     "validated_at": "2026-12-07T14:03:30+00:00",
      "rows": 488,
      "schema_kind": "declared",
      "error": null,
@@ -7258,8 +7238,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/44c716b9-f59f-4faf-b54e-80031ef27cf4"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:27+00:00",
-     "rows": 153824,
+     "validated_at": "2026-12-07T14:05:02+00:00",
+     "rows": 154238,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7323,15 +7303,15 @@
      "dictionary": {
       "name": "Metadados - Enquadramento complementar ",
       "format": "CSV",
-      "method": "name",
+      "method": "header",
       "readable": true,
       "error_kind": null,
       "url": "https://dadosabertos.ibama.gov.br/pt_BR/dataset/4b292c2e-56bb-4639-9ea2-a9b02fea9558/resource/c1c94c7c-48f7-41d9-afe4-5cb2f0343688/download/metadados_termo-de-embargo-enquadramento-complementar.csv",
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/c1c94c7c-48f7-41d9-afe4-5cb2f0343688"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:31+00:00",
-     "rows": 14890,
+     "validated_at": "2026-12-07T14:05:07+00:00",
+     "rows": 14925,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7340,7 +7320,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.312615,
+      "error_rate": 0.312641,
       "missing": [
        "ADMINISTRATIVO"
       ],
@@ -7351,10 +7331,10 @@
       "inferred_formats": {},
       "errors_by_field": {
        "ULTIMA_ATUALIZACAO_RELATORIO": {
-        "type": 14890
+        "type": 14925
        },
        "SEQ_TAD": {
-        "type": 13039
+        "type": 13072
        }
       }
      },
@@ -7407,8 +7387,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-embargo/resource/c13ba976-0e3e-47df-9e53-5445054570bd"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:31+00:00",
-     "rows": 504650,
+     "validated_at": "2026-12-07T14:03:53+00:00",
+     "rows": 504976,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7417,7 +7397,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.050672,
+      "error_rate": 0.050682,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -7464,13 +7444,13 @@
       },
       "errors_by_field": {
        "DES_STATUS_FORMULARIO": {
-        "type": 504644
+        "type": 504970
        },
        "FORMA_ENTREGA": {
-        "type": 345992
+        "type": 346308
        },
        "TIPO_ALTERACAO": {
-        "type": 274526
+        "type": 274814
        }
       }
      },
@@ -7550,7 +7530,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_INCINERACAO/termo_de_incineracao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -7632,7 +7612,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_INCINERACAO/termo_de_incineracao_bem_incinerado.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -7704,7 +7684,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_INCINERACAO/termo_de_incineracao_especime_incinerado.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -7855,8 +7835,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-soltura/resource/e5304ed3-60b0-4e20-80f5-2b169d8357fb"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:55+00:00",
-     "rows": 3391,
+     "validated_at": "2026-12-07T14:53:11+00:00",
+     "rows": 3397,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7865,7 +7845,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": true,
-      "error_rate": 0.003032,
+      "error_rate": 0.003026,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -7961,8 +7941,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-soltura/resource/2cf92dc1-6765-4f12-a381-ee3a8dc54ab8"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:59+00:00",
-     "rows": 5710,
+     "validated_at": "2026-12-07T14:53:15+00:00",
+     "rows": 5716,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -7971,7 +7951,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": true,
-      "error_rate": 0.000581,
+      "error_rate": 0.00058,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -8077,7 +8057,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-soltura/resource/41a8bbb0-5834-41b8-9d74-11c68261cecf"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:02+00:00",
+     "validated_at": "2026-12-07T14:53:18+00:00",
      "rows": 1,
      "schema_kind": "declared",
      "error": null,
@@ -8160,8 +8140,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-soltura/resource/abafeb3c-3dac-462f-b2c8-bdc4a1159d40"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:03+00:00",
-     "rows": 283905,
+     "validated_at": "2026-12-07T14:53:19+00:00",
+     "rows": 283963,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -8170,7 +8150,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.07105,
+      "error_rate": 0.071049,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -8183,7 +8163,7 @@
       },
       "errors_by_field": {
        "SEQ_TAD": {
-        "type": 282399
+        "type": 282456
        }
       }
      },
@@ -8236,8 +8216,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/fiscalizacao-termo-de-soltura/resource/1b3a223f-c84f-4080-9b12-f893ee7fb6dd"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:08+00:00",
-     "rows": 283905,
+     "validated_at": "2026-12-07T14:53:25+00:00",
+     "rows": 283963,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -8259,7 +8239,7 @@
       },
       "errors_by_field": {
        "SEQ_TAD": {
-        "type": 282399
+        "type": 282456
        }
       }
      },
@@ -8339,7 +8319,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_SUSPENSAO/termo_de_suspensao.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -8416,7 +8396,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_SUSPENSAO/enquadramento.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -8499,7 +8479,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/TERMOS/TERMO_SUSPENSAO/enquadramento_complementar.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -8935,8 +8915,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:33:04+00:00",
-     "rows": 264444,
+     "validated_at": "2026-12-07T14:32:40+00:00",
+     "rows": 264531,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -8963,8 +8943,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:16:07+00:00",
-     "rows": 264444,
+     "validated_at": "2026-12-07T14:09:48+00:00",
+     "rows": 264531,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -8991,8 +8971,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:16:17+00:00",
-     "rows": 264444,
+     "validated_at": "2026-12-07T14:10:20+00:00",
+     "rows": 264531,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -9029,8 +9009,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:14+00:00",
-     "rows": 14428,
+     "validated_at": "2026-12-07T14:53:33+00:00",
+     "rows": 14441,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -9107,8 +9087,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/multas-ambientais-distribuidas-por-bens-tutelados/resource/8b9ef62c-d349-4d0d-a317-d098c7c3565d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:34+00:00",
-     "rows": 726228,
+     "validated_at": "2026-12-07T14:05:09+00:00",
+     "rows": 726650,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9117,7 +9097,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": true,
-      "error_rate": 0.007978,
+      "error_rate": 0.007979,
       "missing": [],
       "undeclared": [],
       "spelling": {},
@@ -9133,7 +9113,7 @@
       },
       "errors_by_field": {
        "Valor do Auto": {
-        "type": 75324
+        "type": 75375
        }
       }
      },
@@ -9165,8 +9145,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/multas-ambientais-distribuidas-por-bens-tutelados/resource/8b9ef62c-d349-4d0d-a317-d098c7c3565d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:56+00:00",
-     "rows": 726228,
+     "validated_at": "2026-12-07T14:06:32+00:00",
+     "rows": 726650,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9231,8 +9211,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/multas-ambientais-distribuidas-por-bens-tutelados/resource/8b9ef62c-d349-4d0d-a317-d098c7c3565d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:12:48+00:00",
-     "rows": 726228,
+     "validated_at": "2026-12-07T14:05:53+00:00",
+     "rows": 726650,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9391,8 +9371,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-aida/resource/cbec0986-fe5e-4acd-97b1-2befea59864f"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:11:31+00:00",
-     "rows": 42944,
+     "validated_at": "2026-12-07T14:03:54+00:00",
+     "rows": 42992,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9490,8 +9470,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-app/resource/c595bf2f-ddcc-4753-b814-6a55f15838c7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:45:17+00:00",
-     "rows": 1474946,
+     "validated_at": "2026-12-07T14:53:36+00:00",
+     "rows": 1475723,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9567,8 +9547,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-app/resource/c595bf2f-ddcc-4753-b814-6a55f15838c7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:46:04+00:00",
-     "rows": 1474946,
+     "validated_at": "2026-12-07T14:55:16+00:00",
+     "rows": 1475723,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9646,8 +9626,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/pessoas-juridicas-inscritas-no-ctf-app/resource/c595bf2f-ddcc-4753-b814-6a55f15838c7"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:47:59+00:00",
-     "rows": 1474946,
+     "validated_at": "2026-12-07T14:59:19+00:00",
+     "rows": 1475723,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -9952,7 +9932,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/39a57ef4-7694-4761-ae22-5e1795c9f620"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:25+00:00",
+     "validated_at": "2026-12-07T15:02:19+00:00",
      "rows": 12027,
      "schema_kind": "declared",
      "error": null,
@@ -10031,7 +10011,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/39a57ef4-7694-4761-ae22-5e1795c9f620"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:25+00:00",
+     "validated_at": "2026-12-07T15:02:19+00:00",
      "rows": 12027,
      "schema_kind": "declared",
      "error": null,
@@ -10110,7 +10090,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/39a57ef4-7694-4761-ae22-5e1795c9f620"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:25+00:00",
+     "validated_at": "2026-12-07T15:02:20+00:00",
      "rows": 12027,
      "schema_kind": "declared",
      "error": null,
@@ -10192,7 +10172,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/fe4cfcc9-10f6-488d-a699-fe937ec4b1fe"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:26+00:00",
+     "validated_at": "2026-12-07T15:02:21+00:00",
      "rows": 2206,
      "schema_kind": "declared",
      "error": null,
@@ -10249,7 +10229,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/fe4cfcc9-10f6-488d-a699-fe937ec4b1fe"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:26+00:00",
+     "validated_at": "2026-12-07T15:02:21+00:00",
      "rows": 2206,
      "schema_kind": "declared",
      "error": null,
@@ -10306,7 +10286,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/fe4cfcc9-10f6-488d-a699-fe937ec4b1fe"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:26+00:00",
+     "validated_at": "2026-12-07T15:02:21+00:00",
      "rows": 2206,
      "schema_kind": "declared",
      "error": null,
@@ -10368,7 +10348,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/933f121d-14ca-4f41-88fb-19906c7303ed"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:42+00:00",
+     "validated_at": "2026-12-07T14:52:53+00:00",
      "rows": 127564,
      "schema_kind": "declared",
      "error": null,
@@ -10417,7 +10397,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/933f121d-14ca-4f41-88fb-19906c7303ed"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:27+00:00",
+     "validated_at": "2026-12-07T15:02:22+00:00",
      "rows": 127564,
      "schema_kind": "declared",
      "error": null,
@@ -10466,7 +10446,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/933f121d-14ca-4f41-88fb-19906c7303ed"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:30+00:00",
+     "validated_at": "2026-12-07T15:02:28+00:00",
      "rows": 127564,
      "schema_kind": "declared",
      "error": null,
@@ -10520,7 +10500,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/3e692f9a-35ff-4f0e-a966-85cc9c179641"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:34+00:00",
+     "validated_at": "2026-12-07T15:02:36+00:00",
      "rows": 2480,
      "schema_kind": "declared",
      "error": null,
@@ -10571,7 +10551,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/3e692f9a-35ff-4f0e-a966-85cc9c179641"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:35+00:00",
+     "validated_at": "2026-12-07T15:02:37+00:00",
      "rows": 2480,
      "schema_kind": "declared",
      "error": null,
@@ -10622,7 +10602,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/3e692f9a-35ff-4f0e-a966-85cc9c179641"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:35+00:00",
+     "validated_at": "2026-12-07T15:02:37+00:00",
      "rows": 2480,
      "schema_kind": "declared",
      "error": null,
@@ -10676,7 +10656,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/b31b76fc-192c-44b7-a44e-3ce2157b7751"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:35+00:00",
+     "validated_at": "2026-12-07T15:02:37+00:00",
      "rows": 3770,
      "schema_kind": "declared",
      "error": null,
@@ -10731,7 +10711,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/b31b76fc-192c-44b7-a44e-3ce2157b7751"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:35+00:00",
+     "validated_at": "2026-12-07T15:02:37+00:00",
      "rows": 3770,
      "schema_kind": "declared",
      "error": null,
@@ -10786,7 +10766,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-fabricante-nacional/resource/b31b76fc-192c-44b7-a44e-3ce2157b7751"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:48:35+00:00",
+     "validated_at": "2026-12-07T15:02:38+00:00",
      "rows": 3770,
      "schema_kind": "declared",
      "error": null,
@@ -10903,7 +10883,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/importadores_de_pilhas_e_baterias/pilhas_baterias_importadores_todos_anos.csv.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -10979,7 +10959,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/importadores_de_pilhas_e_baterias/pilhas_baterias_importadores_todos_anos.xml.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11066,7 +11046,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/importadores_de_pilhas_e_baterias/pilhas_baterias_importadores_todos_anos.json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11156,7 +11136,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/be344f38-bdfa-4ab5-aeab-e17a47dcf921"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:43+00:00",
+     "validated_at": "2026-12-07T14:52:57+00:00",
      "rows": 6185,
      "schema_kind": "declared",
      "error": null,
@@ -11232,7 +11212,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/be344f38-bdfa-4ab5-aeab-e17a47dcf921"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:43+00:00",
+     "validated_at": "2026-12-07T14:52:57+00:00",
      "rows": 6185,
      "schema_kind": "declared",
      "error": null,
@@ -11315,7 +11295,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/be344f38-bdfa-4ab5-aeab-e17a47dcf921"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:43+00:00",
+     "validated_at": "2026-12-07T14:52:58+00:00",
      "rows": 6185,
      "schema_kind": "declared",
      "error": null,
@@ -11377,7 +11357,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_residuos_produtos_importadores/pilhas_baterias_residuos_importadores_todos_anos.csv.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11437,7 +11417,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_residuos_produtos_importadores/pilhas_baterias_residuos_importadores_todos_anos.xml.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11504,7 +11484,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_residuos_produtos_importadores/pilhas_baterias_residuos_importadores_todos_anos.json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11564,7 +11544,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_pontos_de_coleta_importadores/pilhas_baterias_pontos_de_coleta_importadores_todos_anos.csv.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11613,7 +11593,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_pontos_de_coleta_importadores/pilhas_baterias_pontos_de_coleta_importadores_todos_anos.xml.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11667,7 +11647,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_pontos_de_coleta_importadores/pilhas_baterias_pontos_de_coleta_importadores_todos_anos.json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11730,7 +11710,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/7f7bb05d-1e89-45fb-b6d0-49decfad20a4"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:45+00:00",
+     "validated_at": "2026-12-07T14:52:58+00:00",
      "rows": 6753,
      "schema_kind": "declared",
      "error": null,
@@ -11783,7 +11763,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/7f7bb05d-1e89-45fb-b6d0-49decfad20a4"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:45+00:00",
+     "validated_at": "2026-12-07T14:52:58+00:00",
      "rows": 6753,
      "schema_kind": "declared",
      "error": null,
@@ -11837,7 +11817,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/rapp-pilhas-e-baterias-importador/resource/7f7bb05d-1e89-45fb-b6d0-49decfad20a4"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:46+00:00",
+     "validated_at": "2026-12-07T14:52:59+00:00",
      "rows": 6753,
      "schema_kind": "declared",
      "error": null,
@@ -11876,7 +11856,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_destinacao_importadores/pilhas_baterias_destinacao_importadores_todos_anos.csv.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11934,7 +11914,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_destinacao_importadores/pilhas_baterias_destinacao_importadores_todos_anos.xml.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -11997,7 +11977,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_IMPORTADORES/pilhas_baterias_destinacao_importadores/pilhas_baterias_destinacao_importadores_todos_anos.json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -12076,7 +12056,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/PILHAS_BATERIAS_RECICLADOR/pilhas_baterias_reciclador.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -12175,7 +12155,7 @@
      "level": 0,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AGROTOXICOS/RelatoriosdeComercializacaodeAgrotoxicos/relatorios_comercializacao_agrotoxicos.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -12209,7 +12189,7 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T15:23:29+00:00",
+     "validated_at": "2026-12-07T17:38:16+00:00",
      "rows": 124311,
      "schema_kind": null,
      "error": null,
@@ -12231,7 +12211,7 @@
      "level": 0,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/AGROTOXICOS/RelatoriosdeComercializacaodeAgrotoxicos/relatorios_comercializacao_agrotoxicos.json",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -12876,8 +12856,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-autorizacao-de-supressao-de-vegetacao/resource/bd5d10bf-c952-4f96-9ea4-e208e41d18d4"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:31+00:00",
-     "rows": 33981,
+     "validated_at": "2026-12-07T17:38:17+00:00",
+     "rows": 34079,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -12886,7 +12866,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.111657,
+      "error_rate": 0.111654,
       "missing": [
        "nro_art"
       ],
@@ -12930,16 +12910,16 @@
       "inferred_formats": {},
       "errors_by_field": {
        "data_de_emissao": {
-        "type": 33981
+        "type": 34079
        },
        "data_de_validade": {
-        "type": 33981
+        "type": 34079
        },
        "data_da_situacao": {
-        "type": 11883
+        "type": 11915
        },
        "ultima_atualizacao_relatorio": {
-        "type": 33981
+        "type": 34079
        }
       }
      },
@@ -12994,8 +12974,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:32+00:00",
-     "rows": 39186,
+     "validated_at": "2026-12-07T17:38:17+00:00",
+     "rows": 39209,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -13058,8 +13038,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-autorizacao-especial/resource/26f5a30e-53d2-4509-b5b3-5e980ae706f1"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:32+00:00",
-     "rows": 3039,
+     "validated_at": "2026-12-07T17:38:20+00:00",
+     "rows": 3060,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -13077,19 +13057,19 @@
       "inferred_formats": {},
       "errors_by_field": {
        "DATA_DE_EMISSAO": {
-        "type": 3039
+        "type": 3060
        },
        "DATA_DE_VALIDADE": {
-        "type": 3039
+        "type": 3060
        },
        "DATA_DA_SITUACAO": {
-        "type": 3039
+        "type": 3060
        },
        "DATA_DO_TRAMITE": {
-        "type": 3039
+        "type": 3060
        },
        "ULTIMA_ATUALIZACAO_RELATORIO": {
-        "type": 3039
+        "type": 3060
        }
       }
      },
@@ -13163,8 +13143,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-corte-de-arvores-isoladas/resource/1374f568-4a2b-4ff1-b4c2-a39a2477899d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:35+00:00",
-     "rows": 280874,
+     "validated_at": "2026-12-07T17:38:21+00:00",
+     "rows": 282007,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -13173,7 +13153,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.101087,
+      "error_rate": 0.101097,
       "missing": [
        "data_de_emissao",
        "data_do_tramite",
@@ -13225,13 +13205,13 @@
       "inferred_formats": {},
       "errors_by_field": {
        "data_de_validade": {
-        "type": 280874
+        "type": 282007
        },
        "ultima_atualizacao_relatorio": {
-        "type": 280874
+        "type": 282007
        },
        "data_da_situacao": {
-        "type": 119678
+        "type": 120225
        }
       }
      },
@@ -13263,8 +13243,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-corte-de-arvores-isoladas/resource/1374f568-4a2b-4ff1-b4c2-a39a2477899d"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:36+00:00",
-     "rows": 280874,
+     "validated_at": "2026-12-07T17:38:24+00:00",
+     "rows": 282007,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -13273,7 +13253,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.101087,
+      "error_rate": 0.101097,
       "missing": [
        "data_de_emissao",
        "data_do_tramite",
@@ -13325,13 +13305,13 @@
       "inferred_formats": {},
       "errors_by_field": {
        "data_de_validade": {
-        "type": 280874
+        "type": 282007
        },
        "ultima_atualizacao_relatorio": {
-        "type": 280874
+        "type": 282007
        },
        "data_da_situacao": {
-        "type": 119678
+        "type": 120225
        }
       }
      },
@@ -13349,7 +13329,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/CortesdeArvoresIsoladas/sinaflor-corte-de-arvores-isoladas.json.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -13418,8 +13398,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-empreendimentos-de-base-florestal/resource/27303f72-d183-475d-a535-f6b3b7feef7e"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:44:48+00:00",
-     "rows": 205092,
+     "validated_at": "2026-12-07T14:53:01+00:00",
+     "rows": 205642,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -13428,7 +13408,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.099768,
+      "error_rate": 0.099777,
       "missing": [],
       "undeclared": [],
       "spelling": {
@@ -13457,10 +13437,10 @@
       },
       "errors_by_field": {
        "data_de_homologacao": {
-        "type": 153462
+        "type": 153888
        },
        "data_da_situacao": {
-        "type": 153462
+        "type": 153888
        }
       }
      },
@@ -13520,8 +13500,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-exploracao-de-floresta-plantada/resource/402741a2-8072-4365-b5d8-4dcb915be169"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:36+00:00",
-     "rows": 17157,
+     "validated_at": "2026-12-07T17:38:28+00:00",
+     "rows": 17341,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -13618,8 +13598,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-pmfs-amazonia-legal/resource/8ddd5dd9-98ce-41ee-84b1-11e8b4738707"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:39+00:00",
-     "rows": 10382,
+     "validated_at": "2026-12-07T17:38:31+00:00",
+     "rows": 10417,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -13628,7 +13608,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.034158,
+      "error_rate": 0.034186,
       "missing": [],
       "undeclared": [],
       "spelling": {
@@ -13681,10 +13661,10 @@
       "inferred_formats": {},
       "errors_by_field": {
        "data_do_tramite": {
-        "type": 4867
+        "type": 4896
        },
        "ultima_atualizacao_relatorio": {
-        "type": 10382
+        "type": 10417
        }
       }
      },
@@ -13744,7 +13724,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/pmfs/OutrosBiomas/pmfsOutrosBiomas.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -13903,8 +13883,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-poa-amazonia-legal/resource/df734a37-d8a7-4f10-ae00-491a46b3e070"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:42+00:00",
-     "rows": 167623,
+     "validated_at": "2026-12-07T17:38:34+00:00",
+     "rows": 167924,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -13913,7 +13893,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.035002,
+      "error_rate": 0.03503,
       "missing": [],
       "undeclared": [
        "COD_ATIVIDADE"
@@ -13964,10 +13944,10 @@
       "inferred_formats": {},
       "errors_by_field": {
        "ultima_atualizacao_relatorio": {
-        "type": 167623
+        "type": 167924
        },
        "data_do_tramite": {
-        "type": 61198
+        "type": 61488
        }
       }
      },
@@ -14041,8 +14021,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-poa-outros-biomas/resource/c48fa320-edde-454f-85b3-c0f2fbf31f4c"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:46+00:00",
-     "rows": 2890,
+     "validated_at": "2026-12-07T17:38:36+00:00",
+     "rows": 2893,
      "schema_kind": "declared",
      "error": null,
      "encodings": [
@@ -14051,7 +14031,7 @@
      "distinct_headers": 1,
      "conformance": {
       "pass": false,
-      "error_rate": 0.098314,
+      "error_rate": 0.098319,
       "missing": [],
       "undeclared": [],
       "spelling": {
@@ -14105,16 +14085,16 @@
       },
       "errors_by_field": {
        "area_manejo_florestal": {
-        "type": 2541
+        "type": 2544
        },
        "area_upa": {
-        "type": 2805
+        "type": 2808
        },
        "data_do_tramite": {
-        "type": 2845
+        "type": 2848
        },
        "ultima_atualizacao_relatorio": {
-        "type": 2890
+        "type": 2893
        }
       }
      },
@@ -14174,8 +14154,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sinaflor-responsavel-tecnico/resource/cf25bc77-14d7-47ca-9e61-4e45f5cdf2b9"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:49+00:00",
-     "rows": 27521,
+     "validated_at": "2026-12-07T17:38:40+00:00",
+     "rows": 27575,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -14249,7 +14229,7 @@
      "level": 2,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/usoAlternativoDoSolo/uso-alternativo-do-solo.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -14378,7 +14358,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/usoAlternativoDoSoloAgriculturaFamiliar/uso-alternativo-do-solo-agricultura-familiar.csv",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -14481,8 +14461,8 @@
      "sampled": false,
      "dictionary": null,
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:54+00:00",
-     "rows": 259916,
+     "validated_at": "2026-12-07T17:38:44+00:00",
+     "rows": 260394,
      "schema_kind": null,
      "error": null,
      "encodings": [
@@ -14860,7 +14840,7 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/sisfogo-roi/resource/a3f02639-ee4d-4db6-8fe5-c49193ded2f0"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T14:33:14+00:00",
+     "validated_at": "2026-12-07T14:33:01+00:00",
      "rows": 418525,
      "schema_kind": "declared",
      "error": null,
@@ -15373,8 +15353,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/volumes-explorados-if-100/resource/ac345e77-863b-472c-a06a-4f171263bc70"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:56+00:00",
-     "rows": 2463049,
+     "validated_at": "2026-12-07T17:38:46+00:00",
+     "rows": 2471437,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -15392,7 +15372,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "ULTIMA_ATUALIZACAO_RELATORIO": {
-        "type": 2463049
+        "type": 2471437
        }
       }
      },
@@ -15421,8 +15401,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/volumes-explorados-if-100/resource/f27715d9-8f23-4c01-8440-5cc0c2567b00"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:13:58+00:00",
-     "rows": 2463049,
+     "validated_at": "2026-12-07T17:38:50+00:00",
+     "rows": 2471437,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -15440,7 +15420,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "ULTIMA_ATUALIZACAO_RELATORIO": {
-        "type": 2463049
+        "type": 2471437
        }
       }
      },
@@ -15469,8 +15449,8 @@
       "page": "https://dadosabertos.ibama.gov.br/dataset/volumes-explorados-if-100/resource/cc66d4ce-5eca-4a07-bc2c-aa4f567bc82f"
      },
      "status": "ok",
-     "validated_at": "2026-11-30T16:14:01+00:00",
-     "rows": 2463049,
+     "validated_at": "2026-12-07T17:39:09+00:00",
+     "rows": 2471437,
      "schema_kind": "described",
      "error": null,
      "encodings": [
@@ -15488,7 +15468,7 @@
       "inferred_formats": {},
       "errors_by_field": {
        "ULTIMA_ATUALIZACAO_RELATORIO": {
-        "type": 2463049
+        "type": 2471437
        }
       }
      },
@@ -15516,7 +15496,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumeExpAmostral/VolumeExpAmostral_TODOS_ANOS_CSV.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -15571,7 +15551,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumeExpAmostral/VolumeExpAmostral_TODOS_ANOS_XML.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -15626,7 +15606,7 @@
      "level": 1,
      "url": "https://stibamadadosabertosprd.blob.core.windows.net/dados-abertos/dados/SINAFLOR/VolumeExpAmostral/VolumeExpAmostral_TODOS_ANOS_JSON.zip",
      "size": null,
-     "queued": false,
+     "queued": true,
      "copy_of": null,
      "copy_failed": false,
      "sampled": false,
@@ -16312,6 +16292,27 @@
     "columns_added",
     "columns_removed"
    ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "efluentes-liquidos",
+   "resource_id": "9ae4b7c3-6dd2-4e83-a117-7411c2cad222",
+   "file": "Efluentes Líquidos",
+   "at": "2026-12-07T13:57:27+00:00",
+   "changes": [
+    "encoding"
+   ]
+  },
+  {
+   "kind": "observed",
+   "dataset": "fiscalizacao-termo-de-apreensao",
+   "resource_id": "497ac942-f584-415c-bed8-a5bb09f97463",
+   "file": "Termo de apreensão - enquadramento complementar",
+   "at": "2026-12-07T14:32:37+00:00",
+   "changes": [
+    "columns_added",
+    "columns_removed"
+   ]
   }
  ],
  "similar_names": [
@@ -16474,6 +16475,16 @@
    "column": "VOLUME_PRODUTO_PROCESSADO",
    "schema_kind": "described",
    "similarity": 0.893
+  },
+  {
+   "dataset": "fiscalizacao-termo-de-apreensao",
+   "title": "Fiscalização - termo de apreensão",
+   "file": "Termo de apreensão - enquadramento complementar",
+   "id": "497ac942-f584-415c-bed8-a5bb09f97463",
+   "declared": "DS_PAR_INC_AL_ART_DISP_COMPLEMENTAR",
+   "column": "DS_PAR_INC_AL_DISP_COMPLEMENTAR",
+   "schema_kind": "described",
+   "similarity": 0.886
   },
   {
    "dataset": "dof-conversoes-de-produtos-florestais",

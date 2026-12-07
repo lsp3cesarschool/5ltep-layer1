@@ -18,7 +18,7 @@
   {
    "name": "I.A.",
    "type": "string",
-   "sampleEmptyShare": 0.0125
+   "sampleEmptyShare": 0.013
   },
   {
    "name": "DETENTOR",
@@ -44,11 +44,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:44:43+00:00",
-  "sha256": "f99ab38640892cbe6256e980cd5d59f3daec33a7abdc3df9a911cf1f32f141de",
+  "observed_at": "2026-12-07T14:52:55+00:00",
+  "sha256": "d1b6eb655dbd1c3308b8e1633f6e8ee18461be2f3e1e5ef9aa45a19c5c3b2f43",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 1836,
+  "sample_rows": 1844,
   "tables": 1,
   "distinct_headers": 1
  }

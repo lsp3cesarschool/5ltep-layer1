@@ -3,7 +3,7 @@
   {
    "name": "SEQ_TAD",
    "type": "integer",
-   "sampleEmptyShare": 0.0556
+   "sampleEmptyShare": 0.0572
   },
   {
    "name": "CD_TAD",
@@ -13,7 +13,7 @@
   {
    "name": "CD_SERIE_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.3658
+   "sampleEmptyShare": 0.3678
   },
   {
    "name": "ID_ANEXO_TAD",
@@ -23,7 +23,7 @@
   {
    "name": "NU_ANEXO_TAD",
    "type": "string",
-   "sampleEmptyShare": 0.418
+   "sampleEmptyShare": 0.4194
   },
   {
    "name": "TP_ANEXO",
@@ -50,8 +50,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:13:27+00:00",
-  "sha256": "fd10b558110330bbe3a6482a962018ce45ffb098de7bd7e2b7895687d1a1038e",
+  "observed_at": "2026-12-07T14:07:15+00:00",
+  "sha256": "8d06942bd3cc0b085b8ef86ecfa2cf46c32f8bfe2636283df86ac6833731917b",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

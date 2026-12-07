@@ -63,17 +63,17 @@
   {
    "name": "Área Total do Imóvel(ATI)",
    "type": "number",
-   "sampleEmptyShare": 0.0022
+   "sampleEmptyShare": 0.0024
   },
   {
    "name": "APP(ha)",
    "type": "number",
-   "sampleEmptyShare": 0.1936
+   "sampleEmptyShare": 0.1764
   },
   {
    "name": "Reserva Legal(ha)",
    "type": "number",
-   "sampleEmptyShare": 0.6468
+   "sampleEmptyShare": 0.646
   },
   {
    "name": "Sobreposição ARL (ha)",
@@ -83,7 +83,7 @@
   {
    "name": "Área Líquida ARL (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.6468
+   "sampleEmptyShare": 0.646
   },
   {
    "name": "Área RPPN (ha)",
@@ -108,7 +108,7 @@
   {
    "name": "Área AIE (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.9692
+   "sampleEmptyShare": 0.987
   },
   {
    "name": "Sobreposição AIE (ha)",
@@ -123,7 +123,7 @@
   {
    "name": "Área Líquida AIE (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.9692
+   "sampleEmptyShare": 0.987
   },
   {
    "name": "Área Servidão Ambiental (ha)",
@@ -188,7 +188,7 @@
   {
    "name": "Reflorestamento (ha)",
    "type": "number",
-   "sampleEmptyShare": 0.8822
+   "sampleEmptyShare": 0.866
   },
   {
    "name": "Pastagens (ha)",
@@ -239,8 +239,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:14:51+00:00",
-  "sha256": "8d15e142f3ecec5bd7de382dbdda79dde3b3b6f11fd41bc3dcd4c6b4b282cfc2",
+  "observed_at": "2026-12-07T17:40:21+00:00",
+  "sha256": "4e4fece6a048c0e4a09f425eb005437c69939a3ce6623f262fe82d5da9ff9c40",
   "encoding": "utf-8",
   "delimiter": ";",
   "sample_rows": 5000,

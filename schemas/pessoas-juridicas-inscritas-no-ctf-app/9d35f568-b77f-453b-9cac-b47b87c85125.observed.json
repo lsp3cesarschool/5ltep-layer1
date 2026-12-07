@@ -45,7 +45,7 @@
    "name": "Data_de_termino_da_atividade",
    "type": "date",
    "format": "%d/%m/%Y",
-   "sampleEmptyShare": 0.4538
+   "sampleEmptyShare": 0.4536
   },
   {
    "name": "Potenc_de_Pol_da_atividade",
@@ -102,8 +102,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:46:04+00:00",
-  "sha256": "5d58487bcc031856e97e783a76bf8132bc7c6115f1fa0904e3e54b52d9bcf3f1",
+  "observed_at": "2026-12-07T14:55:16+00:00",
+  "sha256": "d55f70aba16bfc34e0414acfce9180cd964882a2dcf448e95a9419654cf05d02",
   "encoding": "utf-8",
   "delimiter": null,
   "sample_rows": 5000,

@@ -5,8 +5,8 @@
   "name": "IBAMA",
   "title": "IBAMA open data portal (Dados Abertos IBAMA)"
  },
- "generated_at": "2026-11-30T16:47:40+00:00",
- "census_at": "2026-11-30T14:06:42+00:00",
+ "generated_at": "2026-12-07T18:12:25+00:00",
+ "census_at": "2026-12-07T13:56:22+00:00",
  "method": {
   "rotation_days": 28,
   "sample_rows": 5000,
@@ -26,10 +26,10 @@
   "python": "3.11.18"
  },
  "datasets": {
-  "total": 79,
-  "with_tables": 77,
+  "total": 80,
+  "with_tables": 78,
   "by_level": {
-   "0": 40,
+   "0": 41,
    "1": 12,
    "2": 25,
    "3": 0,
@@ -37,23 +37,23 @@
   }
  },
  "tables": {
-  "total": 188,
+  "total": 189,
   "by_level": {
-   "0": 54,
+   "0": 55,
    "1": 32,
    "2": 102,
    "3": 0,
    "4": 0
   },
-  "validated": 177,
-  "validation_coverage": 0.9415,
+  "validated": 178,
+  "validation_coverage": 0.9418,
   "errors": 11,
-  "queue_remaining": 0,
+  "queue_remaining": 46,
   "declared_gb": 0.0,
   "size_unknown": 187,
   "by_format": {
    "csv": {
-    "files": 101,
+    "files": 102,
     "gb": 0.0,
     "size_unknown": 100
    },
@@ -74,7 +74,13 @@
    }
   },
   "queue_gb": 0.0,
-  "queue_largest": []
+  "queue_largest": [
+   {
+    "id": "13f87098-c079-458d-93b6-810b708eb1e3",
+    "name": "Bem destruído",
+    "gb": 0.0
+   }
+  ]
  },
  "schema_sources": {
   "declared": 101,
@@ -97,15 +103,15 @@
  "l1_rate": 0.3835,
  "l1_pass": false,
  "drift": {
-  "observed": 23,
+  "observed": 25,
   "declared": 21,
-  "files_with_baseline": 188,
+  "files_with_baseline": 189,
   "first_baseline_at": "2026-11-02T11:32:27+00:00",
-  "last_observed_at": "2026-11-30T16:39:42+00:00"
+  "last_observed_at": "2026-12-07T17:58:22+00:00"
  },
  "coverage": {
-  "files": 188,
-  "read": 177,
+  "files": 189,
+  "read": 178,
   "empty": 0,
   "not_tabular": 0,
   "too_large": 0,
@@ -119,7 +125,7 @@
    "HTTP 404 · siscom.ibama.gov.br": 10,
    "other · stibamadadosabertosprd.blob.core.windows.net": 1
   },
-  "read_without_schema": 44,
+  "read_without_schema": 45,
   "checked": 133,
   "conform": 51,
   "fail_missing_fields": 39,
@@ -159,12 +165,12 @@
  "distributions": {
   "tables_with_other_formats": 98,
   "other_formats": 179,
-  "compared": 178,
-  "same_columns": 127,
+  "compared": 177,
+  "same_columns": 128,
   "spelling_only": 22,
-  "different_columns": 29,
+  "different_columns": 27,
   "not_compared": {
-   "error": 1
+   "error": 2
   },
   "by_format": {
    "json": 89,
@@ -173,30 +179,30 @@
  },
  "network": {
   "total": {
-   "files": 188,
+   "files": 189,
    "failed_files": 11,
-   "gb": 27.72,
-   "minutes": 321.3,
-   "end_to_end_mb_s": 1.44,
-   "zip_download_mb_s": 24.91,
-   "first_byte_s_median": 0.2,
-   "network_share": 0.038,
-   "network_mb_s": 38.05,
+   "gb": 28.0,
+   "minutes": 540.8,
+   "end_to_end_mb_s": 0.86,
+   "zip_download_mb_s": 23.16,
+   "first_byte_s_median": 0.17,
+   "network_share": 0.024,
+   "network_mb_s": 35.72,
    "request_failures": {
-    "HTTP 404": 15
+    "HTTP 404": 12
    }
   },
   "by_host": {
    "stibamadadosabertosprd.blob.core.windows.net": {
-    "files": 154,
+    "files": 155,
     "failed_files": 1,
-    "gb": 24.96,
-    "minutes": 318.5,
-    "end_to_end_mb_s": 1.31,
-    "zip_download_mb_s": 24.91,
-    "first_byte_s_median": 0.19,
-    "network_share": 0.034,
-    "network_mb_s": 37.9,
+    "gb": 25.43,
+    "minutes": 538.2,
+    "end_to_end_mb_s": 0.79,
+    "zip_download_mb_s": 23.16,
+    "first_byte_s_median": 0.17,
+    "network_share": 0.022,
+    "network_mb_s": 35.58,
     "request_failures": {
      "HTTP 404": 10
     }
@@ -204,15 +210,15 @@
    "dadosabertos.ibama.gov.br": {
     "files": 24,
     "failed_files": 0,
-    "gb": 2.76,
-    "minutes": 2.8,
-    "end_to_end_mb_s": 16.59,
+    "gb": 2.57,
+    "minutes": 2.7,
+    "end_to_end_mb_s": 16.0,
     "zip_download_mb_s": null,
     "first_byte_s_median": 0.23,
-    "network_share": 0.421,
-    "network_mb_s": 39.41,
+    "network_share": 0.432,
+    "network_mb_s": 37.08,
     "request_failures": {
-     "HTTP 404": 5
+     "HTTP 404": 2
     }
    },
    "siscom.ibama.gov.br": {
@@ -247,12 +253,12 @@
    "naming_another_dataset": 0
   },
   "links": {
-   "tables": 192,
+   "tables": 193,
    "by_method": {
-    "header": 97,
-    "none": 57,
+    "header": 98,
+    "none": 58,
     "description": 33,
-    "name": 5
+    "name": 4
    },
    "fields_listed_in_description": 34
   },
@@ -288,9 +294,9 @@
    "with_declared_fields_missing": 39,
    "with_undeclared_columns": 45,
    "with_spelling_differences": 48,
-   "with_similar_names": 18,
-   "similar_names": 130,
-   "declared_fields_missing": 303,
+   "with_similar_names": 19,
+   "similar_names": 131,
+   "declared_fields_missing": 298,
    "formats_inferred_from_data": {
     "format": 141,
     "decimalChar": 45,
@@ -310,13 +316,13 @@
    "results_copied": 0
   },
   "files": {
-   "validated": 177,
+   "validated": 178,
    "encodings": {
-    "utf-8-sig": 87,
+    "utf-8-sig": 88,
     "utf-8": 90
    },
    "delimiters": {
-    ";": 119
+    ";": 120
    },
    "with_decode_errors": 0,
    "with_ragged_rows": 2,
@@ -325,7 +331,7 @@
    "not_tabular": 0,
    "not_tables": 4,
    "formats": {
-    "csv": 119,
+    "csv": 120,
     "json": 29,
     "xml": 29
    },
@@ -355,7 +361,7 @@
    }
   },
   "delivery": {
-   "probed_at": "2026-11-30T14:06:42+00:00",
+   "probed_at": "2026-12-07T13:56:22+00:00",
    "hosts": {
     "dadosabertos.ibama.gov.br": {
      "linked": 24,
@@ -376,7 +382,8 @@
      "generic_type": 0,
      "typed": 24,
      "content_types": {
-      "text/csv": 24
+      "text/csv": 23,
+      "text/plain": 1
      },
      "broken_links": 0,
      "redirect_loops": 0
@@ -400,8 +407,8 @@
      "redirect_loops": 0
     },
     "stibamadadosabertosprd.blob.core.windows.net": {
-     "linked": 154,
-     "files": 153,
+     "linked": 155,
+     "files": 154,
      "served_by": [
       "stibamadadosabertosprd.blob.core.windows.net"
      ],
@@ -410,15 +417,15 @@
      ],
      "probes": 3,
      "range": "honoured",
-     "with_etag": 153,
-     "with_last_modified": 153,
+     "with_etag": 154,
+     "with_last_modified": 154,
      "without_validator": 0,
      "without_length": 0,
-     "of": 153,
-     "generic_type": 153,
-     "typed": 153,
+     "of": 154,
+     "generic_type": 154,
+     "typed": 154,
      "content_types": {
-      "application/octet-stream": 153
+      "application/octet-stream": 154
      },
      "broken_links": 0,
      "redirect_loops": 0
@@ -434,8 +441,8 @@
     {
      "id": "media-type",
      "host": "stibamadadosabertosprd.blob.core.windows.net",
-     "n": 153,
-     "of": 153,
+     "n": 154,
+     "of": 154,
      "types": [
       "application/octet-stream"
      ]
@@ -472,6 +479,14 @@
    "name": "ato-declaratorio-ambiental-ada",
    "level": 0,
    "tables": 3,
+   "verifiable": 0,
+   "conformant": 0,
+   "l1_rate": null
+  },
+  {
+   "name": "audit-probe-1314123",
+   "level": 0,
+   "tables": 1,
    "verifiable": 0,
    "conformant": 0,
    "l1_rate": null

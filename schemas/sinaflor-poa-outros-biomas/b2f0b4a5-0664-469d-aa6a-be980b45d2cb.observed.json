@@ -55,12 +55,12 @@
   {
    "name": "IMOVEL_RURAL_VINCULADO",
    "type": "string",
-   "sampleEmptyShare": 0.2384
+   "sampleEmptyShare": 0.2389
   },
   {
    "name": "NRO_CAR_IMOVEL_RURAL",
    "type": "string",
-   "sampleEmptyShare": 0.2384
+   "sampleEmptyShare": 0.2389
   },
   {
    "name": "NOME_EMPREENDIMENTO_VINC",
@@ -71,13 +71,13 @@
    "name": "LATITUDE_EMPREENDIMENTO",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0087
+   "sampleEmptyShare": 0.0086
   },
   {
    "name": "LONGITUDE_EMPREENDIMENTO",
    "type": "number",
    "decimalChar": ",",
-   "sampleEmptyShare": 0.0087
+   "sampleEmptyShare": 0.0086
   },
   {
    "name": "NOME_DO_RT",
@@ -156,22 +156,22 @@
   {
    "name": "PRODUTO",
    "type": "string",
-   "sampleEmptyShare": 0.0028
+   "sampleEmptyShare": 0.0024
   },
   {
    "name": "NOME_CIENTIFICO",
    "type": "string",
-   "sampleEmptyShare": 0.0042
+   "sampleEmptyShare": 0.0038
   },
   {
    "name": "NOME_POPULAR",
    "type": "string",
-   "sampleEmptyShare": 0.0042
+   "sampleEmptyShare": 0.0038
   },
   {
    "name": "VOLUME",
    "type": "string",
-   "sampleEmptyShare": 0.0028
+   "sampleEmptyShare": 0.0024
   },
   {
    "name": "EQUACAO_VOLUME",
@@ -209,11 +209,11 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T16:13:46+00:00",
-  "sha256": "52c198e1c88a8745929773d6dfa04252ee24406b9b924bb6871102dccb33decd",
+  "observed_at": "2026-12-07T17:38:36+00:00",
+  "sha256": "796e8925657a60df023ae8cd8f44226f0d3ca107813fb41a8af647711da2a28f",
   "encoding": "utf-8-sig",
   "delimiter": ";",
-  "sample_rows": 2890,
+  "sample_rows": 2893,
   "tables": 1,
   "distinct_headers": 1
  }

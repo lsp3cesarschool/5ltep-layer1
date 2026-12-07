@@ -1,0 +1,19 @@
+{
+ "fields": [
+  {
+   "name": "13579",
+   "type": "integer",
+   "sampleEmptyShare": 0.0
+  }
+ ],
+ "x5ltep": {
+  "status": "observed",
+  "observed_at": "2026-12-07T13:57:20+00:00",
+  "sha256": "839393d1f49ac22d42235cafc520dc27302fa57b67146eb9d1ed8bbb94d0ab41",
+  "encoding": "utf-8",
+  "delimiter": ";",
+  "sample_rows": 2,
+  "tables": 1,
+  "distinct_headers": 1
+ }
+}

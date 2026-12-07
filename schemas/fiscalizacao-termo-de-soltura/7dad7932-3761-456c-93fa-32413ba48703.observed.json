@@ -28,7 +28,7 @@
   {
    "name": "SQ_ENQUADRAMENTO",
    "type": "integer",
-   "sampleEmptyShare": 0.018
+   "sampleEmptyShare": 0.0168
   },
   {
    "name": "ADMINISTRATIVO",
@@ -48,12 +48,12 @@
   {
    "name": "NU_ARTIGO_COMP",
    "type": "string",
-   "sampleEmptyShare": 0.0192
+   "sampleEmptyShare": 0.0176
   },
   {
    "name": "NU_PAR_INC_AL",
    "type": "string",
-   "sampleEmptyShare": 0.7766
+   "sampleEmptyShare": 0.7784
   },
   {
    "name": "ULTIMA_ATUALIZACAO_RELATORIO",
@@ -64,8 +64,8 @@
  ],
  "x5ltep": {
   "status": "observed",
-  "observed_at": "2026-11-30T14:45:08+00:00",
-  "sha256": "9c049558cd1da03015bad465b65a5a6979d05e3044da05c306ed35137ee96e09",
+  "observed_at": "2026-12-07T14:53:25+00:00",
+  "sha256": "8a3a2ff81d54e5bd4216ab4286861c5360ddaace81cdea8f48a8f1319fc3973a",
   "encoding": "utf-8-sig",
   "delimiter": ";",
   "sample_rows": 5000,
